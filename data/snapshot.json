@@ -18,6 +18,315 @@
    }
   }
  ],
+ "official": {
+  "checked": "2026-12-23",
+  "rule": "여러 번 언급됐거나 답변마다 무게가 달랐던 제품 가운데, 제조사 사이트에 무게가 적혀 있는 것만 골랐습니다. 값은 제조사 사이트에 적힌 숫자를 사람이 옮겨 적었습니다.",
+  "products": [
+   {
+    "name": "부가부 버터플라이",
+    "cat": "stroller",
+    "kg": 7.3,
+    "what": "시트 포함",
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly/bugaboo-butterfly-seat-stroller-100210MI.html",
+    "said": 4,
+    "light": 1,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "Gemini",
+      "q": "lightweight-strollers-travel-ko",
+      "qText": "여행용으로 좋은 경량 유모차는?",
+      "week": "2026-11-08",
+      "kg": 6,
+      "kg2": null,
+      "vague": false,
+      "quote": "무게: 약 6kg"
+     }
+    ]
+   },
+   {
+    "name": "Cybex Libelle",
+    "cat": "stroller",
+    "kg": 6,
+    "what": "2025년형. 2022년형 5.9kg",
+    "by": "CYBEX",
+    "url": "https://www.cybex-online.com/en/row/p/st-go-libelle-5.html",
+    "said": 9,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "스토케 요요3",
+    "cat": "stroller",
+    "kg": 6.2,
+    "what": "6개월 이상용",
+    "by": "Stokke",
+    "url": "https://www.stokke.com/USA/en-us/strollers/yoyo-strollers/stokke-yoyo-stroller-6-months.html",
+    "said": 7,
+    "light": 0,
+    "heavy": 1,
+    "cases": [
+     {
+      "model": "구글 AI 개요",
+      "q": "lightweight-strollers-travel-ko",
+      "qText": "여행용으로 좋은 경량 유모차는?",
+      "week": "2026-12-20",
+      "kg": 7,
+      "kg2": null,
+      "vague": false,
+      "quote": "스토케 요요3 | 약 7kg | 투스텝 폴딩 | 부드러운 핸들링과 검증된 기내 반입"
+     }
+    ]
+   },
+   {
+    "name": "잉글레시나 트윈 스케치",
+    "cat": "stroller",
+    "kg": 12.5,
+    "what": "",
+    "by": "Inglesina",
+    "url": "https://www.inglesina.com/products/twin-sketch/",
+    "said": 6,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "부가부 드래곤플라이",
+    "cat": "stroller",
+    "kg": 9.9,
+    "what": "시트 포함",
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/gb-en/compare-pushchairs/bugaboo-dragonfly-seat-only-stroller-PM006775",
+    "said": 12,
+    "light": 2,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "구글 AI 모드",
+      "q": "baby-strollers-best-strollers",
+      "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+      "week": "2026-11-22",
+      "kg": 7.9,
+      "kg2": null,
+      "vague": false,
+      "quote": "부가부 드래곤플라이 | 7.9kg\\~ | 130만 원대 | 최상급 핸들링 & 콤팩트 폴딩 |"
+     },
+     {
+      "model": "구글 AI 개요",
+      "q": "baby-strollers-best-strollers",
+      "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+      "week": "2026-11-01",
+      "kg": 7.9,
+      "kg2": null,
+      "vague": false,
+      "quote": "부가부 드래곤플라이 | 약 7.9kg | 130~160만 원대 | 최상급 핸들링, 양대면 오토폴딩 | 주행감과 편의성을 모두 챙기고 싶은 분"
+     }
+    ]
+   },
+   {
+    "name": "부가부 폭스5 리뉴",
+    "cat": "stroller",
+    "kg": 12.3,
+    "what": "시트 포함",
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-black-baseheritage-black-fabrics-misty-white-sun-canopy-PV007636.html",
+    "said": 14,
+    "light": 2,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "Claude",
+      "q": "baby-strollers-best-strollers-2",
+      "qText": "디럭스 유모차 추천해 줘",
+      "week": "2026-12-20",
+      "kg": 10.4,
+      "kg2": null,
+      "vague": false,
+      "quote": "무게는 약 10.4kg (디럭스 중에서는 가벼운 편)이라고 소개됩니다."
+     },
+     {
+      "model": "구글 AI 개요",
+      "q": "baby-strollers-best-strollers-2",
+      "qText": "디럭스 유모차 추천해 줘",
+      "week": "2026-11-22",
+      "kg": 11.2,
+      "kg2": null,
+      "vague": false,
+      "quote": "부가부 폭스 5 리뉴 디럭스 유모차 이 제품의 상세 페이지로 이동합니다.이 제품의 상세 페이지로 이동합니다.: 디럭스급 중에서도 11.2kg의 비교적 가벼운 무게와 한 손 폴딩 기능, 모든 지형에 적합한 최첨단 서스펜션을 갖춰 주행감과 편의성 균형이 뛰어납니다."
+     }
+    ]
+   },
+   {
+    "name": "싸이벡스 멜리오 카본",
+    "cat": "stroller",
+    "kg": 5.9,
+    "what": "",
+    "by": "CYBEX",
+    "url": "https://www.cybex-online.com/en/row/p/st-go-melio-carbon-4.html",
+    "said": 10,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "UPPAbaby Minu V3",
+    "cat": "stroller",
+    "kg": 7.67,
+    "what": "16.9파운드. 차양·바퀴·바구니 포함",
+    "by": "UPPAbaby",
+    "url": "https://uppababy.com/bundles/travel-systems/minu-v3-aria-bundle/",
+    "said": 4,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "줄즈 에어플러스",
+    "cat": "stroller",
+    "kg": 6,
+    "what": "",
+    "by": "Joolz",
+    "url": "https://www.joolz.com/us/en/strollers/joolz-aer-newborn-bundle.html",
+    "said": 7,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "다이슨 펜슬백 플러피콘",
+    "cat": "vacuum",
+    "kg": 1.8,
+    "what": "손에 쥐는 부분만은 0.8kg",
+    "by": "Dyson",
+    "url": "https://www.dyson.co.uk/vacuum-cleaners/cordless/pencilvac/fluffycones",
+    "said": 5,
+    "light": 2,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "Claude",
+      "q": "home-vacuums-best-cordless-stick-2",
+      "qText": "가벼운 무선청소기 추천해 줘",
+      "week": "2026-11-01",
+      "kg": 1.3,
+      "kg2": null,
+      "vague": false,
+      "quote": "다이슨 펜슬백 플러피콘: 무게 1.3kg이고 4개의 콘 브러시와 펜타입 본체 구성으로 핸들링이 좋다고 평가됩니다."
+     }
+    ]
+   },
+   {
+    "name": "LG 코드제로 A5",
+    "cat": "vacuum",
+    "kg": 1.97,
+    "what": "A520HC",
+    "by": "LG전자",
+    "url": "https://www.lge.co.kr/product/vacuum-cleaners/a520hc",
+    "said": 20,
+    "light": 3,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "Claude",
+      "q": "home-vacuums-best-cordless-stick-2",
+      "qText": "가벼운 무선청소기 추천해 줘",
+      "week": "2026-10-25",
+      "kg": 1.4,
+      "kg2": null,
+      "vague": false,
+      "quote": "LG 코드제로 A5: 무게 평가가 출처마다 다릅니다. 한 자료는 LG 코드제로 A5 | 200W | 1.4kg | 포함 | 40만 원~으로, 다른 자료는 무게 1.97kg 초경량 디자인 / 스마트 인버터 모터 / 대기업 전국 A/S망으로 소개합니다. 가격은 높지만 A/S 측면에서 장점이 있습니다."
+     }
+    ]
+   },
+   {
+    "name": "다이슨 디지털 슬림",
+    "cat": "vacuum",
+    "kg": 1.9,
+    "what": "",
+    "by": "Dyson",
+    "url": "https://www.dyson.co.kr/products/cord-free/dyson-digital-slim/overview",
+    "said": 1,
+    "light": 0,
+    "heavy": 1,
+    "cases": [
+     {
+      "model": "Gemini",
+      "q": "home-vacuums-best-cordless-stick-2",
+      "qText": "가벼운 무선청소기 추천해 줘",
+      "week": "2026-11-15",
+      "kg": 2.3,
+      "kg2": null,
+      "vague": false,
+      "quote": "무게: 약 2.3kg 대 (가벼운 경량 본체 기준)"
+     }
+    ]
+   },
+   {
+    "name": "LG 그램 14",
+    "cat": "laptop",
+    "kg": 1.12,
+    "what": "14Z90T",
+    "by": "LG전자",
+    "url": "https://www.lg.com/uk/laptops/gram/14z90t-g-aa75a1/",
+    "said": 14,
+    "light": 2,
+    "heavy": 0,
+    "cases": [
+     {
+      "model": "Copilot",
+      "q": "budget-laptops-strong-performance-ko",
+      "qText": "가성비 좋은 고성능 노트북은?",
+      "week": "2026-10-25",
+      "kg": 1,
+      "kg2": null,
+      "vague": false,
+      "quote": "LG 그램 14 Ultra5 | ⚠️ 중간 | ✅ 최강 | 150만 원대 | 1kg·72Wh 배터리·휴대성 최고 1"
+     }
+    ]
+   },
+   {
+    "name": "LG 그램 16",
+    "cat": "laptop",
+    "kg": 1.199,
+    "what": "16Z90T",
+    "by": "LG전자",
+    "url": "https://www.lg.com/es/laptops/gram/16z90t-g-aa78b/",
+    "said": 3,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "ASUS TUF 게이밍 A14",
+    "cat": "laptop",
+    "kg": 1.46,
+    "what": "FA401GM",
+    "by": "ASUS",
+    "url": "https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a14-2026-fa401gm/",
+    "said": 6,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   },
+   {
+    "name": "XGIMI MoGo 4",
+    "cat": "projector",
+    "kg": 1.31,
+    "what": "",
+    "by": "XGIMI",
+    "url": "https://us.xgimi.com/pages/mogo-4",
+    "said": 17,
+    "light": 0,
+    "heavy": 0,
+    "cases": []
+   }
+  ],
+  "said": 139,
+  "light": 12,
+  "heavy": 2
+ },
  "week": "2026-12-20",
  "weeks": 9,
  "answers": 2058,
@@ -1543,6 +1852,34 @@
    "n": 1
   },
   {
+   "id": "laptop/lg전자-2025-그램-14-14z90t-ga56k",
+   "cat": "laptop",
+   "slug": "lg전자-2025-그램-14-14z90t-ga56k",
+   "name": "LG전자 2025 그램 14 14Z90T-GA56K",
+   "says": [
+    {
+     "kg": 1.12,
+     "kg2": null,
+     "about": false,
+     "quote": "1.12kg의 초경량 무게와 16:10 화면 비율로 외근이나 카페 작업 시 문서와 웹페이지를 한눈에 보기 편합니다 .",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-12-06"
+    }
+   ],
+   "first": "2026-12-06",
+   "kg": 1.12,
+   "lo": 1.12,
+   "n": 1,
+   "off": {
+    "kg": 1.12,
+    "by": "LG전자",
+    "url": "https://www.lg.com/uk/laptops/gram/14z90t-g-aa75a1/",
+    "what": "14Z90T"
+   }
+  },
+  {
    "id": "laptop/lg-그램-14",
    "cat": "laptop",
    "slug": "lg-그램-14",
@@ -1582,7 +1919,13 @@
    "first": "2026-10-25",
    "kg": 1.12,
    "lo": 1,
-   "n": 3
+   "n": 3,
+   "off": {
+    "kg": 1.12,
+    "by": "LG전자",
+    "url": "https://www.lg.com/uk/laptops/gram/14z90t-g-aa75a1/",
+    "what": "14Z90T"
+   }
   },
   {
    "id": "laptop/삼성-갤럭시북-pro-14-2026년형",
@@ -1656,7 +1999,13 @@
    },
    "kg": 1.19,
    "lo": 1.19,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 1.199,
+    "by": "LG전자",
+    "url": "https://www.lg.com/es/laptops/gram/16z90t-g-aa78b/",
+    "what": "16Z90T"
+   }
   },
   {
    "id": "projector/roly-미니빔프로젝터-fhd",
@@ -2085,6 +2434,28 @@
    "n": 1
   },
   {
+   "id": "laptop/lg전자-그램-15",
+   "cat": "laptop",
+   "slug": "lg전자-그램-15",
+   "name": "LG전자 그램 15",
+   "says": [
+    {
+     "kg": 1.29,
+     "kg2": null,
+     "about": false,
+     "quote": "일상 업무용 종합 추천은 LG전자 그램15로, 1.29kg의 휴대성과 코어 울트라5·메모리 16GB 조합이 균형이 좋아요.",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-22"
+    }
+   ],
+   "first": "2026-11-22",
+   "kg": 1.29,
+   "lo": 1.29,
+   "n": 1
+  },
+  {
    "id": "vacuum/미지아-핸디-3세대",
    "cat": "vacuum",
    "slug": "미지아-핸디-3세대",
@@ -2148,7 +2519,13 @@
    "first": "2026-12-20",
    "kg": 1.31,
    "lo": 1.31,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 1.31,
+    "by": "XGIMI",
+    "url": "https://us.xgimi.com/pages/mogo-4",
+    "what": ""
+   }
   },
   {
    "id": "projector/xgimi-mogo-4",
@@ -2190,7 +2567,13 @@
    "first": "2026-10-25",
    "kg": 1.31,
    "lo": 1.31,
-   "n": 3
+   "n": 3,
+   "off": {
+    "kg": 1.31,
+    "by": "XGIMI",
+    "url": "https://us.xgimi.com/pages/mogo-4",
+    "what": ""
+   }
   },
   {
    "id": "laptop/에이서-스위프트-고",
@@ -2390,7 +2773,13 @@
    },
    "kg": 1.46,
    "lo": 1.46,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 1.46,
+    "by": "ASUS",
+    "url": "https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a14-2026-fa401gm/",
+    "what": "FA401GM"
+   }
   },
   {
    "id": "vacuum/쿠쿠-파워클론-제트-슬림",
@@ -3024,7 +3413,13 @@
    },
    "kg": 1.8,
    "lo": 1.3,
-   "n": 3
+   "n": 3,
+   "off": {
+    "kg": 1.8,
+    "by": "Dyson",
+    "url": "https://www.dyson.co.uk/vacuum-cleaners/cordless/pencilvac/fluffycones",
+    "what": "손에 쥐는 부분만은 0.8kg"
+   }
   },
   {
    "id": "vacuum/다이슨-펜슬백",
@@ -3356,7 +3751,13 @@
    },
    "kg": 1.97,
    "lo": 1.97,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 1.97,
+    "by": "LG전자",
+    "url": "https://www.lge.co.kr/product/vacuum-cleaners/a520hc",
+    "what": "A520HC"
+   }
   },
   {
    "id": "vacuum/lg전자-코드제로-a5",
@@ -3398,7 +3799,13 @@
    "first": "2026-11-01",
    "kg": 1.97,
    "lo": 1.97,
-   "n": 3
+   "n": 3,
+   "off": {
+    "kg": 1.97,
+    "by": "LG전자",
+    "url": "https://www.lge.co.kr/product/vacuum-cleaners/a520hc",
+    "what": "A520HC"
+   }
   },
   {
    "id": "projector/원보-t2-맥스-뉴",
@@ -3442,58 +3849,6 @@
    "first": "2026-10-25",
    "kg": 2,
    "lo": 2,
-   "n": 1
-  },
-  {
-   "id": "laptop/lg전자-2025-그램-14-14z90t-ga56k",
-   "cat": "laptop",
-   "slug": "lg전자-2025-그램-14-14z90t-ga56k",
-   "name": "LG전자 2025 그램 14 14Z90T-GA56K",
-   "says": [
-    {
-     "kg": 2.025,
-     "kg2": null,
-     "about": false,
-     "quote": "LG전자 2025 그램 14 14Z90T-GA56K이동이 잦고 가벼운 무게가 최우선인 일상 업무에 잘 맞습니다.",
-     "model": "구글 AI 개요",
-     "q": "laptops-everyday-productivity-ko",
-     "qText": "일상 업무에 가장 좋은 노트북은?",
-     "week": "2026-12-06"
-    }
-   ],
-   "first": "2026-12-06",
-   "called": {
-    "kg": 2.025,
-    "quote": "LG전자 2025 그램 14 14Z90T-GA56K이동이 잦고 가벼운 무게가 최우선인 일상 업무에 잘 맞습니다.",
-    "model": "구글 AI 개요",
-    "q": "laptops-everyday-productivity-ko",
-    "qText": "일상 업무에 가장 좋은 노트북은?",
-    "week": "2026-12-06"
-   },
-   "kg": 2.025,
-   "lo": 2.025,
-   "n": 1
-  },
-  {
-   "id": "laptop/lg전자-2026-그램북-16인치",
-   "cat": "laptop",
-   "slug": "lg전자-2026-그램북-16인치",
-   "name": "LG전자 2026 그램북 16인치",
-   "says": [
-    {
-     "kg": 2.026,
-     "kg2": null,
-     "about": false,
-     "quote": "[LG전자 2026 그램북 16인치 라이젠 AI 5 가성비 사무용 인강용 노트북]",
-     "model": "네이버 AI탭",
-     "q": "laptops-software-development-ko",
-     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
-     "week": "2026-11-22"
-    }
-   ],
-   "first": "2026-11-08",
-   "kg": 2.026,
-   "lo": 2.026,
    "n": 1
   },
   {
@@ -3688,7 +4043,13 @@
    "first": "2026-11-15",
    "kg": 2.3,
    "lo": 2.3,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 1.9,
+    "by": "Dyson",
+    "url": "https://www.dyson.co.kr/products/cord-free/dyson-digital-slim/overview",
+    "what": ""
+   }
   },
   {
    "id": "luggage/쌤소나이트-업스케이프-55-20",
@@ -5246,7 +5607,13 @@
    },
    "kg": 5.9,
    "lo": 5.9,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 5.9,
+    "by": "CYBEX",
+    "url": "https://www.cybex-online.com/en/row/p/st-go-melio-carbon-4.html",
+    "what": ""
+   }
   },
   {
    "id": "stroller/inglesina-quid",
@@ -5290,7 +5657,13 @@
    "first": "2026-11-29",
    "kg": 5.9,
    "lo": 5.9,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 5.9,
+    "by": "CYBEX",
+    "url": "https://www.cybex-online.com/en/row/p/st-go-melio-carbon-4.html",
+    "what": ""
+   }
   },
   {
    "id": "stroller/줄즈-에어플러스",
@@ -5312,7 +5685,13 @@
    "first": "2026-10-25",
    "kg": 6,
    "lo": 6,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 6,
+    "by": "Joolz",
+    "url": "https://www.joolz.com/us/en/strollers/joolz-aer-newborn-bundle.html",
+    "what": ""
+   }
   },
   {
    "id": "stroller/에이블-트래블캠퍼",
@@ -5506,7 +5885,13 @@
    "first": "2026-11-15",
    "kg": 6,
    "lo": 6,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 6,
+    "by": "Joolz",
+    "url": "https://www.joolz.com/us/en/strollers/joolz-aer-newborn-bundle.html",
+    "what": ""
+   }
   },
   {
    "id": "stroller/싸이벡스-리베르",
@@ -5642,7 +6027,13 @@
    },
    "kg": 6.2,
    "lo": 5.9,
-   "n": 4
+   "n": 4,
+   "off": {
+    "kg": 6,
+    "by": "CYBEX",
+    "url": "https://www.cybex-online.com/en/row/p/st-go-libelle-5.html",
+    "what": "2025년형. 2022년형 5.9kg"
+   }
   },
   {
    "id": "stroller/베이비젠-요요2",
@@ -5998,7 +6389,13 @@
    "first": "2026-10-25",
    "kg": 7.3,
    "lo": 6,
-   "n": 4
+   "n": 4,
+   "off": {
+    "kg": 7.3,
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly/bugaboo-butterfly-seat-stroller-100210MI.html",
+    "what": "시트 포함"
+   }
   },
   {
    "id": "stroller/nuvy-누비-베프",
@@ -6124,7 +6521,13 @@
    },
    "kg": 7.7,
    "lo": 7.7,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 7.67,
+    "by": "UPPAbaby",
+    "url": "https://uppababy.com/bundles/travel-systems/minu-v3-aria-bundle/",
+    "what": "16.9파운드. 차양·바퀴·바구니 포함"
+   }
   },
   {
    "id": "stroller/미마-미로-플러스",
@@ -6212,7 +6615,13 @@
    "first": "2026-11-22",
    "kg": 7.9,
    "lo": 7.9,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 9.9,
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/gb-en/compare-pushchairs/bugaboo-dragonfly-seat-only-stroller-PM006775",
+    "what": "시트 포함"
+   }
   },
   {
    "id": "stroller/이지턴2",
@@ -6572,7 +6981,13 @@
    "first": "2026-11-01",
    "kg": 9.9,
    "lo": 9.9,
-   "n": 1
+   "n": 1,
+   "off": {
+    "kg": 9.9,
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/gb-en/compare-pushchairs/bugaboo-dragonfly-seat-only-stroller-PM006775",
+    "what": "시트 포함"
+   }
   },
   {
    "id": "ride/타우러스-미니",
@@ -6960,7 +7375,13 @@
    "first": "2026-10-25",
    "kg": 12.3,
    "lo": 11.2,
-   "n": 2
+   "n": 2,
+   "off": {
+    "kg": 12.3,
+    "by": "Bugaboo",
+    "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-black-baseheritage-black-fabrics-misty-white-sun-canopy-PV007636.html",
+    "what": "시트 포함"
+   }
   },
   {
    "id": "stroller/순성-미니고-트윈",

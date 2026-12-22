@@ -63,7 +63,7 @@
   function custom(name, kg) {
     Object.assign(now, { kg, n: name, id: null, u: location.pathname });
     $('h1 span', box).textContent = name; $('h1 strong', box).textContent = fmt(kg); $('#mine').hidden = true;
-    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.';
+    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.'; const mk = $('.maker', box); if (mk) mk.remove();
     reset(); draw(); keepLabel(); box.scrollIntoView({ block: 'start' });
   }
   $$('[data-lift]').forEach(b => b.onclick = () => custom(b.dataset.name, +b.dataset.lift));
@@ -124,9 +124,13 @@
     m.replaceChildren(el('h2', `${time(s)}. 매일 이만큼 들 수 있겠어요?`), row); m.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   };
 
+  // 저울 눈금 (lib/render.js의 ruler와 같은 그림)
+  const ruler = kg => { const max = kg <= 2 ? Math.ceil(kg * 5 + .5) / 5 + .2 : Math.ceil(kg * 1.2), step = kg <= 2 ? .1 : kg <= 12 ? .5 : 1, big = kg <= 2 ? .5 : kg <= 12 ? 1 : 5, W = 340, x = v => (v / max * W).toFixed(1); let t = '';
+    for (let v = 0; v <= max + 1e-9; v += step) { const b = Math.abs(v / big - Math.round(v / big)) < 1e-6; t += `<path d="M${x(v)} 0v${b ? 12 : 6}"/>` + (b ? `<text x="${x(v)}" y="27">${+v.toFixed(1)}</text>` : ''); }
+    return `<svg class="ruler" viewBox="-10 -13 ${W + 20} 44" role="img" aria-label="${fmt(kg)}">${t}<path class="hand" d="M${x(kg)} 0l-7 -12h14z"/></svg>`; };
   const LABEL = { 2000: '2L 생수', 1000: '1L 우유', 500: '500mL 생수', 200: '200mL 우유' };
   function draw() {
-    const rack = $('#rack'), same = $('#same'); if (!rack) return;
+    const rack = $('#rack'), same = $('#same'); if (!rack) return; const ru = $('#ruler'); if (ru) ru.innerHTML = ruler(now.kg);
     const have = $$('.have input:checked').map(x => +x.value).sort((a, b) => b - a); if (!have.length) { same.textContent = '집에 있는 병을 하나 이상 골라 주세요.'; rack.replaceChildren(); return; }
     const last = have[have.length - 1]; let left = Math.max(last, Math.round(now.kg * 1000 / last) * last), ml = left, h = ''; const t = [];
     for (const v of have) { const n = Math.floor(left / v); left -= n * v; if (!n) continue; const H = Math.round(92 * Math.cbrt(v / 2000)); h += `<svg width="${Math.round(H * .36)}" height="${H}" viewBox="0 0 36 100" aria-hidden="true"><path d="M13 2h10v9c0 6 9 9 9 20v61c0 4-2 6-6 6H10c-4 0-6-2-6-6V31c0-11 9-14 9-20z" class="b"/><path d="M4 40h28v52c0 4-2 6-6 6H10c-4 0-6-2-6-6z" class="w"/></svg>`.repeat(Math.min(n, 30)); t.push(`${LABEL[v]} <b>${n}</b>병`); }

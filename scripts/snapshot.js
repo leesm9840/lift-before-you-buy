@@ -36,7 +36,22 @@ for (const a of S) for (const raw of a.t.split('\n')) { const line = clean(raw),
   for (const b of [...new Set(a.e.map(e => e[0]))].filter(n => n.length > 3 && same.includes(n)).sort((x, y) => y.length - x.length)) {
   const k = [a.slug, a.m, b, w[0]].join('|'), g = G.get(k) || {}; g[no ? 'no' : 'yes'] = { week: a.week, quote: line.replace(/^[\s\-*•|]+/, '').slice(0, 220) }; G.set(k, g);
   if (g.no && g.yes && !flips.some(f => f.q === a.slug && f.kg === w[0])) flips.push({ key: k, cat: catOf(a.slug).key, name: b, kg: w[0], model: MODEL[a.m.split('/').pop()] || a.m, q: a.slug, qText: a.q, ...g }); } }
-const snap = { flips, week: A.map(a => a.week).sort().pop(), weeks: new Set(A.map(a => a.week)).size, answers: S.length, light: light.length, blank: blank.length, cats, items };
+// 제조사 공식 무게(data/official.json)와 AI가 적은 무게를 한 번 한 번 견준다. 5% 안이면 같다고 본다.
+// "1kg대", "7.9~9.9kg"처럼 범위로 적어 공식 값을 품은 답은 다르다고 세지 않는다.
+const OFF = require('../data/official.json'), TOL = 0.05, vague = t => /(대|안팎|초반|중반|후반|내외)$/.test(t.trim());
+const official = OFF.products.map(o => { const re = new RegExp(o.match, 'i'), said = [];
+  const add = x => { if (x.kg > o.kg * 0.55 && x.kg < o.kg * 1.6 && !said.some(y => y.q === x.q && y.model === x.model && y.week === x.week && y.kg === x.kg)) said.push(x); };
+  for (const a of S) { if (catOf(a.slug).key !== o.cat) continue; const base = { model: MODEL[a.m.split('/').pop()] || a.m, q: a.slug, qText: a.q, week: a.week };
+    for (const x of extract(a)) if (re.test(x.product)) add({ ...base, kg: x.kg, kg2: x.kg2, vague: vague(x.quote.slice(0, x.quote.search(/kg|㎏|킬로/i) + 6)), quote: x.quote });
+    for (const raw of a.t.split('\n')) { const line = clean(raw), m = re.exec(line); if (!m || /하중|체중|까지|이하|미만/.test(line)) continue;
+      const ws = lineWeights(line).filter(w => w.at > m.index && w.at - m.index < 70); if (new Set(ws.map(w => w.kg)).size !== 1) continue;
+      const between = line.slice(m.index + m[0].length, ws[0].at); if (/[,·\/]|와 |과 |및 /.test(between) && between.length > 25) continue;
+      add({ ...base, kg: ws[0].kg, kg2: ws[0].kg2, vague: vague(ws[0].text), quote: line.replace(/^[\s\-*•|]+/, '').slice(0, 170) }); } }
+  const same = x => x.vague || (x.kg2 ? x.kg <= o.kg * (1 + TOL) && x.kg2 >= o.kg * (1 - TOL) : Math.abs(x.kg - o.kg) <= o.kg * TOL);
+  const pick = l => [...new Map(l.sort((a, b) => b.week.localeCompare(a.week)).map(x => [x.kg + x.model, x])).values()];
+  return { name: o.name, cat: o.cat, kg: o.kg, what: o.what, by: o.by, url: o.url, said: said.length, light: said.filter(x => !same(x) && x.kg < o.kg).length, heavy: said.filter(x => !same(x) && x.kg > o.kg).length, cases: pick(said.filter(x => !same(x))) }; });
+for (const i of items) { const o = OFF.products.find(o => o.cat === i.cat && new RegExp(o.match, 'i').test(i.name)); if (o) i.off = { kg: o.kg, by: o.by, url: o.url, what: o.what }; }
+const snap = { flips, official: { checked: OFF.checked, rule: OFF.rule, products: official, said: official.reduce((n, o) => n + o.said, 0), light: official.reduce((n, o) => n + o.light, 0), heavy: official.reduce((n, o) => n + o.heavy, 0) }, week: A.map(a => a.week).sort().pop(), weeks: new Set(A.map(a => a.week)).size, answers: S.length, light: light.length, blank: blank.length, cats, items };
 fs.writeFileSync(path.join(__dirname, '../data/snapshot.json'), JSON.stringify(snap, null, 1));
 return snap;
 }

@@ -9,6 +9,8 @@ A.strictEqual(ans('**캐논 CP1500**\n좋습니다.\n인스탁스는 약 455g입
 A.strictEqual(ans('| 나노휠 듀얼퓨리 2 | 40킬로미터 | 3200와트 |', ['나노휠 듀얼퓨리 2']).length, 0); // 거리
 A.strictEqual(ans('- **미마**: 12.8kg', ['미마']).length, 0); // 어느 제품인지 모름
 A.strictEqual(lineWeights('보다 3kg 가벼운')[0], undefined);
+A.strictEqual(lineWeights('LG전자 2025 그램 14 14Z90T')[0], undefined); // 제품 이름 속 '그램'
+A.strictEqual(lineWeights('무게 980그램으로 가볍다')[0].kg, 0.98);
 let b = toBottles(7.3); A.deepStrictEqual(b.parts.map(p => [p.ml, p.n]), [[2000, 3], [500, 3]]); A.ok(Math.abs(b.diff + .2) < 1e-9);
 A.strictEqual(toBottles(0.33).ml, 500); A.strictEqual(toBottles(5, []).parts.length, 0);
 const s = require('../data/snapshot.json');
@@ -23,4 +25,9 @@ for (const c of s.cats) { A.strictEqual(c.asked[0] + c.unasked[0], c.light); A.s
 for (const f of s.flips) A.ok(/가벼운|초경량/.test(f.yes.quote) && /아니|않/.test(f.no.quote));
 A.ok(!s.items.some(i => /A16/.test(i.name) && i.says.every(x => /A14/.test(x.quote) && !/A16/.test(x.quote)))); // 남의 무게가 붙지 않는다
 for (const t of ['연결이 느립니다', '못 받았습니다', '무게가 적힌 적 없는']) A.ok(app.includes(t)); A.ok(home.includes('새 측정을 아직 받지 못했습니다') && home.includes('<noscript>'));
+// 제조사 공식 무게 대조: 합계가 맞고, 다르다고 센 답은 실제로 5% 넘게 다르며, 출처 주소가 있다
+const O = s.official; A.strictEqual(O.products.reduce((n, p) => n + p.light + p.heavy, 0), O.light + O.heavy); A.ok(O.said >= O.light + O.heavy && O.products.length >= 10);
+for (const p of O.products) { A.ok(/^https:\/\//.test(p.url) && p.kg > 0); for (const c of p.cases) A.ok(Math.abs(c.kg - p.kg) > p.kg * .05 && c.quote && c.q, p.name); }
+A.ok(home.includes('가볍게 틀립니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
+A.ok(route('/', { ...s, status: { ok: false, at: '2026-12-27T00:00:00Z', why: 'API 서버 오류' } }, 'https://x').html.includes('새 자료를 받지 못했습니다')); // 갱신 실패를 화면에 알린다
 console.log('ok', s.items.length);
