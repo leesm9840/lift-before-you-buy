@@ -51,6 +51,8 @@ const official = OFF.products.map(o => { const re = new RegExp(o.match, 'i'), sa
   const pick = l => [...new Map(l.sort((a, b) => b.week.localeCompare(a.week)).map(x => [x.kg + x.model, x])).values()];
   return { name: o.name, cat: o.cat, kg: o.kg, what: o.what, by: o.by, url: o.url, said: said.length, light: said.filter(x => !same(x) && x.kg < o.kg).length, heavy: said.filter(x => !same(x) && x.kg > o.kg).length, cases: pick(said.filter(x => !same(x))) }; });
 for (const i of items) { const o = OFF.products.find(o => o.cat === i.cat && new RegExp(o.match, 'i').test(i.name)); if (o) i.off = { kg: o.kg, by: o.by, url: o.url, what: o.what }; }
+// 5kg: 산업안전보건기준에 관한 규칙 제665조가 일터에서 무게를 알리도록 한 기준. AI가 "가볍다"고 적은 제품 중 몇 개가 이 이상인지 센다.
+for (const c of cats) { const l = items.filter(i => i.cat === c.key && i.called); c.called = l.length; c.over5 = l.filter(i => i.called.kg >= 5).length; }
 const snap = { flips, official: { checked: OFF.checked, rule: OFF.rule, products: official, said: official.reduce((n, o) => n + o.said, 0), light: official.reduce((n, o) => n + o.light, 0), heavy: official.reduce((n, o) => n + o.heavy, 0) }, week: A.map(a => a.week).sort().pop(), weeks: new Set(A.map(a => a.week)).size, answers: S.length, light: light.length, blank: blank.length, cats, items };
 fs.writeFileSync(path.join(__dirname, '../data/snapshot.json'), JSON.stringify(snap, null, 1));
 return snap;

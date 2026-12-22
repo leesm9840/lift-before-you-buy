@@ -367,7 +367,9 @@
      "slug": "baby-strollers-best-twin-strollers",
      "text": "쌍둥이 유모차 추천해 줘"
     }
-   ]
+   ],
+   "called": 21,
+   "over5": 16
   },
   {
    "key": "vacuum",
@@ -415,7 +417,9 @@
      "slug": "home-vacuums-best-cordless-stick-2",
      "text": "가벼운 무선청소기 추천해 줘"
     }
-   ]
+   ],
+   "called": 22,
+   "over5": 0
   },
   {
    "key": "laptop",
@@ -451,7 +455,9 @@
      "slug": "laptops-software-development-ko",
      "text": "소프트웨어 개발에 가장 좋은 노트북은?"
     }
-   ]
+   ],
+   "called": 5,
+   "over5": 0
   },
   {
    "key": "luggage",
@@ -499,7 +505,9 @@
      "slug": "fashion-luggage-best-wheel-noise",
      "text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘"
     }
-   ]
+   ],
+   "called": 7,
+   "over5": 0
   },
   {
    "key": "projector",
@@ -531,7 +539,9 @@
      "slug": "portable-mini-projectors-camping-travel-ko",
      "text": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?"
     }
-   ]
+   ],
+   "called": 10,
+   "over5": 0
   },
   {
    "key": "ride",
@@ -563,7 +573,9 @@
      "slug": "vehicles-micromobility-best-general-3",
      "text": "접이식 전기자전거 추천해 줘"
     }
-   ]
+   ],
+   "called": 11,
+   "over5": 11
   }
  ],
  "items": [

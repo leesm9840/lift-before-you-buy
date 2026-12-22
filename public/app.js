@@ -16,9 +16,9 @@
     try { await navigator.clipboard.writeText(text); b.textContent = '복사했습니다'; } catch { b.textContent = '복사가 막혔습니다. 길게 눌러 복사하세요'; }
   });
 
-  // 측정은 매주 나온다. 두 주 넘게 새 자료를 못 받았으면 화면에 말한다.
-  const late = $('#late');
-  if (late && Date.now() - Date.parse(late.dataset.week) > 15 * 864e5) late.hidden = false;
+  // 측정은 매주 나온다. 두 주 넘게 새 자료를 못 받았으면 화면 맨 위에 말한다.
+  const week = document.body.dataset.week;
+  if (week && Date.now() - Date.parse(week) > 15 * 864e5) $('main').prepend(el('p', `GenRank.com 새 측정을 아직 받지 못했습니다. ${day(week)} 주 자료로 보여 드립니다.`, { class: 'late' }));
 
   /* ---------- 제품 찾기: 제품 이름을 한 번만 받아 기기 안에서 찾는다 ---------- */
   const find = $('#find'), out = $('#found');
@@ -63,9 +63,11 @@
   function custom(name, kg) {
     Object.assign(now, { kg, n: name, id: null, u: location.pathname });
     $('h1 span', box).textContent = name; $('h1 strong', box).textContent = fmt(kg); $('#mine').hidden = true;
-    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.'; const mk = $('.maker', box); if (mk) mk.remove();
+    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.'; const mk = $('.maker', box); if (mk) mk.remove(); const pk = $('.pick', box); if (pk) pk.remove(); const fa = $('.fact', box); if (fa) fa.remove();
     reset(); draw(); keepLabel(); box.scrollIntoView({ block: 'start' });
   }
+  // AI가 적은 무게와 제조사 무게를 번갈아 들어 본다
+  $$('.pick button').forEach(b => b.onclick = () => { $$('.pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); now.kg = +b.dataset.w; reset(); draw(); keepLabel(); });
   $$('[data-lift]').forEach(b => b.onclick = () => custom(b.dataset.name, +b.dataset.lift));
 
   // 후보: 사려는 것 몇 개를 담아 두고, 들어 본 것과 안 들어 본 것을 나눠 본다

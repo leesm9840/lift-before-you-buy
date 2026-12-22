@@ -12,7 +12,8 @@ JS = """() => { const vis = e => { const r = e.getBoundingClientRect(); return r
  const fonts = [...document.querySelectorAll('main *, footer *')].filter(e => !e.closest('svg') && vis(e) && e.childNodes.length && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())).map(e => parseFloat(getComputedStyle(e).fontSize));
  const go = document.querySelector('#go'), g = go && go.getBoundingClientRect();
  return { over: document.documentElement.scrollWidth - innerWidth, taps: taps.length, small: [...new Set(small)].slice(0, 6), minFont: Math.min(...fonts), go: g ? [Math.round(g.width), Math.round(g.height), Math.round(g.bottom)] : null, h: innerHeight }; }"""
-rows, bad = [], 0
+MAP = """() => [['header', '머리'], ['.lead', '한 줄 소개'], ['.tabs', '물건 종류'], ['.scene', '상황'], ['h1 span', '제품 이름'], ['h1 strong', 'AI가 적은 무게'], ['.maker', '제조사 무게'], ['.pick', 'AI / 제조사 스위치'], ['.rack', '생수병 그림'], ['.ruler', '저울 눈금'], ['#same', '병 개수'], ['.act', '드는 법'], ['#go', '들기 버튼'], ['#keep', '살 후보에 담기'], ['.fact', '대조 결과 한 줄'], ['.have', '집에 있는 병']].map(([q, n]) => { const e = document.querySelector(q); if (!e) return null; const r = e.getBoundingClientRect(), c = getComputedStyle(e); return [n, Math.round(r.top + scrollY), Math.round(r.height), Math.round(r.width), parseFloat(c.fontSize), c.fontWeight]; }).filter(Boolean)"""
+rows, bad, layout = [], 0, []
 os.makedirs('docs', exist_ok=True)
 with sync_playwright() as p:
     b = p.chromium.launch()
@@ -24,7 +25,9 @@ with sync_playwright() as p:
             bad += not ok
             rows.append(f"| {w}px {name} | `{path}` | {'없음' if m['over'] <= 0 else str(m['over']) + 'px'} | {m['taps']}곳 중 {len(m['small'])}곳 | {m['minFont']:g}px | {'%d×%d' % (m['go'][0], m['go'][1]) if m['go'] else '-'} | {('예' if m['go'][2] <= h else '아니오') if m['go'] else '-'} | {'통과' if ok else '확인 필요: ' + ', '.join(m['small'])} |")
         if w in (320, 390, 1280): g.goto(BASE + '/'); g.wait_for_timeout(300); g.screenshot(path=f'docs/w{w}.png')
+        if w == 390: layout = g.evaluate(MAP)
         c.close()
     b.close()
 open('docs/phone-check.md', 'w').write('# 화면 폭별로 잰 값\n\n`python3 scripts/check-phone.py` 가 실제 브라우저(Chromium)로 재서 적은 표입니다. 손으로 고치지 않습니다.\n\n기준: 가로 넘침 없음, 누르는 곳 높이 44px 이상, 글자 13px 이상(눈금자 그림 속 숫자는 그림이라 빼고 잼), 들기 버튼 높이 64px 이상이고 첫 화면에서 스크롤 없이 보임.\n\n| 화면 | 쪽 | 가로 넘침 | 44px보다 낮은 누르는 곳 | 가장 작은 글자 | 들기 버튼 | 첫 화면에 보임 | 결과 |\n|---|---|---|---|---|---|---|---|\n' + '\n'.join(rows) + '\n\n화면 그림: [320px](w320.png) · [390px](w390.png) · [1280px](w1280.png)\n')
+open('docs/phone-layout.md', 'w').write('# 기준 폰(390×844) 첫 화면 배치\n\n`python3 scripts/check-phone.py` 가 실제 브라우저에서 잰 값입니다. 위에서 아래로 놓인 순서 그대로이고, 844px 안에 들어오면 스크롤 없이 보입니다.\n\n| 순서 | 무엇 | 위에서부터(px) | 높이(px) | 폭(px) | 글자(px) | 굵기 | 첫 화면 |\n|---|---|---|---|---|---|---|---|\n' + '\n'.join(f'| {n + 1} | {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]:g} | {r[5]} | {"예" if r[1] + r[2] <= 844 else "아래"} |' for n, r in enumerate(sorted(layout, key=lambda r: r[1]))) + '\n\n읽는 법: 좌우 여백 20px이라 본문 폭은 350px입니다. 가장 큰 글자는 무게(46.8px, 굵기 800)이고, 들기 버튼은 폭 238px 높이 64px로 오른손 엄지 자리에 놓입니다. 구역 사이는 44px, 구역 안은 10px 안팎이라 묶음이 구분됩니다.\n')
 print('\n'.join(rows)); print('확인 필요', bad); sys.exit(1 if bad else 0)

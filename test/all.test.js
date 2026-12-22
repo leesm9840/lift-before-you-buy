@@ -24,7 +24,10 @@ for (const a of F.asked(s)) A.ok(a.nWith[1] <= a.nWith[0] && a.with < a.without 
 for (const c of s.cats) { A.strictEqual(c.asked[0] + c.unasked[0], c.light); A.strictEqual(c.asked[1] + c.unasked[1], c.blank); const h = F.heaviest(s, c.key); if (h) A.ok(h.called.quote.length > 5); }
 for (const f of s.flips) A.ok(/가벼운|초경량/.test(f.yes.quote) && /아니|않/.test(f.no.quote));
 A.ok(!s.items.some(i => /A16/.test(i.name) && i.says.every(x => /A14/.test(x.quote) && !/A16/.test(x.quote)))); // 남의 무게가 붙지 않는다
-for (const t of ['연결이 느립니다', '못 받았습니다', '무게가 적힌 적 없는']) A.ok(app.includes(t)); A.ok(home.includes('새 측정을 아직 받지 못했습니다') && home.includes('<noscript>'));
+for (const t of ['연결이 느립니다', '못 받았습니다', '무게가 적힌 적 없는']) A.ok(app.includes(t)); A.ok(app.includes('새 측정을 아직 받지 못했습니다') && home.includes('<noscript>'));
+// 첫 화면: 한 줄 소개 다음에 바로 들어 보기가 오고, AI 무게와 제조사 무게를 번갈아 드는 스위치가 있다
+A.ok(home.indexOf('class="lead"') < home.indexOf('id="try"') && home.indexOf('id="try"') < home.indexOf('id="go"') && /class="pick"[^]*data-w="7.9"[^]*data-w="9.9"/.test(home));
+A.ok(home.includes('class="law"') && home.includes('제665조')); for (const c of s.cats) A.ok(c.over5 <= c.called);
 // 제조사 공식 무게 대조: 합계가 맞고, 다르다고 센 답은 실제로 5% 넘게 다르며, 출처 주소가 있다
 const O = s.official; A.strictEqual(O.products.reduce((n, p) => n + p.light + p.heavy, 0), O.light + O.heavy); A.ok(O.said >= O.light + O.heavy && O.products.length >= 10);
 for (const p of O.products) { A.ok(/^https:\/\//.test(p.url) && p.kg > 0); for (const c of p.cases) A.ok(Math.abs(c.kg - p.kg) > p.kg * .05 && c.quote && c.q, p.name); }
