@@ -11,6 +11,8 @@ AI가 "가볍다"고 추천한 유모차·청소기·노트북·캐리어를, �
 ## 실행
 `npm start` → http://localhost:3200 (설치할 패키지 없음, Node 20 이상) · `npm test`
 
+`npm run build` — 모든 쪽을 완성된 HTML로 `dist/`에 내보냅니다. 배포본은 이 파일입니다.
+
 새 측정 주 갱신: `GENRANK_API_KEY=... npm run refresh` — 새 주가 없으면 아무것도 하지 않습니다. 키는 환경 변수로만 읽습니다.
 
 ## 쓴 GenRank API v2 경로
