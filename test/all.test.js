@@ -15,4 +15,12 @@ const s = require('../data/snapshot.json');
 for (const p of ['/', '/how', ...s.items.map(i => '/p/' + i.id.split('/').map(encodeURIComponent).join('/'))]) { const r = route(p, s, 'https://x'); A.ok(!r.status && /<title>.+<\/title>/.test(r.html) && r.html.includes('GenRank.com') && !/undefined|NaN/.test(r.html), p); }
 A.strictEqual(route('/p/없음', s, 'https://x').status, 404);
 A.strictEqual(new Set(s.items.map(i => i.id)).size, s.items.length);
+// 새로 더한 것: 찾기용 목록, 계산한 사실, 화면에 알리는 문장
+const F = require('../lib/find'), fs = require('fs'), app = fs.readFileSync(__dirname + '/../public/app.js', 'utf8'), home = route('/', s, 'https://x').html;
+A.strictEqual(JSON.parse(route('/items.json', s, 'https://x').html).items.length, s.items.length);
+for (const a of F.asked(s)) A.ok(a.nWith[1] <= a.nWith[0] && a.with < a.without && home.includes('무게를 안 적은 비율'));
+for (const c of s.cats) { A.strictEqual(c.asked[0] + c.unasked[0], c.light); A.strictEqual(c.asked[1] + c.unasked[1], c.blank); const h = F.heaviest(s, c.key); if (h) A.ok(h.called.quote.length > 5); }
+for (const f of s.flips) A.ok(/가벼운|초경량/.test(f.yes.quote) && /아니|않/.test(f.no.quote));
+A.ok(!s.items.some(i => /A16/.test(i.name) && i.says.every(x => /A14/.test(x.quote) && !/A16/.test(x.quote)))); // 남의 무게가 붙지 않는다
+for (const t of ['연결이 느립니다', '못 받았습니다', '무게가 적힌 적 없는']) A.ok(app.includes(t)); A.ok(home.includes('새 측정을 아직 받지 못했습니다') && home.includes('<noscript>'));
 console.log('ok', s.items.length);
