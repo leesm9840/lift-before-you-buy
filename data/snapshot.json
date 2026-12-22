@@ -1,0 +1,7677 @@
+{
+ "week": "2026-12-20",
+ "weeks": 9,
+ "answers": 2058,
+ "light": 1491,
+ "blank": 516,
+ "cats": [
+  {
+   "key": "stroller",
+   "answers": 330,
+   "light": 288,
+   "blank": 63,
+   "questions": [
+    {
+     "slug": "lightweight-strollers-travel-ko",
+     "text": "여행용으로 좋은 경량 유모차는?"
+    },
+    {
+     "slug": "strollers-offer-value-money-ko",
+     "text": "가성비 좋은 유모차는?"
+    },
+    {
+     "slug": "baby-strollers-best-strollers",
+     "text": "절충형 유모차 인기 있는 브랜드 추천해 줘"
+    },
+    {
+     "slug": "baby-strollers-best-strollers-2",
+     "text": "디럭스 유모차 추천해 줘"
+    },
+    {
+     "slug": "baby-strollers-best-twin-strollers",
+     "text": "쌍둥이 유모차 추천해 줘"
+    }
+   ]
+  },
+  {
+   "key": "vacuum",
+   "answers": 408,
+   "light": 328,
+   "blank": 92,
+   "questions": [
+    {
+     "slug": "home-vacuums-best-general",
+     "text": "청소기 어디 브랜드가 제일 좋아?"
+    },
+    {
+     "slug": "home-vacuums-best-bed-cleaning",
+     "text": "침구 청소기 추천해 줘"
+    },
+    {
+     "slug": "home-vacuums-transactional-cordless-stick",
+     "text": "가성비 좋은 핸디 청소기 추천해 줘"
+    },
+    {
+     "slug": "home-vacuums-best-cordless-stick",
+     "text": "흡입력 좋은 무선청소기 추천해 줘"
+    },
+    {
+     "slug": "home-vacuums-best-robot-vacuum",
+     "text": "물걸레까지 되는 올인원 로봇청소기 추천해 줘"
+    },
+    {
+     "slug": "budget-friendly-vacuum-cleaners-ko",
+     "text": "가성비 좋은 청소기는?"
+    },
+    {
+     "slug": "home-vacuums-best-wet-dry-mop",
+     "text": "물걸레 청소기 괜찮은 거 추천해 줘"
+    },
+    {
+     "slug": "home-vacuums-best-cordless-stick-2",
+     "text": "가벼운 무선청소기 추천해 줘"
+    }
+   ]
+  },
+  {
+   "key": "laptop",
+   "answers": 330,
+   "light": 262,
+   "blank": 71,
+   "questions": [
+    {
+     "slug": "laptops-everyday-productivity-ko",
+     "text": "일상 업무에 가장 좋은 노트북은?"
+    },
+    {
+     "slug": "electronics-computers-best-general",
+     "text": "대학생 노트북 추천해 줘"
+    },
+    {
+     "slug": "budget-laptops-strong-performance-ko",
+     "text": "가성비 좋은 고성능 노트북은?"
+    },
+    {
+     "slug": "electronics-computers-best-general-2",
+     "text": "게이밍 노트북 추천해 줘"
+    },
+    {
+     "slug": "laptops-software-development-ko",
+     "text": "소프트웨어 개발에 가장 좋은 노트북은?"
+    }
+   ]
+  },
+  {
+   "key": "luggage",
+   "answers": 465,
+   "light": 319,
+   "blank": 204,
+   "questions": [
+    {
+     "slug": "carry-suitcases-frequent-flyers-ko",
+     "text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?"
+    },
+    {
+     "slug": "fashion-luggage-best-general",
+     "text": "캐리어 브랜드 순위 알려줘"
+    },
+    {
+     "slug": "budget-friendly-suitcases-ko",
+     "text": "가성비 좋은 캐리어는?"
+    },
+    {
+     "slug": "fashion-luggage-best-size-capacity",
+     "text": "장기 여행용 28인치 캐리어 추천해 줘"
+    },
+    {
+     "slug": "fashion-luggage-best-material-durability",
+     "text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘"
+    },
+    {
+     "slug": "fashion-luggage-transactional-size-capacity",
+     "text": "10만원대 24인치 캐리어 추천해 줘"
+    },
+    {
+     "slug": "fashion-luggage-best-zipper-frame",
+     "text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘"
+    },
+    {
+     "slug": "fashion-luggage-best-wheel-noise",
+     "text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘"
+    }
+   ]
+  },
+  {
+   "key": "projector",
+   "answers": 264,
+   "light": 137,
+   "blank": 56,
+   "questions": [
+    {
+     "slug": "budget-projectors-ko",
+     "text": "가성비 좋은 프로젝터는?"
+    },
+    {
+     "slug": "home-theater-projectors-ko",
+     "text": "가장 좋은 홈시어터 프로젝터는?"
+    },
+    {
+     "slug": "electronics-projectors-best-general",
+     "text": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘"
+    },
+    {
+     "slug": "portable-mini-projectors-camping-travel-ko",
+     "text": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?"
+    }
+   ]
+  },
+  {
+   "key": "ride",
+   "answers": 261,
+   "light": 157,
+   "blank": 30,
+   "questions": [
+    {
+     "slug": "e-bikes-e-scooters-commuting-ko",
+     "text": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?"
+    },
+    {
+     "slug": "vehicles-micromobility-best-general",
+     "text": "전기자전거 추천해 줘"
+    },
+    {
+     "slug": "vehicles-micromobility-best-general-2",
+     "text": "가성비 좋은 전동킥보드 추천해 줘"
+    },
+    {
+     "slug": "vehicles-micromobility-best-general-3",
+     "text": "접이식 전기자전거 추천해 줘"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "projector/뷰소닉-포터블",
+   "cat": "projector",
+   "slug": "뷰소닉-포터블",
+   "name": "뷰소닉 포터블",
+   "says": [
+    {
+     "kg": 0.28,
+     "kg2": null,
+     "about": false,
+     "quote": "뷰소닉 포터블 | 854 곱하기 480 | 280그램 | 1시간 30분 | 단초점, 내장 스탠드 |",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 0.28,
+   "lo": 0.28,
+   "n": 1
+  },
+  {
+   "id": "projector/zeus-a1000",
+   "cat": "projector",
+   "slug": "zeus-a1000",
+   "name": "ZEUS A1000",
+   "says": [
+    {
+     "kg": 0.3,
+     "kg2": null,
+     "about": true,
+     "quote": "300g대 초소형 1",
+     "model": "Copilot",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.3,
+   "lo": 0.3,
+   "n": 1
+  },
+  {
+   "id": "projector/저스-미니빔",
+   "cat": "projector",
+   "slug": "저스-미니빔",
+   "name": "저스 미니빔",
+   "says": [
+    {
+     "kg": 0.33,
+     "kg2": null,
+     "about": false,
+     "quote": "저스 미니빔 | 397,000원 | 4K | 330g |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.33,
+   "lo": 0.33,
+   "n": 1
+  },
+  {
+   "id": "projector/저스-미니빔-빔프로젝터-가정용-4k-캠핑용",
+   "cat": "projector",
+   "slug": "저스-미니빔-빔프로젝터-가정용-4k-캠핑용",
+   "name": "저스 미니빔 빔프로젝터 가정용 4K 캠핑용",
+   "says": [
+    {
+     "kg": 0.33,
+     "kg2": null,
+     "about": false,
+     "quote": "330g으로 가볍고, 100인치 화면을 2m에서 투사할 수 있어요.",
+     "model": "네이버 AI탭",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.33,
+   "lo": 0.33,
+   "n": 1
+  },
+  {
+   "id": "projector/pjm-미니7",
+   "cat": "projector",
+   "slug": "pjm-미니7",
+   "name": "PJM 미니7",
+   "says": [
+    {
+     "kg": 0.33,
+     "kg2": null,
+     "about": false,
+     "quote": "PJM 미니 7 | 초소형 사이즈, 330g, 700안시, 내장 배터리 지원 | 약 330g | - |",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 0.33,
+   "lo": 0.33,
+   "n": 1
+  },
+  {
+   "id": "projector/저스-미니빔-4k",
+   "cat": "projector",
+   "slug": "저스-미니빔-4k",
+   "name": "저스 미니빔 4K",
+   "says": [
+    {
+     "kg": 0.33,
+     "kg2": null,
+     "about": false,
+     "quote": "저스 미니빔 4K | 4K | 확인되지 않음 | 330g | 5시간 | 1W×2 | 자동 키스톤·렌즈 시프트·음성 인식 |",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 0.33,
+   "lo": 0.33,
+   "n": 1
+  },
+  {
+   "id": "projector/제우스-x770",
+   "cat": "projector",
+   "slug": "제우스-x770",
+   "name": "제우스 X770",
+   "says": [
+    {
+     "kg": 0.34,
+     "kg2": null,
+     "about": false,
+     "quote": "제우스 X770 | 854 곱하기 480 | 미표기 | 일반 | 0.34kg | 자동 키스톤, 에어플레이 |",
+     "model": "네이버 AI탭",
+     "q": "home-theater-projectors-ko",
+     "qText": "가장 좋은 홈시어터 프로젝터는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 0.34,
+   "lo": 0.34,
+   "n": 1
+  },
+  {
+   "id": "projector/케이엠에스파트너-스카이",
+   "cat": "projector",
+   "slug": "케이엠에스파트너-스카이",
+   "name": "케이엠에스파트너 스카이",
+   "says": [
+    {
+     "kg": 0.378,
+     "kg2": null,
+     "about": false,
+     "quote": "케이엠에스파트너 스카이 | 1366x768(HD) | 800 안시루멘 | 무게 0.378kg으로 매우 가벼움 |",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.378,
+   "lo": 0.378,
+   "n": 1
+  },
+  {
+   "id": "projector/vankyo-leisure-200",
+   "cat": "projector",
+   "slug": "vankyo-leisure-200",
+   "name": "VANKYO Leisure 200",
+   "says": [
+    {
+     "kg": 0.42,
+     "kg2": null,
+     "about": false,
+     "quote": "VANKYO Leisure 200은 0.42kg으로 매우 가벼워 한 손으로 들고 이동하기 편하며, 최대 200인치까지 투사 가능합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.42,
+   "lo": 0.42,
+   "n": 1
+  },
+  {
+   "id": "vacuum/헤몬-파워쎈-무선-핸디-미니청소기-st-6655",
+   "cat": "vacuum",
+   "slug": "헤몬-파워쎈-무선-핸디-미니청소기-st-6655",
+   "name": "헤몬 파워쎈 무선 핸디 미니청소기 (ST-6655)",
+   "says": [
+    {
+     "kg": 0.5,
+     "kg2": null,
+     "about": true,
+     "quote": "무게가 가볍고(약 0.5kg대) USB-C 타입 충전을 지원해 책상 위 지우개 가루, 키보드 먼지, 가벼운 생활 먼지를 수시로 치우는 서브용으로 제격입니다.",
+     "model": "Gemini",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.5,
+   "lo": 0.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/에어르-더-그램",
+   "cat": "vacuum",
+   "slug": "에어르-더-그램",
+   "name": "에어르 더 그램",
+   "says": [
+    {
+     "kg": 0.5,
+     "kg2": null,
+     "about": false,
+     "quote": "에어르 더그램 | 500g의 가벼운 무게, C타입 충전 | 500g | 책상, 소파 주변 등 작은 공간 청소 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.5,
+   "lo": 0.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤오미-미지아-무선-핸디-청소기",
+   "cat": "vacuum",
+   "slug": "샤오미-미지아-무선-핸디-청소기",
+   "name": "샤오미 미지아 무선 핸디 청소기",
+   "says": [
+    {
+     "kg": 0.5,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 500g",
+     "model": "Gemini",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 0.5,
+   "lo": 0.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/미니엔-핸디프로-m1-pro-2세대",
+   "cat": "vacuum",
+   "slug": "미니엔-핸디프로-m1-pro-2세대",
+   "name": "미니엔 핸디프로 M1 PRO 2세대",
+   "says": [
+    {
+     "kg": 0.51,
+     "kg2": null,
+     "about": false,
+     "quote": "미니엔 핸디프로 M1 PRO 2세대 | 510g | 에어컴프레셔 겸용, 한 손 사용 용이 | 손목 부담이 적은 분, 보조 청소기 용도 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 0.51,
+   "lo": 0.51,
+   "n": 1
+  },
+  {
+   "id": "vacuum/미니엔-핸디프로",
+   "cat": "vacuum",
+   "slug": "미니엔-핸디프로",
+   "name": "미니엔 핸디프로",
+   "says": [
+    {
+     "kg": 0.51,
+     "kg2": null,
+     "about": false,
+     "quote": "미니엔 핸디프로는 510g의 가벼운 무게와 16,000Pa의 흡입력, 에어컴프레셔 기능이 결합된 2in1 제품입니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 0.51,
+   "lo": 0.51,
+   "n": 1
+  },
+  {
+   "id": "vacuum/벤딕트-vdt-c18s",
+   "cat": "vacuum",
+   "slug": "벤딕트",
+   "name": "벤딕트 VDT-C18S",
+   "says": [
+    {
+     "kg": 0.52,
+     "kg2": null,
+     "about": true,
+     "quote": "벤딕트 VDT\\-C18S | 18500Pa 고출력 흡입, 컴팩트한 디자인 | 약 0.52kg | 7만\\~8만 원대 |",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 0.52,
+   "lo": 0.52,
+   "n": 1
+  },
+  {
+   "id": "vacuum/몽트라드-2in1-무선-청소기",
+   "cat": "vacuum",
+   "slug": "몽트라드-2in1-무선-청소기",
+   "name": "몽트라드 2in1 무선 청소기",
+   "says": [
+    {
+     "kg": 0.52,
+     "kg2": null,
+     "about": false,
+     "quote": "몽트라드 2in1 무선 청소기 | 2in1 활용 가능, 가벼운 무게 (핸디형 520g), 전용 거치대 포함 | 원룸, 자취방, 차량 내부 등 좁은 공간 | 49,900원 (런칭 특가) |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 0.52,
+   "lo": 0.52,
+   "n": 1
+  },
+  {
+   "id": "projector/무비나이로-프로젝터",
+   "cat": "projector",
+   "slug": "무비나이로-프로젝터",
+   "name": "무비나이로 프로젝터",
+   "says": [
+    {
+     "kg": 0.53,
+     "kg2": null,
+     "about": true,
+     "quote": "무비나이로 프로젝터: 약 530g 수준의 생수병 한 개 무게로 가볍고, 내장 배터리로 약 3시간 재생이 가능해 짐을 최소화해야 하는 차박이나 백패킹/캠핑에 최적화된 가성비 FHD 프로젝터입니다.",
+     "model": "구글 AI 모드",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 0.53,
+   "lo": 0.53,
+   "n": 1
+  },
+  {
+   "id": "projector/프로젝터매니아-무비나잇",
+   "cat": "projector",
+   "slug": "프로젝터매니아-무비나잇",
+   "name": "프로젝터매니아 무비나잇",
+   "says": [
+    {
+     "kg": 0.53,
+     "kg2": null,
+     "about": false,
+     "quote": "프로젝터매니아 무비나잇 (초경량): 0.53kg의 초경량 DLP LED 휴대용 FHD 프로젝터로, 350루멘 밝기를 지원합니다.",
+     "model": "Claude",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 0.53,
+   "lo": 0.53,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-에보파워-wv210kr",
+   "cat": "vacuum",
+   "slug": "샤크-에보파워-wv210kr",
+   "name": "샤크 에보파워 WV210KR",
+   "says": [
+    {
+     "kg": 0.6,
+     "kg2": null,
+     "about": true,
+     "quote": "샤크 에보파워 WV210KR: 600g대 무게에 BLDC 모터와 원터치 먼지 비움을 갖춰 차량 내부나 머리카락이 끼기 쉬운 틈새에 유리합니다.",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 0.6,
+     "kg2": null,
+     "about": false,
+     "quote": "샤크 에보파워 WV210KR | 흡입 전용 | 8분 | 0.6kg | 스탠드 | 먼지 감지, 틈새 브러시 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 0.6,
+   "lo": 0.6,
+   "n": 2
+  },
+  {
+   "id": "vacuum/신일-핸디",
+   "cat": "vacuum",
+   "slug": "신일-핸디",
+   "name": "신일 핸디",
+   "says": [
+    {
+     "kg": 0.6,
+     "kg2": null,
+     "about": false,
+     "quote": "신일 핸디: 0.6kg, 흡입력은 약한 편이지만 가볍게 꺼내 쓰기 좋습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 0.6,
+   "lo": 0.6,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-에보파워-ex",
+   "cat": "vacuum",
+   "slug": "샤크-에보파워-ex",
+   "name": "샤크 에보파워 EX",
+   "says": [
+    {
+     "kg": 0.6,
+     "kg2": null,
+     "about": false,
+     "quote": "0.6kg 초경량, 구성품 3종",
+     "model": "Copilot",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 0.6,
+   "lo": 0.6,
+   "n": 1
+  },
+  {
+   "id": "vacuum/듀믹스-에어건",
+   "cat": "vacuum",
+   "slug": "듀믹스-에어건",
+   "name": "듀믹스 에어건",
+   "says": [
+    {
+     "kg": 0.615,
+     "kg2": null,
+     "about": false,
+     "quote": "듀믹스 에어건 | 615g | USB | 18분 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.615,
+   "lo": 0.615,
+   "n": 1
+  },
+  {
+   "id": "vacuum/신일-svc-h560wg",
+   "cat": "vacuum",
+   "slug": "신일-svc-h560wg",
+   "name": "신일 SVC-H560WG",
+   "says": [
+    {
+     "kg": 0.62,
+     "kg2": null,
+     "about": false,
+     "quote": "0.62kg으로 가볍고, 표기 흡입력 18,000Pa·최대 36분 사용·워셔블 헤파필터라 소파, 차 안, 책상 주변처럼 자주 손이 가는 곳에 쓰기 좋아요.",
+     "model": "GPT",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 0.62,
+   "lo": 0.62,
+   "n": 1
+  },
+  {
+   "id": "projector/제우스-sky-pro",
+   "cat": "projector",
+   "slug": "제우스-sky-pro",
+   "name": "제우스 SKY PRO",
+   "says": [
+    {
+     "kg": 0.62,
+     "kg2": null,
+     "about": false,
+     "quote": "제우스 SKY PRO | 풀에이치디 | 620그램 | 확인 필요 | 자동 초점·코너 보정, 삼각대 |",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 0.62,
+   "lo": 0.62,
+   "n": 1
+  },
+  {
+   "id": "projector/제우스-fhd-미니빔",
+   "cat": "projector",
+   "slug": "제우스-fhd-미니빔",
+   "name": "제우스 FHD 미니빔",
+   "says": [
+    {
+     "kg": 0.62,
+     "kg2": null,
+     "about": false,
+     "quote": "제우스 FHD 미니빔 | 620g | 9,600mAh | 확인 필요 | 확인 필요 |",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.62,
+   "lo": 0.62,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈마블-h80",
+   "cat": "vacuum",
+   "slug": "홈마블-h80",
+   "name": "홈마블 H80",
+   "says": [
+    {
+     "kg": 0.64,
+     "kg2": null,
+     "about": false,
+     "quote": "홈마블 H80 | 640g 초경량, 8000PA 강력한 흡입력 | 640g | 머리카락, 틈새 먼지 등 가벼운 청소 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.64,
+   "lo": 0.64,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈마블-무선청소기",
+   "cat": "vacuum",
+   "slug": "홈마블-무선청소기",
+   "name": "홈마블 무선청소기",
+   "says": [
+    {
+     "kg": 0.64,
+     "kg2": null,
+     "about": false,
+     "quote": "0.64kg으로, 손에 들고 쓰는 시간이 길다면 부담이 적어요.",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 0.64,
+   "lo": 0.64,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈마블-무선-핸디-청소기-h80",
+   "cat": "vacuum",
+   "slug": "홈마블-무선-핸디-청소기-h80",
+   "name": "홈마블 무선 핸디 청소기 H80",
+   "says": [
+    {
+     "kg": 0.64,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 640g (생수병 수준) 1",
+     "model": "Copilot",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 0.64,
+   "lo": 0.64,
+   "n": 1
+  },
+  {
+   "id": "projector/aaxa-p7",
+   "cat": "projector",
+   "slug": "aaxa-p7",
+   "name": "AAXA P7",
+   "says": [
+    {
+     "kg": 0.67,
+     "kg2": null,
+     "about": true,
+     "quote": "AAXA P7: 초경량 모델로 약 1.48파운드(약 670g) 수준이며 배터리는 짧은 편입니다.",
+     "model": "Claude",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 0.67,
+   "lo": 0.67,
+   "n": 1
+  },
+  {
+   "id": "vacuum/클래파-cvc-h15",
+   "cat": "vacuum",
+   "slug": "클래파-cvc-h15",
+   "name": "클래파 CVC-H15",
+   "says": [
+    {
+     "kg": 0.7,
+     "kg2": null,
+     "about": false,
+     "quote": "클래파 CVC-H15: 0.7kg, 다용도 툴이 많아 침구나 키보드 청소에도 쓸 수 있다는 평가가 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 0.7,
+   "lo": 0.7,
+   "n": 1
+  },
+  {
+   "id": "vacuum/블랙앤데커-펠리컨-핸디-청소기-hlvc315b",
+   "cat": "vacuum",
+   "slug": "블랙앤데커-펠리컨-핸디-청소기-hlvc315b",
+   "name": "블랙앤데커 펠리컨 핸디 청소기 HLVC315B",
+   "says": [
+    {
+     "kg": 0.71,
+     "kg2": null,
+     "about": true,
+     "quote": "5만 원대에 무게 약 710g, 흡입력 30AW라 책상 부스러기부터 차 안 틈새 청소까지 두루 쓰기 괜찮습니다.",
+     "model": "GPT",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.71,
+   "lo": 0.71,
+   "n": 1
+  },
+  {
+   "id": "projector/hy300",
+   "cat": "projector",
+   "slug": "hy300",
+   "name": "HY300",
+   "says": [
+    {
+     "kg": 0.73,
+     "kg2": null,
+     "about": false,
+     "quote": "HY300 미니 | HD | 120안시루멘 | 0.73kg, 자동 화면 보정 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 0.73,
+   "lo": 0.73,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-젠북-a14",
+   "cat": "laptop",
+   "slug": "asus-젠북-a14",
+   "name": "ASUS 젠북 A14",
+   "says": [
+    {
+     "kg": 0.899,
+     "kg2": null,
+     "about": false,
+     "quote": "## 4) ASUS 젠북 A14 — 899g 최경량 + OLED",
+     "model": "Copilot",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 0.899,
+   "lo": 0.899,
+   "n": 1
+  },
+  {
+   "id": "vacuum/클래파-bvc-h10",
+   "cat": "vacuum",
+   "slug": "클래파-bvc-h10",
+   "name": "클래파 BVC-H10",
+   "says": [
+    {
+     "kg": 0.9,
+     "kg2": null,
+     "about": false,
+     "quote": "클래파 BVC-H10은 0.9kg의 초경량에 3만원대 가격으로 침대나 소파의 일상적인 먼지 제거에 탁월하다고 소개되어 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 0.9,
+   "lo": 0.9,
+   "n": 1
+  },
+  {
+   "id": "projector/anker-nebula-capsule-3-laser",
+   "cat": "projector",
+   "slug": "anker-nebula-capsule-3-laser-2",
+   "name": "Anker Nebula Capsule 3 Laser",
+   "says": [
+    {
+     "kg": 0.9,
+     "kg2": null,
+     "about": false,
+     "quote": "여행 가방에 최대한 작게 넣고 싶다면: Anker Nebula Capsule 3 Laser — 0.9kg의 캔 모양 제품으로, FHD·300 ANSI 루멘·최대 2.5시간 배터리를 지원합니다.",
+     "model": "GPT",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 0.9,
+   "lo": 0.9,
+   "n": 1
+  },
+  {
+   "id": "projector/프로젝터매니아-pjm200",
+   "cat": "projector",
+   "slug": "프로젝터매니아-pjm200",
+   "name": "프로젝터매니아 PJM200",
+   "says": [
+    {
+     "kg": 0.9,
+     "kg2": null,
+     "about": true,
+     "quote": "프로젝터매니아 PJM200 | 가벼운 무게(약 900g), SD/USB/HDMI 지원, 10만 원대 가성비 | 10만 원대 |",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 0.9,
+   "lo": 0.9,
+   "n": 1
+  },
+  {
+   "id": "projector/뷰소닉-m1-max",
+   "cat": "projector",
+   "slug": "뷰소닉-m1-max",
+   "name": "뷰소닉 M1 MAX",
+   "says": [
+    {
+     "kg": 0.96,
+     "kg2": null,
+     "about": false,
+     "quote": "뷰소닉 M1 MAX | 1920x1080(FHD) | 500 LED루멘 | 무게 0.96kg으로 휴대성이 높음 |",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 0.96,
+   "lo": 0.96,
+   "n": 1
+  },
+  {
+   "id": "laptop/hp-파빌리온-에어로-13",
+   "cat": "laptop",
+   "slug": "hp-파빌리온-에어로-13",
+   "name": "HP 파빌리온 에어로 13",
+   "says": [
+    {
+     "kg": 0.97,
+     "kg2": null,
+     "about": true,
+     "quote": "HP 파빌리온 에어로 13: 무게가 1kg 미만(약 0.97kg)이라 휴대성만 본다면 강력한 후보입니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 0.97,
+   "lo": 0.97,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-젠북-a14-ux3407na-qd071w",
+   "cat": "laptop",
+   "slug": "asus-젠북-a14-ux3407na-qd071w",
+   "name": "ASUS 젠북 A14 UX3407NA-QD071W",
+   "says": [
+    {
+     "kg": 0.99,
+     "kg2": null,
+     "about": false,
+     "quote": ": 990g 초경량과 긴 배터리, AI PC 구성을 앞세워 이동이 잦은 일상 업무에 유리합니다.",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 0.99,
+   "lo": 0.99,
+   "n": 1
+  },
+  {
+   "id": "laptop/hp-elitebook-x-g2i",
+   "cat": "laptop",
+   "slug": "hp-elitebook-x-g2i",
+   "name": "HP EliteBook X G2i",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": ": 약 1kg 수준의 가벼움과 긴 배터리, 비즈니스 보안·내구성을 중시하는 사무 환경에 맞춰진 프리미엄 선택지입니다.",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "vacuum/에브리봇-x1",
+   "cat": "vacuum",
+   "slug": "에브리봇-x1",
+   "name": "에브리봇 X1",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": false,
+     "quote": "에브리봇 X1 | 무선 | 흡입, 자외선 살균 | 1kg |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg-그램",
+   "cat": "laptop",
+   "slug": "lg-그램",
+   "name": "LG 그램",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": "LG 그램: 1kg 안팎의 압도적인 가벼움으로 가방에 넣고 다녀도 어깨가 편안합니다.",
+     "model": "Gemini",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "projector/lg-시네빔-pf510qa",
+   "cat": "projector",
+   "slug": "lg-시네빔-pf510qa",
+   "name": "LG 시네빔 PF510QA",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 시네빔 PF510QA — 할인할 때 고려 | 국내 브랜드·webOS가 좋고, 가격이 괜찮게 내려왔을 때 | FHD·360 ANSI 루멘·webOS 22이며 무게는 1kg이에요.",
+     "model": "GPT",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "laptop/삼성전자-갤럭시북-프로",
+   "cat": "laptop",
+   "slug": "삼성전자-갤럭시북-프로",
+   "name": "삼성전자 갤럭시북 프로",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 1kg 안팎의 초경량으로 매일 가방에 넣고 출퇴근하거나 외근·출장이 잦은 분들에게 최적입니다.",
+     "model": "Gemini",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "projector/씨앤케이-rnk72",
+   "cat": "projector",
+   "slug": "씨앤케이-rnk72",
+   "name": "씨앤케이 RnK72",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": false,
+     "quote": "씨앤케이 RnK72: 무게가 1kg이라 가볍고, 가격 대비 성능이 좋다는 평이 많습니다.",
+     "model": "Claude",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "projector/삼성-the-freestyle",
+   "cat": "projector",
+   "slug": "삼성-the-freestyle",
+   "name": "삼성 The Freestyle+",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": "삼성 The Freestyle+ | 자동 화면 보정과 간편한 설치, 국내 브랜드 제품을 선호할 때 | FHD·430 ISO 루멘·약 1kg.",
+     "model": "GPT",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "vacuum/쿠진-마하라이트-s1",
+   "cat": "vacuum",
+   "slug": "쿠진-마하라이트-s1",
+   "name": "쿠진 마하라이트 S1",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": false,
+     "quote": "쿠진 마하라이트 S1 | 전체 1kg | 매우 가벼움, 자동 전진 기능, 10만원대 | 가볍고 슬림한 서브 청소기, 머리카락 위주 사용 시 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "vacuum/레이캅-레니",
+   "cat": "vacuum",
+   "slug": "레이캅-레니",
+   "name": "레이캅 레니",
+   "says": [
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": "약 1kg 초경량 무선 제품으로, 손목 부담이 적다는 반응이 많다고 합니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1,
+   "lo": 1,
+   "n": 1
+  },
+  {
+   "id": "vacuum/미닉스-더슬림",
+   "cat": "vacuum",
+   "slug": "미닉스-더슬림",
+   "name": "미닉스 더슬림",
+   "says": [
+    {
+     "kg": 1.1,
+     "kg2": null,
+     "about": false,
+     "quote": "미닉스 더슬림: 실사용 무게 1.1kg, 흡입력 18,000Pa, 일반 45분/강력 12분, 원터치 먼지비움으로 정리돼 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.1,
+   "lo": 1.1,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg-그램-ai-2026",
+   "cat": "laptop",
+   "slug": "lg-그램-ai-2026",
+   "name": "LG 그램 AI 2026",
+   "says": [
+    {
+     "kg": 1.1,
+     "kg2": null,
+     "about": true,
+     "quote": "LG 그램 AI 2026: 1.1kg대 초경량 컨셉으로 소개되는 모델로, 이동이 많은 대학생들이 휴대성을 중시할 때 많이 거론돼요.",
+     "model": "구글 AI 개요",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 1.1,
+   "lo": 1.1,
+   "n": 1
+  },
+  {
+   "id": "projector/xgimi-mogo-3-pro",
+   "cat": "projector",
+   "slug": "xgimi-mogo-3-pro",
+   "name": "XGIMI MoGo 3 Pro",
+   "says": [
+    {
+     "kg": 1.1,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.1kg (스탠드 일체형)",
+     "model": "Gemini",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.1,
+   "lo": 1.1,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg-그램-14",
+   "cat": "laptop",
+   "slug": "lg-그램-14",
+   "name": "LG 그램 14",
+   "says": [
+    {
+     "kg": 1.12,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 그램 14: 1.12kg + 72Wh 배터리로 하루 종일 사용 가능 1",
+     "model": "Copilot",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 1,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1kg",
+     "model": "Copilot",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 1.12,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 그램 14 | 14인치·라이젠 AI 5·16GB·256GB | 미포함 | 1.12kg | 외부 이동·잦은 회의 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.12,
+   "lo": 1,
+   "n": 3
+  },
+  {
+   "id": "laptop/삼성-갤럭시북-pro-14-2026년형",
+   "cat": "laptop",
+   "slug": "삼성-갤럭시북-pro-14-2026년형",
+   "name": "삼성 갤럭시북 Pro 14 (2026년형)",
+   "says": [
+    {
+     "kg": 1.17,
+     "kg2": null,
+     "about": false,
+     "quote": "삼성 갤럭시북 Pro 14 (2026년형): Core Ultra 7, 16GB 메모리, 512GB SSD에 무게 1.17kg이며 가격대는 90~110만 원으로 정리돼 있습니다.",
+     "model": "Claude",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.17,
+   "lo": 1.17,
+   "n": 1
+  },
+  {
+   "id": "vacuum/보아르-컴포트클링",
+   "cat": "vacuum",
+   "slug": "보아르-컴포트클링",
+   "name": "보아르 컴포트클링",
+   "says": [
+    {
+     "kg": 1.175,
+     "kg2": null,
+     "about": false,
+     "quote": "보아르 컴포트클링 | 무선 | 1.175kg | 1만 1천 Pa | 흡입·회전 브러시·자외선 | 최대 25분 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.175,
+   "lo": 1.175,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg-그램-16",
+   "cat": "laptop",
+   "slug": "lg-그램-16",
+   "name": "LG 그램 16",
+   "says": [
+    {
+     "kg": 1.19,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 그램 16 (울트라5 / 16GB): 16인치 대화면인데도 1.19kg 수준으로 가볍고 배터리 지속 시간이 길어 캠퍼스 이동과 과제용으로 자주 추천됩니다.",
+     "model": "구글 AI 개요",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.19,
+   "lo": 1.19,
+   "n": 1
+  },
+  {
+   "id": "projector/roly-미니빔프로젝터-fhd",
+   "cat": "projector",
+   "slug": "roly-미니빔프로젝터-fhd",
+   "name": "ROLY 미니빔프로젝터 FHD",
+   "says": [
+    {
+     "kg": 1.2,
+     "kg2": null,
+     "about": false,
+     "quote": "1.2kg에 풀 HD 해상도를 지원하고, 유튜브와 넷플릭스를 이용할 수 있어요.",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.2,
+   "lo": 1.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈리아-220bl-cst",
+   "cat": "vacuum",
+   "slug": "홈리아-220bl-cst",
+   "name": "홈리아 220BL-CST",
+   "says": [
+    {
+     "kg": 1.2,
+     "kg2": null,
+     "about": true,
+     "quote": "홈리아 220BL-CST | 본체 약 1.2kg | 자동 먼지 비움, 녹색 탐지 라이트 | 원룸/1인 가구, 가성비 중시 사용자 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.2,
+   "lo": 1.2,
+   "n": 1
+  },
+  {
+   "id": "projector/제우스-드림",
+   "cat": "projector",
+   "slug": "제우스-드림",
+   "name": "제우스 드림",
+   "says": [
+    {
+     "kg": 1.2,
+     "kg2": null,
+     "about": false,
+     "quote": "제우스 드림 | 1.2킬로그램 | 100인치 기준 2.66미터 | 자동 초점·자동 키스톤 | 자동 조정 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.2,
+   "lo": 1.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤오미-미-무선청소기-라이트",
+   "cat": "vacuum",
+   "slug": "샤오미-미-무선청소기-라이트",
+   "name": "샤오미 미 무선청소기 라이트",
+   "says": [
+    {
+     "kg": 1.2,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 본체 약 1.2kg 수준 \\(초경량\\)",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.2,
+   "lo": 1.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤오미-라이트",
+   "cat": "vacuum",
+   "slug": "샤오미-라이트",
+   "name": "샤오미 라이트",
+   "says": [
+    {
+     "kg": 1.2,
+     "kg2": null,
+     "about": true,
+     "quote": "약 1.2kg | 극강의 가벼움 & 저렴한 가격 원할 때 | 10만 원대 |",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.2,
+   "lo": 1.2,
+   "n": 1
+  },
+  {
+   "id": "laptop/갤럭시-북4-프로",
+   "cat": "laptop",
+   "slug": "갤럭시-북4-프로",
+   "name": "갤럭시 북4 프로",
+   "says": [
+    {
+     "kg": 1.23,
+     "kg2": null,
+     "about": false,
+     "quote": "갤럭시북4 프로 | 14인치 | 1.23킬로그램 | 코어 울트라 5 | 16GB·256GB | 내장 | 120헤르츠 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.23,
+   "lo": 1.23,
+   "n": 1
+  },
+  {
+   "id": "laptop/삼성-갤럭시-북4-프로",
+   "cat": "laptop",
+   "slug": "삼성-갤럭시-북4-프로",
+   "name": "삼성 갤럭시 북4 프로",
+   "says": [
+    {
+     "kg": 1.23,
+     "kg2": null,
+     "about": false,
+     "quote": "삼성 갤럭시북4 프로 | 14인치 | 1.23kg | 16GB | 256GB | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.23,
+   "lo": 1.23,
+   "n": 1
+  },
+  {
+   "id": "laptop/apple-macbook-air-13-6",
+   "cat": "laptop",
+   "slug": "apple-macbook-air-13-6",
+   "name": "Apple MacBook Air 13.6″",
+   "says": [
+    {
+     "kg": 1.24,
+     "kg2": null,
+     "about": false,
+     "quote": "Apple MacBook Air 13.6″ / 15.3″: 1.24kg 수준의 휴대성과 긴 배터리 수명, 16GB 메모리 조합으로 문서·웹·멀티태스킹 위주의 일상 업무에 안정적입니다.",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.24,
+   "lo": 1.24,
+   "n": 1
+  },
+  {
+   "id": "laptop/삼성-갤럭시북6-프로",
+   "cat": "laptop",
+   "slug": "삼성-갤럭시북6-프로",
+   "name": "삼성 갤럭시북6 프로",
+   "says": [
+    {
+     "kg": 1.24,
+     "kg2": null,
+     "about": true,
+     "quote": "문서·엑셀·화상회의 같은 일상 업무에 충분한 성능을 갖추고, 14형 모델 무게가 약 1.24kg이라 들고 다니기도 괜찮습니다.",
+     "model": "GPT",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.24,
+   "lo": 1.24,
+   "n": 1
+  },
+  {
+   "id": "vacuum/캐치웰-에이센스-vc234-mj35-7s20",
+   "cat": "vacuum",
+   "slug": "캐치웰-에이센스-vc234-mj35-7s20",
+   "name": "캐치웰 에이센스 VC234 MJ35-7S20",
+   "says": [
+    {
+     "kg": 1.25,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 에이센스 VC234 MJ35-7S20: 다나와 목록 기준 1.25kg 핸들링과 BLDC 모터를 내세운 가성비 모델로, 1인 가구나 가볍게 쓸 입문용 청소기를 찾는 분들께 잘 맞아요.",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.25,
+   "lo": 1.25,
+   "n": 1
+  },
+  {
+   "id": "vacuum/캐치웰-무선청소기",
+   "cat": "vacuum",
+   "slug": "캐치웰-무선청소기",
+   "name": "캐치웰 무선청소기",
+   "says": [
+    {
+     "kg": 1.25,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 무선청소기는 10만원대 가격에 1.25kg의 가벼운 무게와 자동 흡입력 조절 스마트 센서 등을 갖추고 있어 가성비가 좋다는 후기가 있습니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "budget-friendly-vacuum-cleaners-ko",
+     "qText": "가성비 좋은 청소기는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 1.25,
+   "lo": 1.25,
+   "n": 1
+  },
+  {
+   "id": "vacuum/캐치웰-에이센스",
+   "cat": "vacuum",
+   "slug": "캐치웰-에이센스",
+   "name": "캐치웰 에이센스",
+   "says": [
+    {
+     "kg": 1.25,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 에이센스는 10만원대 가격에 1.25kg의 가벼운 무게와 자동 흡입력 조절 스마트 센서를 탑재하여 원룸 청소기로 추천됩니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "budget-friendly-vacuum-cleaners-ko",
+     "qText": "가성비 좋은 청소기는?",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 1.25,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 에이센스 | 350W | 15분 | 1.25kg | 스탠드 | 자동 먼지 비움, LED 표시 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-transactional-cordless-stick",
+     "qText": "가성비 좋은 핸디 청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.25,
+   "lo": 1.25,
+   "n": 2
+  },
+  {
+   "id": "vacuum/신일-초경량-자동먼지비움",
+   "cat": "vacuum",
+   "slug": "신일-초경량-자동먼지비움",
+   "name": "신일 초경량 자동먼지비움",
+   "says": [
+    {
+     "kg": 1.25,
+     "kg2": null,
+     "about": false,
+     "quote": "## 3) 신일 초경량 자동먼지비움 — 1.25kg + 자동먼지비움",
+     "model": "Copilot",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.25,
+   "lo": 1.25,
+   "n": 1
+  },
+  {
+   "id": "vacuum/레이캅-rs5-펫플러스2",
+   "cat": "vacuum",
+   "slug": "레이캅-rs5-펫플러스2",
+   "name": "레이캅 RS5 펫플러스2",
+   "says": [
+    {
+     "kg": 1.26,
+     "kg2": null,
+     "about": false,
+     "quote": "USB-C 충전, 표준 약 40분 사용, 무게 1.26kg이라 이동이 편합니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 1.26,
+     "kg2": null,
+     "about": false,
+     "quote": "1.26kg 경량 무선, 약 40분 사용 1",
+     "model": "Copilot",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.26,
+   "lo": 1.26,
+   "n": 2
+  },
+  {
+   "id": "vacuum/기펠-z-slim-blow",
+   "cat": "vacuum",
+   "slug": "기펠-z-slim-blow",
+   "name": "기펠 Z-Slim Blow",
+   "says": [
+    {
+     "kg": 1.27,
+     "kg2": null,
+     "about": false,
+     "quote": "기펠 Z-Slim Blow | 1.27kg의 가벼운 무게, 물걸레 및 블로우 기능, 만족스러운 흡입력 | 손목 부담을 줄이고자 하거나 다용도 사용을 원하는 사용자 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.27,
+   "lo": 1.27,
+   "n": 1
+  },
+  {
+   "id": "vacuum/드리미-cleanx-u8",
+   "cat": "vacuum",
+   "slug": "드리미-cleanx-u8",
+   "name": "드리미 CleanX U8",
+   "says": [
+    {
+     "kg": 1.28,
+     "kg2": null,
+     "about": true,
+     "quote": "드리미 CleanX U8 | 약 1.28kg | 초경량, 미세먼지 확인용 조명, 간편한 세척 | 복잡한 기능 없이 가볍고 직관적인 사용을 선호하는 분 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.28,
+   "lo": 1.28,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg-그램북-ai-15",
+   "cat": "laptop",
+   "slug": "lg-그램북-ai-15",
+   "name": "LG 그램북 AI 15",
+   "says": [
+    {
+     "kg": 1.29,
+     "kg2": null,
+     "about": false,
+     "quote": "1.29kg 초경량, 이동 많은 직장인에게 부담 없음 1",
+     "model": "Copilot",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 1.29,
+   "lo": 1.29,
+   "n": 1
+  },
+  {
+   "id": "vacuum/미지아-핸디-3세대",
+   "cat": "vacuum",
+   "slug": "미지아-핸디-3세대",
+   "name": "미지아 핸디 3세대",
+   "says": [
+    {
+     "kg": 1.3,
+     "kg2": null,
+     "about": false,
+     "quote": "미지아 핸디 3세대: 약 6만 5천 원이고 1.3kg의 무게로 부담 없이 사용할 수 있다고 소개돼 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.3,
+   "lo": 1.3,
+   "n": 1
+  },
+  {
+   "id": "projector/오브룸-이지플레이",
+   "cat": "projector",
+   "slug": "오브룸-이지플레이",
+   "name": "오브룸 이지플레이",
+   "says": [
+    {
+     "kg": 1.3,
+     "kg2": null,
+     "about": false,
+     "quote": "오브룸 이지플레이 | 1.3킬로그램 | 100인치 기준 2.5미터 | 자동 초점·자동 키스톤 | 천장 투사, 내장 스탠드 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.3,
+   "lo": 1.3,
+   "n": 1
+  },
+  {
+   "id": "projector/xgimi-엑스지미-모고4-mogo4",
+   "cat": "projector",
+   "slug": "xgimi-엑스지미-모고4-mogo4",
+   "name": "XGIMI 엑스지미 모고4 MoGo4",
+   "says": [
+    {
+     "kg": 1.31,
+     "kg2": null,
+     "about": false,
+     "quote": "1.31kg에 내장 배터리 사용 시간은 최대 2시간 30분으로 표시돼 있어요.",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.31,
+   "lo": 1.31,
+   "n": 1
+  },
+  {
+   "id": "projector/xgimi-mogo-4",
+   "cat": "projector",
+   "slug": "xgimi-mogo-4",
+   "name": "XGIMI MoGo 4",
+   "says": [
+    {
+     "kg": 1.31,
+     "kg2": null,
+     "about": false,
+     "quote": "XGIMI MoGo 4 | Full HD (1920×1080) | 450 ISO 루멘 | 1.31kg | 내장 배터리, 자동 초점/보정 기능 |",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 1.31,
+     "kg2": null,
+     "about": false,
+     "quote": "XGIMI MoGo 4 — 가장 무난한 선택: 1.31kg, FHD, 450 ISO 루멘이며 배터리로 절전 모드에서 최대 약 2.5시간 재생합니다.",
+     "model": "GPT",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 1.3,
+     "kg2": null,
+     "about": true,
+     "quote": "XGIMI MoGo 4: 텀블러 수준의 크기와 약 1.3kg 무게에 내장 배터리를 갖춰 야외에서 영화 한 편 정도를 무선으로 감상하기 좋은 모델입니다.",
+     "model": "구글 AI 개요",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.31,
+   "lo": 1.31,
+   "n": 3
+  },
+  {
+   "id": "laptop/에이서-스위프트-고",
+   "cat": "laptop",
+   "slug": "에이서-스위프트-고",
+   "name": "에이서 스위프트 고",
+   "says": [
+    {
+     "kg": 1.32,
+     "kg2": null,
+     "about": true,
+     "quote": "1.32kg 정도의 가벼운 무게에 고성능 프로세서와 2.5K 고해상도 올레드 패널을 탑재해 가성비 좋은 휴대용 작업 환경을 제공합니다 .",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.32,
+   "lo": 1.32,
+   "n": 1
+  },
+  {
+   "id": "laptop/갤럭시북6-14인치",
+   "cat": "laptop",
+   "slug": "갤럭시북6-14인치",
+   "name": "갤럭시북6 14인치",
+   "says": [
+    {
+     "kg": 1.35,
+     "kg2": null,
+     "about": false,
+     "quote": "1.35kg 무게와 16GB 메모리, 16대10 화면을 갖췄으며, 휴대성을 우선하면 LG 그램북 14, 가성비를 중시하면 베이직북14, 큰 화면이 필요하면 갤럭시북6 16인치가 적합합니다.",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 1.35,
+   "lo": 1.35,
+   "n": 1
+  },
+  {
+   "id": "vacuum/드리미-x1-slim",
+   "cat": "vacuum",
+   "slug": "드리미-x1-slim",
+   "name": "드리미 X1 Slim",
+   "says": [
+    {
+     "kg": 1.4,
+     "kg2": null,
+     "about": false,
+     "quote": "드리미 X1 Slim: 무게 1.4kg, 최대 사용시간 60분이며 자동 먼지비움 스테이션은 없습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.4,
+   "lo": 1.4,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-비보북-s-14",
+   "cat": "laptop",
+   "slug": "asus-비보북-s-14",
+   "name": "ASUS 비보북 S 14",
+   "says": [
+    {
+     "kg": 1.4,
+     "kg2": null,
+     "about": false,
+     "quote": "ASUS 비보북 S 14: 라이젠 AI5 330 CPU에 16GB RAM, 1.4kg 무게로 OLED 화면까지 담은 100만 원 초반 모델입니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 1.4,
+   "lo": 1.4,
+   "n": 1
+  },
+  {
+   "id": "vacuum/삼성-비스포크-슬림",
+   "cat": "vacuum",
+   "slug": "삼성-비스포크-슬림",
+   "name": "삼성 비스포크 슬림",
+   "says": [
+    {
+     "kg": 1.4,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.4kg (초슬림 디자인)",
+     "model": "Gemini",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.4,
+   "lo": 1.4,
+   "n": 1
+  },
+  {
+   "id": "laptop/베이직북14",
+   "cat": "laptop",
+   "slug": "베이직북14",
+   "name": "베이직북14",
+   "says": [
+    {
+     "kg": 1.4,
+     "kg2": null,
+     "about": false,
+     "quote": "베이직북14 | 낮은 진입 가격, 1.4킬로그램 | 문서 작성, 온라인 강의 | 256기가바이트 저장 공간 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.4,
+   "lo": 1.4,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg그램-울트라7",
+   "cat": "laptop",
+   "slug": "lg그램-울트라7",
+   "name": "LG그램 울트라7",
+   "says": [
+    {
+     "kg": 1.45,
+     "kg2": null,
+     "about": false,
+     "quote": "LG그램 울트라7 | 17인치 | 1450g | 32GB | 1TB | 윈도우11 홈 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.45,
+   "lo": 1.45,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤오미-드리미-v9p",
+   "cat": "vacuum",
+   "slug": "샤오미-드리미-v9p",
+   "name": "샤오미 드리미 V9P",
+   "says": [
+    {
+     "kg": 1.45,
+     "kg2": null,
+     "about": false,
+     "quote": "## 1) 샤오미 드리미 V9P — 1.45kg 초경량 리뷰프로",
+     "model": "Copilot",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.45,
+   "lo": 1.45,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-tuf-gaming-a16",
+   "cat": "laptop",
+   "slug": "asus-tuf-gaming-a16",
+   "name": "ASUS TUF Gaming A16",
+   "says": [
+    {
+     "kg": 1.46,
+     "kg2": null,
+     "about": false,
+     "quote": "특히 A14는 1.46kg 경량 설계에 RTX 5060을 탑재해 통학·출퇴근용으로 소개됩니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.46,
+   "lo": 1.46,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-tuf-게이밍-a14",
+   "cat": "laptop",
+   "slug": "asus-tuf-게이밍-a14",
+   "name": "ASUS TUF 게이밍 A14",
+   "says": [
+    {
+     "kg": 1.46,
+     "kg2": null,
+     "about": false,
+     "quote": "ASUS TUF 게이밍 A14: 190만 원대 가격의 1.46kg 초경량 디자인에 RTX 5060과 32GB RAM을 담아 휴대성과 고성능을 동시에 충족합니다.",
+     "model": "구글 AI 개요",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.46,
+   "lo": 1.46,
+   "n": 1
+  },
+  {
+   "id": "vacuum/쿠쿠-파워클론-제트-슬림",
+   "cat": "vacuum",
+   "slug": "쿠쿠-파워클론-제트-슬림",
+   "name": "쿠쿠 파워클론 제트 슬림",
+   "says": [
+    {
+     "kg": 1.47,
+     "kg2": null,
+     "about": false,
+     "quote": "쿠쿠 파워클론 제트 슬림: 무게 1.47kg, 사용시간 35분이며 자동 먼지비움 스테이션이 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 1.47,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.47kg",
+     "model": "Gemini",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.47,
+   "lo": 1.47,
+   "n": 2
+  },
+  {
+   "id": "laptop/asus-터프-a14",
+   "cat": "laptop",
+   "slug": "asus-터프-a14",
+   "name": "ASUS 터프 A14",
+   "says": [
+    {
+     "kg": 1.48,
+     "kg2": null,
+     "about": false,
+     "quote": "ASUS 터프 A14 | 334만 9천원 | 14인치 QWXGA 165Hz | 미표기 | 64GB·1TB | 1.48kg | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.48,
+   "lo": 1.48,
+   "n": 1
+  },
+  {
+   "id": "projector/lg-시네빔-큐브-hu710pb",
+   "cat": "projector",
+   "slug": "lg-시네빔-큐브-hu710pb",
+   "name": "LG 시네빔 큐브 (HU710PB)",
+   "says": [
+    {
+     "kg": 1.49,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 시네빔 큐브 (HU710PB): 4K 레이저 모델로 1.49kg의 가벼운 무게와 손잡이 겸용 스탠드를 갖췄습니다.",
+     "model": "Claude",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.49,
+   "lo": 1.49,
+   "n": 1
+  },
+  {
+   "id": "projector/lg-시네빔-큐브-2026년형",
+   "cat": "projector",
+   "slug": "lg-시네빔-큐브-2026년형",
+   "name": "LG 시네빔 큐브 2026년형",
+   "says": [
+    {
+     "kg": 1.49,
+     "kg2": null,
+     "about": true,
+     "quote": "LG 시네빔 큐브 2026년형 — 화질 우선, 숙소·차박용 | 전원을 확보하고 더 선명한 화면을 원할 때 | 4K·600 ANSI 루멘, 약 1.49kg이고 USB-C 전원을 쓰지만, 내장 배터리 모델은 아닙니다.",
+     "model": "GPT",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.49,
+   "lo": 1.49,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈리아-더스트제로-슬림",
+   "cat": "vacuum",
+   "slug": "홈리아-더스트제로-슬림",
+   "name": "홈리아 더스트제로 슬림",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": false,
+     "quote": "흡입과 물걸레 청소를 함께 할 수 있고, 무게는 1.5kg입니다.",
+     "model": "네이버 AI탭",
+     "q": "budget-friendly-vacuum-cleaners-ko",
+     "qText": "가성비 좋은 청소기는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-에보파워-시스템-neo",
+   "cat": "vacuum",
+   "slug": "샤크-에보파워-시스템-neo",
+   "name": "샤크 에보파워 시스템 NEO",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": false,
+     "quote": "샤크 에보파워 시스템 NEO — 더 가벼운 후보: 제조사 안내 무게는 1.5kg이고, 공식몰 표시 가격은 쿠폰 적용 시 44만 9,100원이지만 현재 품절로 확인됩니다.",
+     "model": "GPT",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/모온-오비큠프로",
+   "cat": "vacuum",
+   "slug": "모온-오비큠프로",
+   "name": "모온 오비큠프로",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": true,
+     "quote": "모온 오비큠프로 | 약 1.5kg, 손목 부담 적고 헤드 움직임 부드러움 | 약 1.5kg | 손목 부담이 적은 청소기, 부모님 선물 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-rog-zephyrus-g14-2026",
+   "cat": "laptop",
+   "slug": "asus-rog-zephyrus-g14-2026-2",
+   "name": "ASUS ROG Zephyrus G14 (2026)",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": false,
+     "quote": "약 300만~360만 원대이며 무게는 1.5kg 수준입니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "projector/완보-t2-ultra-프로젝터",
+   "cat": "projector",
+   "slug": "완보-t2-ultra-프로젝터",
+   "name": "완보 T2 Ultra 프로젝터",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": false,
+     "quote": "완보 T2 Ultra 프로젝터는 무게가 1.5kg으로, 별도 삼각대 없이 받침대 각도 조절만으로 설치가 간편하며 자동 초점 및 자동 키스톤 기능을 지원합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-shark-에보-파워-시스템-neo",
+   "cat": "vacuum",
+   "slug": "샤크-shark-에보-파워-시스템-neo",
+   "name": "샤크(Shark) 에보 파워 시스템 NEO+",
+   "says": [
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.5kg",
+     "model": "Gemini",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.5,
+   "lo": 1.5,
+   "n": 1
+  },
+  {
+   "id": "laptop/갤럭시북5",
+   "cat": "laptop",
+   "slug": "갤럭시북5",
+   "name": "갤럭시북5",
+   "says": [
+    {
+     "kg": 1.55,
+     "kg2": null,
+     "about": false,
+     "quote": "삼성 갤럭시북5는 1.55kg으로, 15.6인치 화면을 유지하면서도 휴대성을 고려한 선택지예요.",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.55,
+   "lo": 1.55,
+   "n": 1
+  },
+  {
+   "id": "laptop/갤럭시북5-프로",
+   "cat": "laptop",
+   "slug": "갤럭시북5-프로",
+   "name": "갤럭시북5 프로",
+   "says": [
+    {
+     "kg": 1.56,
+     "kg2": null,
+     "about": false,
+     "quote": "갤럭시북5 프로 | 인텔 울트라5 226V, 메모리 16GB, 저장 공간 256GB | 1.56kg | 윈도우11 홈 | 2880×1800 아몰레드, 120Hz, 터치 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.56,
+   "lo": 1.56,
+   "n": 1
+  },
+  {
+   "id": "laptop/베이직북-16",
+   "cat": "laptop",
+   "slug": "베이직북",
+   "name": "베이직북 16",
+   "says": [
+    {
+     "kg": 1.6,
+     "kg2": null,
+     "about": false,
+     "quote": "베이직북 16 | 16인치 | 1.6킬로그램 | 인텔 N95 | 16GB·512GB | 내장 | 60헤르츠 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.6,
+   "lo": 1.6,
+   "n": 1
+  },
+  {
+   "id": "vacuum/클래파-자동-먼지비움",
+   "cat": "vacuum",
+   "slug": "클래파",
+   "name": "클래파 자동 먼지비움",
+   "says": [
+    {
+     "kg": 1.6,
+     "kg2": null,
+     "about": false,
+     "quote": "클래파 자동 먼지비움 | 1.6kg | 자동 먼지 비움·물걸레 | 확인 필요 | 5시간 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.6,
+   "lo": 1.6,
+   "n": 1
+  },
+  {
+   "id": "laptop/레노버-v15-g5",
+   "cat": "laptop",
+   "slug": "레노버-v15-g5",
+   "name": "레노버 V15 G5",
+   "says": [
+    {
+     "kg": 1.61,
+     "kg2": null,
+     "about": false,
+     "quote": "레노버 V15 G5 | 15.6인치·i5-13420H·8GB·256GB | 미포함 | 1.61kg | 사무실 중심·예산 절약 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.61,
+   "lo": 1.61,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-비보북-go-15",
+   "cat": "laptop",
+   "slug": "asus-비보북-go-15",
+   "name": "ASUS 비보북 Go 15",
+   "says": [
+    {
+     "kg": 1.63,
+     "kg2": null,
+     "about": true,
+     "quote": "ASUS 비보북 Go 15: 약 1.63kg대, 40만 원대 후반 수준으로 언급되는 입문용 모델입니다.",
+     "model": "구글 AI 개요",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.63,
+   "lo": 1.63,
+   "n": 1
+  },
+  {
+   "id": "laptop/레노버-슬림3",
+   "cat": "laptop",
+   "slug": "레노버-슬림3",
+   "name": "레노버 슬림3",
+   "says": [
+    {
+     "kg": 1.63,
+     "kg2": null,
+     "about": false,
+     "quote": "레노버 슬림3 | 라이젠5-7530U·8GB·256GB | 15.3인치·1200p | 1.63kg | 미포함 | 단순 사무용 |",
+     "model": "네이버 AI탭",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.63,
+   "lo": 1.63,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-에보파워시스템-부스트",
+   "cat": "vacuum",
+   "slug": "샤크-에보파워시스템-부스트",
+   "name": "샤크 에보파워시스템 부스트+",
+   "says": [
+    {
+     "kg": 1.7,
+     "kg2": null,
+     "about": false,
+     "quote": "샤크 에보파워 시스템 부스트+: 1.7kg, 최대 70분 사용이 가능하고 자동 먼지비움을 지원합니다(무게 1.7kg, 최대 사용시간 70분).",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.7,
+   "lo": 1.7,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-에보파워시스템",
+   "cat": "vacuum",
+   "slug": "샤크-에보파워시스템",
+   "name": "샤크 에보파워시스템",
+   "says": [
+    {
+     "kg": 1.7,
+     "kg2": null,
+     "about": false,
+     "quote": "샤크 에보파워시스템 모델들은 1.7kg 내외의 무게로 설계되었으며, 엣지, IQ, 플로어 센서와 LED 라이트 기능으로 청소 효율을 높입니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 1.7,
+   "lo": 1.7,
+   "n": 1
+  },
+  {
+   "id": "vacuum/샤크-무선청소기",
+   "cat": "vacuum",
+   "slug": "샤크-무선청소기",
+   "name": "샤크 무선청소기",
+   "says": [
+    {
+     "kg": 1.7,
+     "kg2": null,
+     "about": false,
+     "quote": "샤크 무선청소기 | 1.7kg 초경량, 플렉스 관절, 자동 먼지 비움 | 1.7kg | 손목/허리 통증 완화가 필요한 분, 자동 먼지 비움 선호자 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.7,
+   "lo": 1.7,
+   "n": 1
+  },
+  {
+   "id": "projector/anker-nebula-mars-3-air",
+   "cat": "projector",
+   "slug": "anker-nebula-mars-3-air-2",
+   "name": "Anker Nebula Mars 3 Air",
+   "says": [
+    {
+     "kg": 1.7,
+     "kg2": null,
+     "about": true,
+     "quote": "Anker Nebula Mars 3 Air: 무게는 약 3.7lbs(약 1.7kg)로 가볍지만 배터리는 2.5시간 정도입니다.",
+     "model": "Claude",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.7,
+   "lo": 1.7,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg그램북-16",
+   "cat": "laptop",
+   "slug": "lg그램북-16",
+   "name": "LG그램북 16",
+   "says": [
+    {
+     "kg": 1.74,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 그램북 16 | 라이젠 AI 5·16GB·256GB | 16인치·1200p | 1.74kg | 미포함 | 큰 화면과 휴대성의 균형 |",
+     "model": "네이버 AI탭",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.74,
+   "lo": 1.74,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg그램북-16-ai",
+   "cat": "laptop",
+   "slug": "lg그램북",
+   "name": "LG그램북 16 Ai",
+   "says": [
+    {
+     "kg": 1.74,
+     "kg2": null,
+     "about": false,
+     "quote": "LG그램북 16 Ai | 라이젠Ai 5 430, 메모리 16GB, 저장 공간 256GB | 1.74kg | 프리도스 | 16인치, 77Wh 배터리, 썬더볼트4 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.74,
+   "lo": 1.74,
+   "n": 1
+  },
+  {
+   "id": "projector/태리-tk18",
+   "cat": "projector",
+   "slug": "태리-tk18",
+   "name": "태리 TK18",
+   "says": [
+    {
+     "kg": 1.75,
+     "kg2": null,
+     "about": false,
+     "quote": "태리 TK18은 500안시루멘과 120인치 투사를 지원하지만 무게가 1.75kg이고 소비전력이 105W입니다.",
+     "model": "네이버 AI탭",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.75,
+   "lo": 1.75,
+   "n": 1
+  },
+  {
+   "id": "vacuum/한경희-hevs-d100",
+   "cat": "vacuum",
+   "slug": "한경희-hevs-d100",
+   "name": "한경희 HEVS-D100",
+   "says": [
+    {
+     "kg": 1.8,
+     "kg2": null,
+     "about": false,
+     "quote": "한경희 HEVS-D100 | 유선 | 흡입, 자외선 살균 | 1.8kg |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.8,
+   "lo": 1.8,
+   "n": 1
+  },
+  {
+   "id": "vacuum/다이슨-펜슬백-플러피콘",
+   "cat": "vacuum",
+   "slug": "다이슨-펜슬백-플러피콘",
+   "name": "다이슨 펜슬백 플러피콘",
+   "says": [
+    {
+     "kg": 1.8,
+     "kg2": null,
+     "about": true,
+     "quote": "다이슨 펜슬백 플러피콘: 약 1.8kg 안팎의 가벼운 무게와 손에 쥐었을 때 가벼운 체감 무게가 장점으로 꼽히는 초경량 라인업입니다.",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 1.3,
+     "kg2": null,
+     "about": false,
+     "quote": "다이슨 펜슬백 플러피콘: 1.3kg으로 슬림한 사용감이 특징입니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 1.8,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 본체 및 구성 약 1.8kg \\(초슬림 설계\\)",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.8,
+   "lo": 1.3,
+   "n": 3
+  },
+  {
+   "id": "vacuum/다이슨-펜슬백",
+   "cat": "vacuum",
+   "slug": "다이슨-펜슬백",
+   "name": "다이슨 펜슬백",
+   "says": [
+    {
+     "kg": 1.8,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.8kg",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 1.8,
+   "lo": 1.8,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-비보북",
+   "cat": "laptop",
+   "slug": "asus-비보북",
+   "name": "ASUS 비보북",
+   "says": [
+    {
+     "kg": 1.8,
+     "kg2": null,
+     "about": false,
+     "quote": "ASUS 비보북 | 15.6인치·라이젠5-7535HS·8GB·512GB | 윈도우 11 | 1.8kg | 저장 공간·숫자 입력 중시 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.8,
+   "lo": 1.8,
+   "n": 1
+  },
+  {
+   "id": "laptop/에이수스-비보북16",
+   "cat": "laptop",
+   "slug": "에이수스-비보북16",
+   "name": "에이수스 비보북16",
+   "says": [
+    {
+     "kg": 1.88,
+     "kg2": null,
+     "about": false,
+     "quote": "에이수스 비보북16은 OLED 화면과 16인치 크기가 강점이지만, 무게가 1.88킬로그램이고 운영체제가 포함되지 않았어요.",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general",
+     "qText": "대학생 노트북 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.88,
+   "lo": 1.88,
+   "n": 1
+  },
+  {
+   "id": "vacuum/일렉트로룩스-500-라이트",
+   "cat": "vacuum",
+   "slug": "일렉트로룩스-500-라이트",
+   "name": "일렉트로룩스 500 라이트",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "일렉트로룩스 500 라이트 — 공식 순제품중량 1.9kg.",
+     "model": "GPT",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-c-lite-55-20",
+   "cat": "luggage",
+   "slug": "쌤소나이트-c-lite-55-20",
+   "name": "쌤소나이트 C-Lite 55/20",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "공식 사양 기준 55×40×20cm, 1.9kg, 36L라 들고 옮기기 부담이 적고, 10년 보증도 제공됩니다.",
+     "model": "GPT",
+     "q": "carry-suitcases-frequent-flyers-ko",
+     "qText": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈리아-더스트제로-h9",
+   "cat": "vacuum",
+   "slug": "홈리아-더스트제로-h9",
+   "name": "홈리아 더스트제로 H9",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "홈리아 더스트제로 H9 | 10만 원대 가성비, 타워형 디자인, 물걸레 기능 포함 | 1.9kg | 소형 평수에서 가성비와 편의 기능을 원하는 신혼부부 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/파나소닉-mc-dc10w",
+   "cat": "vacuum",
+   "slug": "파나소닉-mc-dc10w",
+   "name": "파나소닉 MC-DC10W",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "무게는 1.9kg, 최근 확인 가격은 약 11만~13만 원대예요.",
+     "model": "GPT",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/일렉트로룩스-얼티밋홈-700-라이트",
+   "cat": "vacuum",
+   "slug": "일렉트로룩스-얼티밋홈-700-라이트",
+   "name": "일렉트로룩스 얼티밋홈 700 라이트",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": true,
+     "quote": "일렉트로룩스 얼티밋홈 700 라이트 무선 청소기: 약 1.9kg의 경량 무게와 작은 크기의 LED 롤러를 갖춰 좁은 공간 청소에 유리하며, 일렉트로룩스 코리아 기준 약 399,000원에 판매되고 있습니다.",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/디안트-bldc-소형-무선청소기",
+   "cat": "vacuum",
+   "slug": "디안트-bldc-소형-무선청소기",
+   "name": "디안트 BLDC 소형 무선청소기",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "디안트 BLDC 소형 무선청소기 | 1.9kg, 꺾이는 헤드, 10만 원대 가격대 | 1.9kg | 원룸용, 가구 주변 청소 시 방향 전환이 잦은 분 |",
+     "model": "네이버 AI 브리핑",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/홈리아-차이슨-초경량",
+   "cat": "vacuum",
+   "slug": "홈리아-차이슨-초경량",
+   "name": "홈리아 차이슨 초경량",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "홈리아 차이슨 초경량 | 22,000Pa | 50분 | 1.9kg | 분리형 배터리·물세척 필터 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/iroom-2in1-싸이클론",
+   "cat": "vacuum",
+   "slug": "iroom-2in1-싸이클론",
+   "name": "IROOM 2in1 싸이클론",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": false,
+     "quote": "## 3) IROOM 2in1 싸이클론 — 1.9kg 리뷰프로",
+     "model": "Copilot",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 1.9,
+   "lo": 1.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/삼성-제트-핏",
+   "cat": "vacuum",
+   "slug": "삼성-제트-핏",
+   "name": "삼성 제트 핏",
+   "says": [
+    {
+     "kg": 1.96,
+     "kg2": null,
+     "about": false,
+     "quote": "삼성 제트 핏 (VS70H18GZG) — 브러시 장착 기준 1.96kg, 최대 흡입력 180W, 일반 배터리 기준 최대 50분 사용.",
+     "model": "GPT",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 1.96,
+   "lo": 1.96,
+   "n": 1
+  },
+  {
+   "id": "vacuum/lg-코드제로-a9-air",
+   "cat": "vacuum",
+   "slug": "lg-코드제로-a9-air",
+   "name": "LG 코드제로 A9 air",
+   "says": [
+    {
+     "kg": 1.97,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 코드제로 A9 Air — LG 선호·가격 중시: 총 무게 1.97kg, 최대 흡입력 150W입니다.",
+     "model": "GPT",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 1.97,
+   "lo": 1.97,
+   "n": 1
+  },
+  {
+   "id": "vacuum/lg전자-코드제로-a5-a520hc",
+   "cat": "vacuum",
+   "slug": "lg전자-코드제로-a5-a520hc",
+   "name": "LG전자 코드제로 A5 A520HC",
+   "says": [
+    {
+     "kg": 1.97,
+     "kg2": null,
+     "about": false,
+     "quote": "LG전자 코드제로 A5 A520HC: 150W 흡입력과 1.97kg의 가벼운 무게를 결합한 모델입니다.",
+     "model": "구글 AI 개요",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 1.97,
+   "lo": 1.97,
+   "n": 1
+  },
+  {
+   "id": "vacuum/lg전자-코드제로-a5",
+   "cat": "vacuum",
+   "slug": "lg전자-코드제로-a5",
+   "name": "LG전자 코드제로 A5",
+   "says": [
+    {
+     "kg": 1.9,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 본체 및 기본형 기준 약 1.9kg대 전후 \\(매우 슬림\\)",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    },
+    {
+     "kg": 1.97,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.97kg",
+     "model": "Gemini",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    },
+    {
+     "kg": 1.97,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 1.97kg \\(컴팩트 타워 포함\\)",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 1.97,
+   "lo": 1.97,
+   "n": 3
+  },
+  {
+   "id": "projector/원보-t2-맥스-뉴",
+   "cat": "projector",
+   "slug": "원보-t2-맥스-뉴",
+   "name": "원보 T2 맥스 뉴",
+   "says": [
+    {
+     "kg": 2,
+     "kg2": null,
+     "about": true,
+     "quote": "원보 T2 맥스 뉴: 풀HD에 450 ANSI 밝기이고 무게가 약 2kg이라 옮기기 편합니다.",
+     "model": "Claude",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2,
+   "lo": 2,
+   "n": 1
+  },
+  {
+   "id": "laptop/서피스-랩탑-울트라",
+   "cat": "laptop",
+   "slug": "서피스-랩탑-울트라",
+   "name": "서피스 랩탑 울트라",
+   "says": [
+    {
+     "kg": 2,
+     "kg2": null,
+     "about": false,
+     "quote": "서피스 랩탑 울트라 | 20코어, 메모리 128GB, 저장 공간 1TB, RTX4060 | 2kg | 윈도우11 프로 | 3200×2000 미니엘이디, 썬더볼트4 |",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 2,
+   "lo": 2,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg전자-2025-그램-14-14z90t-ga56k",
+   "cat": "laptop",
+   "slug": "lg전자-2025-그램-14-14z90t-ga56k",
+   "name": "LG전자 2025 그램 14 14Z90T-GA56K",
+   "says": [
+    {
+     "kg": 2.025,
+     "kg2": null,
+     "about": false,
+     "quote": "LG전자 2025 그램 14 14Z90T-GA56K이동이 잦고 가벼운 무게가 최우선인 일상 업무에 잘 맞습니다.",
+     "model": "구글 AI 개요",
+     "q": "laptops-everyday-productivity-ko",
+     "qText": "일상 업무에 가장 좋은 노트북은?",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 2.025,
+   "lo": 2.025,
+   "n": 1
+  },
+  {
+   "id": "laptop/lg전자-2026-그램북-16인치",
+   "cat": "laptop",
+   "slug": "lg전자-2026-그램북-16인치",
+   "name": "LG전자 2026 그램북 16인치",
+   "says": [
+    {
+     "kg": 2.026,
+     "kg2": null,
+     "about": false,
+     "quote": "[LG전자 2026 그램북 16인치 라이젠 AI 5 가성비 사무용 인강용 노트북]",
+     "model": "네이버 AI탭",
+     "q": "laptops-software-development-ko",
+     "qText": "소프트웨어 개발에 가장 좋은 노트북은?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 2.026,
+   "lo": 2.026,
+   "n": 1
+  },
+  {
+   "id": "laptop/에이서-니트로-v16s",
+   "cat": "laptop",
+   "slug": "에이서-니트로-v16s",
+   "name": "에이서 니트로 V16S",
+   "says": [
+    {
+     "kg": 2.1,
+     "kg2": null,
+     "about": false,
+     "quote": "에이서 니트로 V16S | 16인치 WUXGA, 180헤르츠 | RTX5060 | 16기가바이트 | 256기가바이트 | 2.1킬로그램 | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.1,
+   "lo": 2.1,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-c-lite",
+   "cat": "luggage",
+   "slug": "쌤소나이트-c-lite",
+   "name": "쌤소나이트 C-Lite",
+   "says": [
+    {
+     "kg": 2.1,
+     "kg2": null,
+     "about": true,
+     "quote": "기내용 55cm는 약 2.1kg, 공식몰 가격은 색상·모델에 따라 달라요.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-material-durability",
+     "qText": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 2.1,
+   "lo": 2.1,
+   "n": 1
+  },
+  {
+   "id": "laptop/asus-tuf-f16-베어본",
+   "cat": "laptop",
+   "slug": "asus-tuf-f16-베어본",
+   "name": "ASUS TUF F16 베어본",
+   "says": [
+    {
+     "kg": 2.2,
+     "kg2": null,
+     "about": false,
+     "quote": "ASUS TUF F16 베어본 | 코어 i5-14450HX·RTX 5060·램 미포함 | 16인치·144Hz | 2.2kg | 미포함 | 부품 구성 부담 |",
+     "model": "네이버 AI탭",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 2.2,
+   "lo": 2.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/보아르-하티클링-vbvc-005wh",
+   "cat": "vacuum",
+   "slug": "보아르-하티클링-vbvc-005wh",
+   "name": "보아르 하티클링 VBVC-005WH",
+   "says": [
+    {
+     "kg": 2.2,
+     "kg2": null,
+     "about": false,
+     "quote": "약 13만 원, 무게 2.2kg이라 묵직한 편이에요.",
+     "model": "GPT",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 2.2,
+   "lo": 2.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/디베아-물걸레",
+   "cat": "vacuum",
+   "slug": "디베아",
+   "name": "디베아 물걸레",
+   "says": [
+    {
+     "kg": 2.2,
+     "kg2": null,
+     "about": false,
+     "quote": "디베아 물걸레 | 2.2kg | 진공·물걸레 | 1시간 | 어댑터 충전 | 자외선 살균, 6중 필터 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 2.2,
+   "lo": 2.2,
+   "n": 1
+  },
+  {
+   "id": "vacuum/파나소닉-mc-dc25w",
+   "cat": "vacuum",
+   "slug": "파나소닉-mc-dc25w",
+   "name": "파나소닉 MC-DC25W",
+   "says": [
+    {
+     "kg": 2.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 약 2.3kg, 전선 길이는 5m이며, 2026년 12월 19일 기준 최저가가 약 15만 9천 원으로 확인됩니다.",
+     "model": "GPT",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 2.3,
+   "lo": 2.3,
+   "n": 1
+  },
+  {
+   "id": "vacuum/비브르-v25000",
+   "cat": "vacuum",
+   "slug": "비브르-v25000",
+   "name": "비브르 V25000",
+   "says": [
+    {
+     "kg": 2.3,
+     "kg2": null,
+     "about": false,
+     "quote": "비브르 V25000 | 250W | 50분 | 2.3kg | 흡입·물걸레 | 반려동물용 브러시·낮은 무게 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": false,
+     "quote": "비브르 V25000: 13만 원대, 1.5kg 초경량 2 .",
+     "model": "Copilot",
+     "q": "home-vacuums-best-general",
+     "qText": "청소기 어디 브랜드가 제일 좋아?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 2.3,
+   "lo": 1.5,
+   "n": 2
+  },
+  {
+   "id": "vacuum/다이슨-디지털-슬림",
+   "cat": "vacuum",
+   "slug": "다이슨-디지털-슬림",
+   "name": "다이슨 디지털 슬림",
+   "says": [
+    {
+     "kg": 2.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 2.3kg 대 (가벼운 경량 본체 기준)",
+     "model": "Gemini",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 2.3,
+   "lo": 2.3,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-업스케이프-55-20",
+   "cat": "luggage",
+   "slug": "쌤소나이트-업스케이프-55-20",
+   "name": "쌤소나이트 업스케이프 55/20",
+   "says": [
+    {
+     "kg": 2.3,
+     "kg2": null,
+     "about": false,
+     "quote": "기내용 크기(55×40×20cm)에 무게 2.3kg이고, 충격을 흡수하는 서스펜션 휠과 분리 세탁 가능한 안감이 있어 자주 굴리기 편한 편입니다.",
+     "model": "GPT",
+     "q": "carry-suitcases-frequent-flyers-ko",
+     "qText": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 2.3,
+   "lo": 2.3,
+   "n": 1
+  },
+  {
+   "id": "vacuum/다이슨-v8-싸이클론",
+   "cat": "vacuum",
+   "slug": "다이슨-v8-싸이클론",
+   "name": "다이슨 V8 싸이클론",
+   "says": [
+    {
+     "kg": 2.31,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 2.31kg",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 2.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 2.3kg",
+     "model": "구글 AI 모드",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 2.31,
+   "lo": 2.31,
+   "n": 2
+  },
+  {
+   "id": "laptop/hp-omen-16",
+   "cat": "laptop",
+   "slug": "hp-omen-16",
+   "name": "HP OMEN 16",
+   "says": [
+    {
+     "kg": 2.35,
+     "kg2": null,
+     "about": false,
+     "quote": "16인치에 무게도 2.35kg 수준이라 들고 다니기에도 무난합니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 2.35,
+   "lo": 2.35,
+   "n": 1
+  },
+  {
+   "id": "vacuum/캐치웰-cx-pro-매직타워-n",
+   "cat": "vacuum",
+   "slug": "캐치웰-cx-pro-매직타워-n",
+   "name": "캐치웰 CX PRO 매직타워 N",
+   "says": [
+    {
+     "kg": 2.4,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 CX PRO 매직타워 N | 520W | 1시간 | 2.4kg | 흡입·물걸레 | 자동 먼지 비움·물 분사 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.4,
+   "lo": 2.4,
+   "n": 1
+  },
+  {
+   "id": "vacuum/드리미-t30-pro",
+   "cat": "vacuum",
+   "slug": "드리미-t30-pro",
+   "name": "드리미 T30 Pro",
+   "says": [
+    {
+     "kg": 2.4,
+     "kg2": null,
+     "about": false,
+     "quote": "드리미 T30 Pro 등 중저가: 한 비교표에서는 드리미 T30 Pro | 190AW | 약 70분(eco) | HEPA H13 | 2.4kg | 30만원대로 정리되어 있습니다.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 2.4,
+   "lo": 2.4,
+   "n": 1
+  },
+  {
+   "id": "vacuum/캐치웰-자동-먼지비움",
+   "cat": "vacuum",
+   "slug": "캐치웰",
+   "name": "캐치웰 자동 먼지비움",
+   "says": [
+    {
+     "kg": 2.4,
+     "kg2": null,
+     "about": false,
+     "quote": "캐치웰 자동 먼지비움 | 2.4kg | 자동 먼지 비움·물걸레 | 1시간 | 3시간 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 2.4,
+   "lo": 2.4,
+   "n": 1
+  },
+  {
+   "id": "laptop/hp-오멘-16-ai7",
+   "cat": "laptop",
+   "slug": "hp-오멘-16-ai7",
+   "name": "HP 오멘 16 AI7",
+   "says": [
+    {
+     "kg": 2.448,
+     "kg2": null,
+     "about": false,
+     "quote": "HP 오멘 16 AI7 | RTX 5060 | 16인치·WQXGA·240Hz | 16GB·512GB | 2.448kg | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 2.448,
+   "lo": 2.448,
+   "n": 1
+  },
+  {
+   "id": "laptop/hp-오멘-16",
+   "cat": "laptop",
+   "slug": "hp-오멘-16",
+   "name": "HP 오멘 16",
+   "says": [
+    {
+     "kg": 2.47,
+     "kg2": null,
+     "about": false,
+     "quote": "HP 오멘 16 | 319만 9천원 | 16인치 QWXGA 240Hz | RTX5070 8GB | 24GB·512GB | 2.47kg | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-08"
+    },
+    {
+     "kg": 2.35,
+     "kg2": null,
+     "about": false,
+     "quote": "HP 오멘 16: 쿠팡 최저가 3,859,600원 수준이며, 무게가 2.35kg으로 비교적 가볍습니다.",
+     "model": "Claude",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 2.47,
+   "lo": 2.35,
+   "n": 2
+  },
+  {
+   "id": "vacuum/lg-코드제로-a9s-올인원타워",
+   "cat": "vacuum",
+   "slug": "lg-코드제로-a9s-올인원타워",
+   "name": "LG 코드제로 A9S 올인원타워",
+   "says": [
+    {
+     "kg": 2.49,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 코드제로 A9S 올인원타워 — 2.49kg 1",
+     "model": "Copilot",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 2.49,
+   "lo": 2.49,
+   "n": 1
+  },
+  {
+   "id": "luggage/코르딕스-플릿-20인치",
+   "cat": "luggage",
+   "slug": "코르딕스-플릿-20인치",
+   "name": "코르딕스 플릿 20인치",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": true,
+     "quote": "코르딕스 플릿 20인치: 35×23×56cm 규격·약 2.5kg대 사양과 전면 포켓 수납을 앞세워 노트북을 자주 꺼내는 출장 후기에서 언급됩니다.",
+     "model": "구글 AI 개요",
+     "q": "carry-suitcases-frequent-flyers-ko",
+     "qText": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-레드-toiis-l-20인치",
+   "cat": "luggage",
+   "slug": "쌤소나이트-레드-toiis-l-20인치",
+   "name": "쌤소나이트 레드 TOIIS L 20인치",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 기내용 20인치는 빈 무게가 2.5kg 안팎이면 가벼운 편입니다.",
+     "model": "Claude",
+     "q": "fashion-luggage-best-material-durability",
+     "qText": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/비브르-v50",
+   "cat": "vacuum",
+   "slug": "비브르-v50",
+   "name": "비브르 V50",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": false,
+     "quote": "비브르 V50 | 450W | 50분 | 2.5kg | 진공·물걸레 | 교체식 배터리·자동 모드 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 1.5,
+     "kg2": null,
+     "about": true,
+     "quote": "## 4) 비브르 V50 / V25000 — 1.5kg대 경량 + 가성비",
+     "model": "Copilot",
+     "q": "home-vacuums-best-cordless-stick-2",
+     "qText": "가벼운 무선청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 1.5,
+   "n": 2
+  },
+  {
+   "id": "vacuum/디베아-allnew29000",
+   "cat": "vacuum",
+   "slug": "디베아-allnew29000-2",
+   "name": "디베아 ALLNEW29000",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": false,
+     "quote": "디베아 ALLNEW29000 | 45,000Pa | 50분 | 2.5kg | 흡입·물걸레 | 먼지 감지·자외선 살균 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "vacuum/에어메이드-스마트포스-3500",
+   "cat": "vacuum",
+   "slug": "에어메이드-스마트포스-3500",
+   "name": "에어메이드 스마트포스 3500",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": false,
+     "quote": "에어메이드 스마트포스 3500 | 370W | 45분 | 2.5kg | 흡입 전용 | 3단계 흡입 조절 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "laptop/msi-사이보그-17",
+   "cat": "laptop",
+   "slug": "msi-사이보그-17",
+   "name": "MSI 사이보그 17",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": false,
+     "quote": "MSI 사이보그 17 | 코어7·RTX 5050 | 17.3인치·144Hz | 2.5kg | 확인 필요 | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "budget-laptops-strong-performance-ko",
+     "qText": "가성비 좋은 고성능 노트북은?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "laptop/msi-사이보그-a17",
+   "cat": "laptop",
+   "slug": "msi-사이보그-a17",
+   "name": "MSI 사이보그 A17",
+   "says": [
+    {
+     "kg": 2.5,
+     "kg2": null,
+     "about": false,
+     "quote": "MSI 사이보그 A17 | 128만 9천원 | 17.3인치 FHD 144Hz | RTX5050 8GB | 미표기 | 2.5kg | 미포함 |",
+     "model": "네이버 AI탭",
+     "q": "electronics-computers-best-general-2",
+     "qText": "게이밍 노트북 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 2.5,
+   "lo": 2.5,
+   "n": 1
+  },
+  {
+   "id": "projector/비비텍-bs570",
+   "cat": "projector",
+   "slug": "비비텍-bs570",
+   "name": "비비텍 BS570",
+   "says": [
+    {
+     "kg": 2.6,
+     "kg2": null,
+     "about": false,
+     "quote": "비비텍 BS570 | 사무·학원 | SVGA | 4,200안시 | 2.6킬로그램 | 2만 시간 램프 수명 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.6,
+   "lo": 2.6,
+   "n": 1
+  },
+  {
+   "id": "vacuum/vs90f40csg",
+   "cat": "vacuum",
+   "slug": "vs90f40csg",
+   "name": "VS90F40CSG",
+   "says": [
+    {
+     "kg": 2.67,
+     "kg2": null,
+     "about": true,
+     "quote": "최대 흡입력 400W에 청정스테이션이 포함되고, 브러시 장착 무게는 약 2.67kg입니다.",
+     "model": "GPT",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 2.67,
+   "lo": 2.67,
+   "n": 1
+  },
+  {
+   "id": "projector/비비텍-vr3600",
+   "cat": "projector",
+   "slug": "비비텍-vr3600",
+   "name": "비비텍 VR3600",
+   "says": [
+    {
+     "kg": 2.7,
+     "kg2": null,
+     "about": false,
+     "quote": "비비텍 VR3600 | XGA | 4,800안시루멘 | 2.7kg, 1.3배 줌 렌즈 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 2.7,
+   "lo": 2.7,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-로베즈-기내용-20인치",
+   "cat": "luggage",
+   "slug": "쌤소나이트-로베즈-기내용-20인치",
+   "name": "쌤소나이트 로베즈 기내용 20인치",
+   "says": [
+    {
+     "kg": 2.8,
+     "kg2": null,
+     "about": true,
+     "quote": "쌤소나이트 로베즈 기내용 20인치: 약 2.8kg대 폴리카보네이트(PC) 라인으로 출장용 무난한 디자인과 확장형·이중 지퍼 구성, 보증(A/S) 조건이 강점으로 꼽힙니다.",
+     "model": "구글 AI 개요",
+     "q": "carry-suitcases-frequent-flyers-ko",
+     "qText": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 2.8,
+   "lo": 2.8,
+   "n": 1
+  },
+  {
+   "id": "projector/에이서-dx227",
+   "cat": "projector",
+   "slug": "에이서-dx227",
+   "name": "에이서 DX227",
+   "says": [
+    {
+     "kg": 2.8,
+     "kg2": null,
+     "about": false,
+     "quote": "에이서 DX227 | 밝은 사무실 | SVGA | 5,500안시 | 2.8킬로그램 | 10W 스피커·27데시벨 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 2.8,
+   "lo": 2.8,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-c-lite-75-28",
+   "cat": "luggage",
+   "slug": "쌤소나이트-c-lite-75-28",
+   "name": "쌤소나이트 C-LITE 75/28",
+   "says": [
+    {
+     "kg": 2.8,
+     "kg2": null,
+     "about": false,
+     "quote": "가벼운 프리미엄 | 쌤소나이트 C-LITE 75/28 | 94L에 2.8kg으로, 28인치 중 무게가 특히 가벼운 편입니다.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 2.8,
+   "lo": 2.8,
+   "n": 1
+  },
+  {
+   "id": "projector/엡손-ef-22",
+   "cat": "projector",
+   "slug": "엡손-ef-22",
+   "name": "엡손 EF-22",
+   "says": [
+    {
+     "kg": 3,
+     "kg2": null,
+     "about": true,
+     "quote": "엡손 EF-22 | 화질과 밝기를 우선하고, 방에서 주로 볼 때 | 약 3kg이라 초소형·초경량 제품은 아니에요 |",
+     "model": "GPT",
+     "q": "electronics-projectors-best-general",
+     "qText": "자취방에서 쓰기 좋은 빔프로젝터 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 3,
+   "lo": 3,
+   "n": 1
+  },
+  {
+   "id": "vacuum/다이슨-v15-detect",
+   "cat": "vacuum",
+   "slug": "dyson-v15-detect",
+   "name": "다이슨 V15 Detect",
+   "says": [
+    {
+     "kg": 3,
+     "kg2": null,
+     "about": false,
+     "quote": "다만 3kg의 무게는 매일 사용하기에 다소 부담될 수 있다는 평가도 있어요.",
+     "model": "Claude",
+     "q": "home-vacuums-best-cordless-stick",
+     "qText": "흡입력 좋은 무선청소기 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 3,
+   "lo": 3,
+   "n": 1
+  },
+  {
+   "id": "projector/lg-시네빔-pu700r",
+   "cat": "projector",
+   "slug": "lg-시네빔-pu700r",
+   "name": "LG 시네빔 PU700R",
+   "says": [
+    {
+     "kg": 3.1,
+     "kg2": null,
+     "about": false,
+     "quote": "LG 시네빔 PU700R | 고화질 영화 | 4K | 800안시 | 3.1킬로그램 | 천장 투사·각도 변환 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 3.1,
+   "lo": 3.1,
+   "n": 1
+  },
+  {
+   "id": "projector/뷰소닉-홈앤빔-lx60hd",
+   "cat": "projector",
+   "slug": "뷰소닉-홈앤빔-lx60hd",
+   "name": "뷰소닉 홈앤빔 LX60HD",
+   "says": [
+    {
+     "kg": 3.13,
+     "kg2": null,
+     "about": false,
+     "quote": "뷰소닉 홈앤빔 LX60HD | 369,000원 | 풀 HD | 3.13kg |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 3.13,
+   "lo": 3.13,
+   "n": 1
+  },
+  {
+   "id": "projector/뷰소닉-lx700-4k",
+   "cat": "projector",
+   "slug": "뷰소닉-lx700-4k",
+   "name": "뷰소닉 LX700-4K",
+   "says": [
+    {
+     "kg": 3.3,
+     "kg2": null,
+     "about": false,
+     "quote": "뷰소닉 LX700-4K | 일반 | 4K | 3,500안시루멘 | 240Hz | 3.3kg | 4코너 키스톤, 수직 렌즈 시프트 |",
+     "model": "네이버 AI탭",
+     "q": "home-theater-projectors-ko",
+     "qText": "가장 좋은 홈시어터 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 3.3,
+   "lo": 3.3,
+   "n": 1
+  },
+  {
+   "id": "stroller/dream-on-me-aero",
+   "cat": "stroller",
+   "slug": "dream-on-me-aero",
+   "name": "Dream On Me Aero",
+   "says": [
+    {
+     "kg": 3.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게가 7.2파운드(약 3.3kg)로 매우 가볍고, 단순한 구조라 여행 초보자가 다루기 쉽다는 평가가 있습니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 3.3,
+   "lo": 3.3,
+   "n": 1
+  },
+  {
+   "id": "luggage/스틸박스-캐리어",
+   "cat": "luggage",
+   "slug": "스틸박스-캐리어",
+   "name": "스틸박스 캐리어",
+   "says": [
+    {
+     "kg": 3.4,
+     "kg2": null,
+     "about": false,
+     "quote": "스틸박스 캐리어는 지퍼 대신 알루미늄 프레임과 금고형 락 구조로 되어 있어 도난에 강하며, 3.4kg의 가벼운 무게가 장점입니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "carry-suitcases-frequent-flyers-ko",
+     "qText": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 3.4,
+   "lo": 3.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/레딕스-로밍",
+   "cat": "luggage",
+   "slug": "레딕스-로밍",
+   "name": "레딕스 로밍",
+   "says": [
+    {
+     "kg": 3.4,
+     "kg2": null,
+     "about": false,
+     "quote": "레딕스 로밍 (24인치) | PC 금고형, 3.4kg의 가벼운 무게, 할인 적용 | 유럽여행, 짧은 여행 | 169,000원 (할인가) |",
+     "model": "네이버 AI 브리핑",
+     "q": "budget-friendly-suitcases-ko",
+     "qText": "가성비 좋은 캐리어는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 3.4,
+   "lo": 3.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-업스케이프-75-28-exp",
+   "cat": "luggage",
+   "slug": "쌤소나이트-업스케이프-75-28-exp",
+   "name": "쌤소나이트 업스케이프 75/28 EXP",
+   "says": [
+    {
+     "kg": 3.4,
+     "kg2": null,
+     "about": false,
+     "quote": "쌤소나이트 업스케이프 75/28 EXP — 우선 추천 | 가볍고 넉넉한 캐리어를 원할 때 | PP 하드케이스, 3.4kg, 104L(확장 시 114L), 10년 보증.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 3.4,
+   "lo": 3.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/아메리칸투어리스터-up-to-the-sky-76-28-tsa",
+   "cat": "luggage",
+   "slug": "아메리칸투어리스터-up-to-the-sky-76-28-tsa",
+   "name": "아메리칸투어리스터 UP TO THE SKY 76/28 TSA",
+   "says": [
+    {
+     "kg": 3.6,
+     "kg2": null,
+     "about": false,
+     "quote": "아메리칸투어리스터 UP TO THE SKY 76/28 TSA — 가벼운 쪽 | 짐 무게를 조금이라도 줄이고 싶을 때 | PC, 89L, 3.6kg, 213,000원(공식몰 표시가).",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 3.6,
+   "lo": 3.6,
+   "n": 1
+  },
+  {
+   "id": "stroller/베이블퓨어리-t2",
+   "cat": "stroller",
+   "slug": "베이블퓨어리-t2",
+   "name": "베이블퓨어리 T2",
+   "says": [
+    {
+     "kg": 3.7,
+     "kg2": null,
+     "about": false,
+     "quote": "베이블퓨어리 T2 | 3.7킬로그램 | 시트 전환·3점식 벨트·최소 36개월 | 큰 아이용 트라이크 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 3.7,
+   "lo": 3.7,
+   "n": 1
+  },
+  {
+   "id": "projector/옵토마-pk31",
+   "cat": "projector",
+   "slug": "옵토마-pk31",
+   "name": "옵토마 PK31",
+   "says": [
+    {
+     "kg": 3.72,
+     "kg2": null,
+     "about": false,
+     "quote": "옵토마 PK31 | 게임·영화 | 4K | 미확인 | 3.72킬로그램 | 240헤르츠·HDR10 |",
+     "model": "네이버 AI탭",
+     "q": "budget-projectors-ko",
+     "qText": "가성비 좋은 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 3.72,
+   "lo": 3.72,
+   "n": 1
+  },
+  {
+   "id": "luggage/아메리칸투어리스터-para-lite-66-24",
+   "cat": "luggage",
+   "slug": "아메리칸투어리스터-para-lite-66-24",
+   "name": "아메리칸투어리스터 PARA-LITE 66/24",
+   "says": [
+    {
+     "kg": 3.78,
+     "kg2": null,
+     "about": false,
+     "quote": "아메리칸투어리스터 PARA-LITE 66/24 | 약 7만~11만 원 | TSA 잠금장치, 360도 회전휠, 3.78kg.",
+     "model": "GPT",
+     "q": "fashion-luggage-transactional-size-capacity",
+     "qText": "10만원대 24인치 캐리어 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 3.78,
+   "lo": 3.78,
+   "n": 1
+  },
+  {
+   "id": "luggage/아메리칸투어리스터-fastforward-78-29",
+   "cat": "luggage",
+   "slug": "아메리칸투어리스터-fastforward-78-29",
+   "name": "아메리칸투어리스터 FASTFORWARD 78/29",
+   "says": [
+    {
+     "kg": 3.9,
+     "kg2": null,
+     "about": false,
+     "quote": "PP 소재, 3.9kg, 기본 108L·확장 시 118L, 확장형·TSA 잠금장치.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 3.9,
+   "lo": 3.9,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-volant-68-25",
+   "cat": "luggage",
+   "slug": "쌤소나이트-volant-68-25",
+   "name": "쌤소나이트 VOLANT 68/25",
+   "says": [
+    {
+     "kg": 4,
+     "kg2": null,
+     "about": false,
+     "quote": "66L·4kg이고, 공식몰 표시가는 33만 2천 원입니다.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-wheel-noise",
+     "qText": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 4,
+   "lo": 4,
+   "n": 1
+  },
+  {
+   "id": "stroller/핀핀-v2",
+   "cat": "stroller",
+   "slug": "핀핀-v2",
+   "name": "핀핀 V2",
+   "says": [
+    {
+     "kg": 4,
+     "kg2": null,
+     "about": false,
+     "quote": "핀핀 V2 | 4킬로그램 | 5점식 벨트·햇빛가리개 3단계·최소 3세 | 가벼운 트라이크 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 4,
+   "lo": 4,
+   "n": 1
+  },
+  {
+   "id": "luggage/헤이즈-eco-friendly-28인치",
+   "cat": "luggage",
+   "slug": "헤이즈-eco-friendly-28인치",
+   "name": "헤이즈 Eco-Friendly 28인치",
+   "says": [
+    {
+     "kg": 4.2,
+     "kg2": null,
+     "about": false,
+     "quote": "100% 리사이클 소재로 만들어졌고, 무게는 4.2kg입니다.",
+     "model": "Claude",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 4.2,
+   "lo": 4.2,
+   "n": 1
+  },
+  {
+   "id": "stroller/mompush-jeto",
+   "cat": "stroller",
+   "slug": "mompush-jeto",
+   "name": "Mompush Jeto",
+   "says": [
+    {
+     "kg": 4.4,
+     "kg2": null,
+     "about": true,
+     "quote": "Mompush Jeto: 테스트한 제품 중 9.8파운드(약 4.4kg)로 가장 가벼운 모델입니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 4.4,
+   "lo": 4.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/샤오미-캐리어-4세대-28인치",
+   "cat": "luggage",
+   "slug": "샤오미-캐리어-4세대-28인치",
+   "name": "샤오미 캐리어 4세대 28인치",
+   "says": [
+    {
+     "kg": 4.4,
+     "kg2": null,
+     "about": false,
+     "quote": "80L의 넉넉한 수납, 4.4kg의 초경량 바디, 360° 듀얼 롤러 휠, TSA 인증 잠금장치를 갖췄습니다.",
+     "model": "Claude",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 4.4,
+   "lo": 4.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/샘소나이트-freeform-28",
+   "cat": "luggage",
+   "slug": "샘소나이트-freeform-28",
+   "name": "샘소나이트 Freeform 28\"",
+   "says": [
+    {
+     "kg": 4.4,
+     "kg2": null,
+     "about": true,
+     "quote": "샘소나이트 Freeform 28\": 폴리프로필렌 외장에 TSA 자물쇠가 있고, 무게가 9.6파운드(약 4.4kg)입니다 (While it's slightly smaller at 28 inches, its weight of just 9.6 lbs means it's easier to ha",
+     "model": "Claude",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 4.4,
+   "lo": 4.4,
+   "n": 1
+  },
+  {
+   "id": "projector/네뷸라-마스-3",
+   "cat": "projector",
+   "slug": "네뷸라-마스-3",
+   "name": "네뷸라 마스 3",
+   "says": [
+    {
+     "kg": 4.4,
+     "kg2": null,
+     "about": true,
+     "quote": "네뷸라 마스 3(Nebula Mars 3): 1,000 ANSI 루멘의 밝기와 5시간 배터리를 갖췄고, 무게는 9.7lbs(약 4.4kg)로 무거운 편입니다.",
+     "model": "Claude",
+     "q": "portable-mini-projectors-camping-travel-ko",
+     "qText": "캠핑이나 여행에 들고 가기 좋은 미니 프로젝터는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 4.4,
+   "lo": 4.4,
+   "n": 1
+  },
+  {
+   "id": "luggage/아메리칸투어리스터-aerojoy-76-28-exp-tsa",
+   "cat": "luggage",
+   "slug": "아메리칸투어리스터-aerojoy-76-28-exp-tsa",
+   "name": "아메리칸투어리스터 AEROJOY 76/28 EXP TSA",
+   "says": [
+    {
+     "kg": 4.5,
+     "kg2": null,
+     "about": false,
+     "quote": "아메리칸투어리스터 AEROJOY 76/28 EXP TSA — 가성비 | 10만 원대에서 대용량·확장 기능을 원할 때 | HS ABS, 102→117L, 4.5kg, 119,000원(공식몰 표시가).",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 4.5,
+   "lo": 4.5,
+   "n": 1
+  },
+  {
+   "id": "luggage/루나루버-여행가방-66cm-26인치",
+   "cat": "luggage",
+   "slug": "루나루버-여행가방-66cm-26인치",
+   "name": "루나루버 여행가방 66cm (26인치)",
+   "says": [
+    {
+     "kg": 4.5,
+     "kg2": null,
+     "about": false,
+     "quote": "루나루버 여행가방 66cm (26인치) | 4.5kg의 가벼운 무게, 5cm 확장 기능 | - | 짐이 늘어나는 여행 |",
+     "model": "네이버 AI 브리핑",
+     "q": "budget-friendly-suitcases-ko",
+     "qText": "가성비 좋은 캐리어는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 4.5,
+   "lo": 4.5,
+   "n": 1
+  },
+  {
+   "id": "projector/xgimi-호라이즌20",
+   "cat": "projector",
+   "slug": "xgimi-호라이즌20",
+   "name": "XGIMI 호라이즌20",
+   "says": [
+    {
+     "kg": 4.8,
+     "kg2": null,
+     "about": false,
+     "quote": "XGIMI 호라이즌20 | 일반 | 4K | 미표기 | 240Hz | 4.8kg | 구글 TV, 자동 조정 |",
+     "model": "네이버 AI탭",
+     "q": "home-theater-projectors-ko",
+     "qText": "가장 좋은 홈시어터 프로젝터는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 4.8,
+   "lo": 4.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/누비-레노",
+   "cat": "stroller",
+   "slug": "누비-레노",
+   "name": "누비 레노",
+   "says": [
+    {
+     "kg": 4.9,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 레노 | 4.9kg | 원액션 폴딩, 기내반입 가능, 부드러운 핸들링 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 4.9,
+   "lo": 4.9,
+   "n": 1
+  },
+  {
+   "id": "luggage/페더스-시그니처-캐리어-28인치",
+   "cat": "luggage",
+   "slug": "페더스-시그니처-캐리어-28인치",
+   "name": "페더스 시그니처 캐리어 28인치",
+   "says": [
+    {
+     "kg": 4.9,
+     "kg2": null,
+     "about": false,
+     "quote": "페더스 시그니처 캐리어 28인치 | 140,100원 | 100% 독일사 PC 제품, 4.9kg의 가벼운 무게 |",
+     "model": "네이버 AI 브리핑",
+     "q": "budget-friendly-suitcases-ko",
+     "qText": "가성비 좋은 캐리어는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 4.9,
+   "lo": 4.9,
+   "n": 1
+  },
+  {
+   "id": "luggage/아메리칸투어리스터-gemina-pro-75-28-exp",
+   "cat": "luggage",
+   "slug": "아메리칸투어리스터-gemina-pro-75-28-exp",
+   "name": "아메리칸투어리스터 GEMINA PRO 75/28 EXP",
+   "says": [
+    {
+     "kg": 4.9,
+     "kg2": null,
+     "about": false,
+     "quote": "가성비 1순위 | 아메리칸투어리스터 GEMINA PRO 75/28 EXP | PC 소재, 105L(확장 시 113L), 4.9kg.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 4.9,
+   "lo": 4.9,
+   "n": 1
+  },
+  {
+   "id": "vacuum/디클-원샷클린",
+   "cat": "vacuum",
+   "slug": "디클-원샷클린",
+   "name": "디클 원샷클린",
+   "says": [
+    {
+     "kg": 5,
+     "kg2": null,
+     "about": false,
+     "quote": "디클 원샷클린 | 진공·스팀 | 유선 | 5킬로그램 | 16000Pa, 다양한 보조 브러시 |",
+     "model": "네이버 AI탭",
+     "q": "home-vacuums-best-bed-cleaning",
+     "qText": "침구 청소기 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 5,
+   "lo": 5,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-enow-75-28-exp",
+   "cat": "luggage",
+   "slug": "쌤소나이트-enow-75-28-exp",
+   "name": "쌤소나이트 ENOW 75/28 EXP",
+   "says": [
+    {
+     "kg": 5.3,
+     "kg2": null,
+     "about": false,
+     "quote": "쌤소나이트 ENOW 75/28 EXP — 가장 추천 | 장기 여행용으로 오래 쓸 제품을 원할 때 | PC, 110→125L, 5.3kg, 356,000원(공식몰 표시가).",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 5.3,
+   "lo": 5.3,
+   "n": 1
+  },
+  {
+   "id": "stroller/조이로-jr5",
+   "cat": "stroller",
+   "slug": "조이로-jr5",
+   "name": "조이로 JR5",
+   "says": [
+    {
+     "kg": 5.3,
+     "kg2": null,
+     "about": false,
+     "quote": "조이로 JR5 | 5.3킬로그램 | 셀프 스탠딩·서스펜션 | 원액션 폴딩 | 신생아부터 36개월·15킬로그램까지 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 5.3,
+   "lo": 5.3,
+   "n": 1
+  },
+  {
+   "id": "luggage/쌤소나이트-민터-75-28-exp",
+   "cat": "luggage",
+   "slug": "쌤소나이트-민터-75-28-exp",
+   "name": "쌤소나이트 민터 75/28 EXP",
+   "says": [
+    {
+     "kg": 5.4,
+     "kg2": null,
+     "about": false,
+     "quote": "쌤소나이트 민터 75/28 EXP — 튼튼한 PC 소재 선호 | 쉘 소재와 내부 정리 기능을 중시할 때 | PC 하드케이스, 100L(확장 시 118L), 5.4kg.",
+     "model": "GPT",
+     "q": "fashion-luggage-best-size-capacity",
+     "qText": "장기 여행용 28인치 캐리어 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 5.4,
+   "lo": 5.4,
+   "n": 1
+  },
+  {
+   "id": "stroller/시크-나노5",
+   "cat": "stroller",
+   "slug": "시크-나노5",
+   "name": "시크 나노5",
+   "says": [
+    {
+     "kg": 5.5,
+     "kg2": null,
+     "about": false,
+     "quote": "시크 나노5 | 5.5킬로그램 | 빠른 접기 | 이동용 어깨끈·카시트 호환 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-22"
+    },
+    {
+     "kg": 5.5,
+     "kg2": null,
+     "about": true,
+     "quote": "시크 나노5는 약 5.5kg으로 가벼우며 등받이를 눕혀 낮잠이 가능하고, 차량 이동 시 휴대성이 좋습니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 5.5,
+   "lo": 5.5,
+   "n": 2
+  },
+  {
+   "id": "stroller/리안-그램플러스-2025",
+   "cat": "stroller",
+   "slug": "리안-그램플러스-2025",
+   "name": "리안 그램플러스 2025",
+   "says": [
+    {
+     "kg": 5.8,
+     "kg2": null,
+     "about": false,
+     "quote": "## 2) 리안 그램플러스 2025 — 5.8kg 최경량 + 0.5초 원터치 폴딩",
+     "model": "Copilot",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 5.8,
+   "lo": 5.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/루이벨로-로디",
+   "cat": "stroller",
+   "slug": "루이벨로-로디",
+   "name": "루이벨로 로디",
+   "says": [
+    {
+     "kg": 5.8,
+     "kg2": null,
+     "about": false,
+     "quote": "루이벨로 로디는 5.8킬로그램이며 기내 반입과 원터치 접이가 가능합니다.",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 5,
+     "kg2": null,
+     "about": false,
+     "quote": "루이벨로 로디 | 5kg | 동급 대비 가벼움, 컴팩트한 크기, 기내용 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 5.8,
+   "lo": 5,
+   "n": 2
+  },
+  {
+   "id": "stroller/도노도노-오토폴딩",
+   "cat": "stroller",
+   "slug": "도노도노-오토폴딩",
+   "name": "도노도노 오토폴딩",
+   "says": [
+    {
+     "kg": 5.8,
+     "kg2": null,
+     "about": false,
+     "quote": "도노도노 오토폴딩 | 5.8kg | 1초 오토폴딩, 컴팩트한 사이즈, 기내 반입 가능 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 5.8,
+   "lo": 5.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/리안-그램",
+   "cat": "stroller",
+   "slug": "리안-그램",
+   "name": "리안 그램",
+   "says": [
+    {
+     "kg": 5.8,
+     "kg2": 6.5,
+     "about": true,
+     "quote": "무게: 약 5.8 ~ 6.5kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 5.8,
+   "lo": 5.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/coolkids-t3",
+   "cat": "stroller",
+   "slug": "coolkids-t3",
+   "name": "COOLKIDS T3",
+   "says": [
+    {
+     "kg": 5.82,
+     "kg2": null,
+     "about": false,
+     "quote": "COOLKIDS T3 — 18만~20만원대, 5.82kg 최경량 우산형 1 .",
+     "model": "Copilot",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 5.82,
+   "lo": 5.82,
+   "n": 1
+  },
+  {
+   "id": "stroller/누비-트래블러m",
+   "cat": "stroller",
+   "slug": "누비-트래블러m",
+   "name": "누비 트래블러M",
+   "says": [
+    {
+     "kg": 3.9,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 트래블러M은 3.9kg으로 가벼우며 어깨 멜 수 있는 스트랩과 부드러운 주행감이 장점이지만, 하단 바구니 크기가 작을 수 있습니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 5.9,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 트래블러M: 연년생 독박육아에 맞는 분리 결합 트라이크형, 5.9kg, 기내반입 가능 폴딩으로 소개됩니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 3.9,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 트래블러M: 3.9kg 수준의 초경량 세발 트라이크형이라 무게를 최우선으로 하면 좋습니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 4.3,
+     "kg2": null,
+     "about": false,
+     "quote": "NUVY 누비 트래블러M | 6개월 | 4.3kg | 슬림 폴딩, 기내 반입 | 358,000원 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 5.9,
+   "lo": 3.9,
+   "n": 4
+  },
+  {
+   "id": "stroller/싸이벡스-멜리오-카본-4-0",
+   "cat": "stroller",
+   "slug": "싸이벡스-멜리오-카본-4-0",
+   "name": "싸이벡스 멜리오 카본 4.0",
+   "says": [
+    {
+     "kg": 5.9,
+     "kg2": null,
+     "about": false,
+     "quote": "싸이벡스 멜리오 카본 4.0 | 5.9kg 초경량 카본 프레임, 양대면 | 약 90만 \\~ 110만원대 | 잦은 외출이나 여행을 다니는 분 |",
+     "model": "네이버 AI 브리핑",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 5.9,
+   "lo": 5.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/inglesina-quid",
+   "cat": "stroller",
+   "slug": "inglesina-quid³",
+   "name": "Inglesina Quid³",
+   "says": [
+    {
+     "kg": 5.9,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 5.9kg",
+     "model": "구글 AI 모드",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 5.9,
+   "lo": 5.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/melio-carbon",
+   "cat": "stroller",
+   "slug": "melio-carbon",
+   "name": "Melio Carbon",
+   "says": [
+    {
+     "kg": 5.9,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 5.9kg \\(초경량\\)",
+     "model": "구글 AI 모드",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 5.9,
+   "lo": 5.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/줄즈-에어플러스",
+   "cat": "stroller",
+   "slug": "aer",
+   "name": "줄즈 에어플러스",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/에이블-트래블캠퍼",
+   "cat": "stroller",
+   "slug": "에이블-트래블캠퍼",
+   "name": "에이블 트래블캠퍼",
+   "says": [
+    {
+     "kg": 5.3,
+     "kg2": null,
+     "about": false,
+     "quote": "에이블 트래블캠퍼는 5.3kg의 초경량 무게와 콤팩트한 폴딩, 기내반입 사이즈로 여행 및 나들이에 적합하며, 등받이 최대 160도 조절이 가능합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": false,
+     "quote": "에이블 트래블 캠퍼는 6kg가 넘지 않는 초경량이며, 초가성비와 트라이크 형태의 장점을 갖추고 있습니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 5.3,
+     "kg2": null,
+     "about": false,
+     "quote": "에이블 트래블 캠퍼 | 5.3킬로그램 | ㄱ자형 손잡이·셀프 스탠딩 | 컴팩트 폴딩 | 신생아부터 36개월·22킬로그램까지 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 5.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 5.3kg의 초경량",
+     "model": "구글 AI 개요",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 6,
+   "lo": 5.3,
+   "n": 4
+  },
+  {
+   "id": "stroller/조이로-jr2",
+   "cat": "stroller",
+   "slug": "조이로-jr2",
+   "name": "조이로 JR2",
+   "says": [
+    {
+     "kg": 4.95,
+     "kg2": null,
+     "about": false,
+     "quote": "조이로 JR2는 4.95kg으로 가벼우며 원핸드 폴딩이 가능하고 기내반입용으로 소개되나, 울퉁불퉁한 길에서의 승차감은 절충형과 차이가 있을 수 있습니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 4.7,
+     "kg2": null,
+     "about": false,
+     "quote": "조이로 JR2 | 4.7킬로그램 | 빠른 접기 | 가장 가벼운 후보 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-22"
+    },
+    {
+     "kg": 5.2,
+     "kg2": null,
+     "about": false,
+     "quote": "조이로 JR2 | 약 4.7 \\~ 5.2kg | 초경량, 기내반입 접이식, 가성비 | 짧은 여행 또는 세컨드 유모차 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": false,
+     "quote": "조이로 JR2 (약 10만 원 미만): 무게 6.0kg, 기내반입 가능, 초경량 접이식이며, 한 blog 리뷰는 신생아 전용 기능은 없어서 보조 유모차로 활용하는 경우가 많다고 설명합니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 6,
+   "lo": 4.7,
+   "n": 4
+  },
+  {
+   "id": "stroller/아발론-캐리언",
+   "cat": "stroller",
+   "slug": "아발론-캐리언",
+   "name": "아발론 캐리언",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "아발론 캐리언: 6kg대 휴대형 라인으로 쿨키즈 T3와 비슷한 포지션에서 비교됩니다.",
+     "model": "구글 AI 개요",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/에어보스-트롤-오토폴딩-유모차",
+   "cat": "stroller",
+   "slug": "에어보스-트롤-오토폴딩-유모차",
+   "name": "에어보스 트롤 오토폴딩 유모차",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "에어보스 트롤 오토폴딩 유모차는 버튼 하나로 접히는 오토폴딩 기능과 6kg대의 가벼운 무게, 기내 반입 가능으로 여행 및 대중교통 이용에 적합합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/줄즈-에어-플러스",
+   "cat": "stroller",
+   "slug": "aer",
+   "name": "줄즈 에어 플러스",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/싸이벡스-리베르",
+   "cat": "stroller",
+   "slug": "싸이벡스-리베르",
+   "name": "싸이벡스 리베르",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": false,
+     "quote": "싸이벡스 리베르 | 6kg | 기내반입 가능, 원터치 폴딩, 부드러운 핸들링 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/silver-cross-clic",
+   "cat": "stroller",
+   "slug": "silver-cross-clic-2",
+   "name": "Silver Cross Clic",
+   "says": [
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": false,
+     "quote": "Joie Pact는 무게가 6kg이고 대부분의 기내 선반에 들어가는 크기라고 합니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 6,
+   "lo": 6,
+   "n": 1
+  },
+  {
+   "id": "stroller/스토케-요요",
+   "cat": "stroller",
+   "slug": "스토케-요요",
+   "name": "스토케 요요",
+   "says": [
+    {
+     "kg": 6.2,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.2kg 내외",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 6.2,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.2kg 전후",
+     "model": "구글 AI 모드",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 6.2,
+   "lo": 6.2,
+   "n": 2
+  },
+  {
+   "id": "stroller/cybex-libelle",
+   "cat": "stroller",
+   "slug": "cybex-libelle",
+   "name": "Cybex Libelle",
+   "says": [
+    {
+     "kg": 5.9,
+     "kg2": 6,
+     "about": true,
+     "quote": "무게: 약 5.9~6kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    },
+    {
+     "kg": 5.9,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 5.9kg",
+     "model": "구글 AI 모드",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    },
+    {
+     "kg": 6.2,
+     "kg2": null,
+     "about": true,
+     "quote": "Cybex Libelle: 이 목록에서 가장 가벼운 여행용 유모차로 13.7lb(약 6.2kg)입니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    },
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.0kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 6.2,
+   "lo": 5.9,
+   "n": 4
+  },
+  {
+   "id": "stroller/베이비젠-요요2",
+   "cat": "stroller",
+   "slug": "베이비젠-요요2",
+   "name": "베이비젠 요요2",
+   "says": [
+    {
+     "kg": 6.2,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.2kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 6.2,
+   "lo": 6.2,
+   "n": 1
+  },
+  {
+   "id": "stroller/와이업-지니에스3",
+   "cat": "stroller",
+   "slug": "와이업-지니에스3",
+   "name": "와이업 지니에스3",
+   "says": [
+    {
+     "kg": 6.4,
+     "kg2": null,
+     "about": false,
+     "quote": "와이업 지니에스3 | 498,000원 | 6.4kg | 한 번에 접기, 셀프 스탠딩 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 6.4,
+     "kg2": null,
+     "about": false,
+     "quote": "와이업 지니에스3는 6.4kg의 초경량이며 원폴딩 방식으로 버튼 한 번으로 접고 펼 수 있고 셀프 스탠딩이 가능합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 6.4,
+   "lo": 6.4,
+   "n": 2
+  },
+  {
+   "id": "stroller/누비-트래블러-s4",
+   "cat": "stroller",
+   "slug": "누비-트래블러-s4",
+   "name": "누비 트래블러 S4",
+   "says": [
+    {
+     "kg": 6.5,
+     "kg2": null,
+     "about": false,
+     "quote": "6.5kg이며, 시트를 회전할 수 있어요.",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 6.5,
+   "lo": 6.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/joolz-aer-2",
+   "cat": "stroller",
+   "slug": "joolz-aer-2",
+   "name": "Joolz Aer 2",
+   "says": [
+    {
+     "kg": 6.5,
+     "kg2": null,
+     "about": false,
+     "quote": "€469에 6.5kg으로, 한 손에 들고 다닐 정도의 가벼움이라는 평가가 있고, 1초 만에 접히고 기내 반입이 가능하다고 합니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 6.5,
+   "lo": 6.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/싸이벡스-코야",
+   "cat": "stroller",
+   "slug": "싸이벡스-코야",
+   "name": "싸이벡스 코야",
+   "says": [
+    {
+     "kg": 6.6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.6kg",
+     "model": "구글 AI 모드",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-29"
+    },
+    {
+     "kg": 6.6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.6kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 6.6,
+   "lo": 6.6,
+   "n": 2
+  },
+  {
+   "id": "stroller/리안-그램플러스",
+   "cat": "stroller",
+   "slug": "리안-그램플러스",
+   "name": "리안 그램플러스",
+   "says": [
+    {
+     "kg": 6.7,
+     "kg2": null,
+     "about": false,
+     "quote": "리안 그램플러스 | 328,000원 | 6.7kg | 한 번에 접기, 발받침 높이 조절 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 6.7,
+     "kg2": null,
+     "about": false,
+     "quote": "리안 그램플러스 : 20만 원대의 부담 없는 가격과 6.7kg의 가벼운 무게, 기내 반입이 가능한 슬림한 폴딩 구조를 갖춘 스테디셀러입니다.",
+     "model": "구글 AI 개요",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-22"
+    },
+    {
+     "kg": 6.7,
+     "kg2": null,
+     "about": false,
+     "quote": "휴대용: 리안 그램플러스 — 비교 사이트 기준 약 24만 8천 원, 무게 6.7kg으로 가벼움과 가격을 우선할 때 볼 만해요.",
+     "model": "GPT",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 6.7,
+   "lo": 6.7,
+   "n": 3
+  },
+  {
+   "id": "stroller/피에고-l1",
+   "cat": "stroller",
+   "slug": "피에고-l1",
+   "name": "피에고 L1",
+   "says": [
+    {
+     "kg": 6.9,
+     "kg2": null,
+     "about": false,
+     "quote": "피에고 L1 | 휴대용 | 6.9kg | 고정 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 6.9,
+     "kg2": null,
+     "about": false,
+     "quote": "피에고 L1 | 6.9kg | 5점식 안전벨트, 등받이 100 \\~ 165도 미세 조절, 기내반입 가능 | 도심 외출 및 여행 |",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    },
+    {
+     "kg": 6.7,
+     "kg2": null,
+     "about": false,
+     "quote": "피에고 L1은 6.7kg으로 초경량이며 손잡이 버튼으로 간편하게 폴딩/언폴딩이 가능하고, 다양한 바닥 조건에서도 안정적인 주행감을 제공합니다.",
+     "model": "네이버 AI 브리핑",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 6.9,
+   "lo": 6.9,
+   "n": 3
+  },
+  {
+   "id": "stroller/스토케-요요5",
+   "cat": "stroller",
+   "slug": "스토케-요요5",
+   "name": "스토케 요요5",
+   "says": [
+    {
+     "kg": 7,
+     "kg2": null,
+     "about": true,
+     "quote": "약 7kg, 한 손 원액션 폴딩과 개선된 시트가 특징이에요.",
+     "model": "GPT",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 7,
+   "lo": 7,
+   "n": 1
+  },
+  {
+   "id": "stroller/미마-밀리",
+   "cat": "stroller",
+   "slug": "미마-밀리",
+   "name": "미마 밀리",
+   "says": [
+    {
+     "kg": 7,
+     "kg2": null,
+     "about": true,
+     "quote": "미마 밀리: 약 7kg이고 1초 자동 폴딩이 특징입니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 7,
+   "lo": 7,
+   "n": 1
+  },
+  {
+   "id": "stroller/스토케-yoyo",
+   "cat": "stroller",
+   "slug": "스토케-yoyo",
+   "name": "스토케 YOYO",
+   "says": [
+    {
+     "kg": 7,
+     "kg2": null,
+     "about": false,
+     "quote": "스토케 YOYO⁵ | 작은 접이 크기와 일상 겸용을 원할 때 | 7kg, 약 52×45×22cm.",
+     "model": "GPT",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 7,
+   "lo": 7,
+   "n": 1
+  },
+  {
+   "id": "stroller/부가부-버터플라이",
+   "cat": "stroller",
+   "slug": "부가부-버터플라이",
+   "name": "부가부 버터플라이",
+   "says": [
+    {
+     "kg": 7.3,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 7.3kg (경량 치고는 살짝 나가지만 묵직한 안정감)",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 6.2,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6.2kg 내외",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 6,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 6kg",
+     "model": "Gemini",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    },
+    {
+     "kg": 7.3,
+     "kg2": null,
+     "about": false,
+     "quote": "아이 편안함·수납도 중요: 부가부 버터플라이 2 — 7.3kg으로 조금 더 무겁지만, 큰 바구니와 넓은 시트가 장점입니다.",
+     "model": "GPT",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 7.3,
+   "lo": 6,
+   "n": 4
+  },
+  {
+   "id": "stroller/nuvy-누비-베프",
+   "cat": "stroller",
+   "slug": "누비",
+   "name": "NUVY 누비 베프",
+   "says": [
+    {
+     "kg": 7.5,
+     "kg2": null,
+     "about": false,
+     "quote": "NUVY 누비 베프 | 7.5킬로그램 | 컴팩트 | 시트 전환 | 하이 포지션 시트·환기 시스템 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 7.5,
+   "lo": 7.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/누비-베프2",
+   "cat": "stroller",
+   "slug": "누비-베프2",
+   "name": "누비 베프2",
+   "says": [
+    {
+     "kg": 7.5,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 베프2 | 절충형, 7.5kg의 가벼운 무게, 5점 자석 안전벨트 | 약 50만원대 |",
+     "model": "네이버 AI 브리핑",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 7.5,
+   "lo": 7.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/누비-레노2",
+   "cat": "stroller",
+   "slug": "누비-레노2",
+   "name": "누비 레노2",
+   "says": [
+    {
+     "kg": 7.6,
+     "kg2": null,
+     "about": false,
+     "quote": "누비 레노2 | 7.6킬로그램 | 헤드 쿠션·손가락 끼임 방지 | 원액션 폴딩 | 신생아부터 15킬로그램까지 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 7.6,
+   "lo": 7.6,
+   "n": 1
+  },
+  {
+   "id": "stroller/nuvy-누비-노바-트라이크",
+   "cat": "stroller",
+   "slug": "nuvy-누비-노바-트라이크",
+   "name": "NUVY 누비 노바 트라이크",
+   "says": [
+    {
+     "kg": 7.6,
+     "kg2": null,
+     "about": false,
+     "quote": "NUVY 누비 노바 트라이크 | 양대면 트라이크 | 신생아 | 7.6킬로그램 | 시트 회전, 손잡이 높이 조절, 이지 폴딩 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 7.6,
+   "lo": 7.6,
+   "n": 1
+  },
+  {
+   "id": "stroller/uppababy-minu-v3",
+   "cat": "stroller",
+   "slug": "uppababy-minu-v3-2",
+   "name": "UPPAbaby Minu V3",
+   "says": [
+    {
+     "kg": 7.7,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 17파운드(약 7.7kg)이고 접이식 크기가 매우 작아 여행과 도시 생활에 모두 적합하다고 평가받았습니다.",
+     "model": "Claude",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 7.7,
+   "lo": 7.7,
+   "n": 1
+  },
+  {
+   "id": "stroller/미마-미로-플러스",
+   "cat": "stroller",
+   "slug": "미마-미로-플러스",
+   "name": "미마 미로 플러스",
+   "says": [
+    {
+     "kg": 7.8,
+     "kg2": null,
+     "about": false,
+     "quote": "미마 미로 플러스 | 7.8kg | 자동 접이식 | 8단 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 7.8,
+   "lo": 7.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/아가방-스마트",
+   "cat": "stroller",
+   "slug": "아가방-스마트",
+   "name": "아가방 스마트",
+   "says": [
+    {
+     "kg": 7.8,
+     "kg2": null,
+     "about": false,
+     "quote": "아가방 스마트 절충형 | 7.8킬로그램 | 셀프 스탠딩·손잡이 단계 조절 | 슬라이딩 | 신생아 ~ 6세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 7.8,
+   "lo": 7.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/리안-네스트-컴팩트-절충형-유모차",
+   "cat": "stroller",
+   "slug": "리안",
+   "name": "리안 네스트 컴팩트 절충형 유모차",
+   "says": [
+    {
+     "kg": 7.9,
+     "kg2": null,
+     "about": false,
+     "quote": "7.9kg 무게에 컴팩트 접기 방식을 적용했고, 하이 포지션 시트와 카시트 호환도 지원합니다.",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 7.9,
+   "lo": 7.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/부가부-드래곤플라이",
+   "cat": "stroller",
+   "slug": "bugaboo",
+   "name": "부가부 드래곤플라이",
+   "says": [
+    {
+     "kg": 7.9,
+     "kg2": null,
+     "about": false,
+     "quote": "부가부 드래곤플라이 | 7.9kg\\~ | 130만 원대 | 최상급 핸들링 & 콤팩트 폴딩 |",
+     "model": "구글 AI 모드",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 7.9,
+   "lo": 7.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/이지턴2",
+   "cat": "stroller",
+   "slug": "이지턴2",
+   "name": "이지턴2",
+   "says": [
+    {
+     "kg": 8,
+     "kg2": null,
+     "about": true,
+     "quote": "이지턴2 | 노룩 오토폴딩, 360도 턴시트, 8kg대 무게 | - | 편리한 사용성과 가벼운 무게를 선호하는 분 |",
+     "model": "네이버 AI 브리핑",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 8,
+   "lo": 8,
+   "n": 1
+  },
+  {
+   "id": "ride/픽스-러쉬-xsm-301",
+   "cat": "ride",
+   "slug": "픽스-러쉬-xsm-301",
+   "name": "픽스 러쉬 XSM-301",
+   "says": [
+    {
+     "kg": 8,
+     "kg2": null,
+     "about": true,
+     "quote": "픽스 러쉬 XSM-301: 초경량(약 8kg)·접이식 구성을 강조한 모델로, 계단이나 실내 보관이 잦은 출퇴근 환경에 맞춘 선택지입니다.",
+     "model": "구글 AI 개요",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 8,
+   "lo": 8,
+   "n": 1
+  },
+  {
+   "id": "stroller/르베르-스핀-디럭스",
+   "cat": "stroller",
+   "slug": "르베르-스핀-디럭스",
+   "name": "르베르 스핀 디럭스",
+   "says": [
+    {
+     "kg": 8.4,
+     "kg2": null,
+     "about": false,
+     "quote": "8.4kg으로, 시트를 회전할 수 있어요.",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 8.4,
+   "lo": 8.4,
+   "n": 1
+  },
+  {
+   "id": "stroller/잉글레시나-뉴일렉타",
+   "cat": "stroller",
+   "slug": "잉글레시나-뉴일렉타",
+   "name": "잉글레시나 뉴일렉타",
+   "says": [
+    {
+     "kg": 8.7,
+     "kg2": null,
+     "about": false,
+     "quote": "잉글레시나 뉴일렉타 프리미엄 | 8.7킬로그램 | 환기 시스템·셀프 스탠딩 | 원액션 | 신생아 ~ 4세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 8.7,
+   "lo": 8.7,
+   "n": 1
+  },
+  {
+   "id": "stroller/올보르-앨빈-트라이크-디럭스-휴대용-유모차-유모카",
+   "cat": "stroller",
+   "slug": "올보르-앨빈-트라이크-디럭스-휴대용-유모차-유모카",
+   "name": "올보르 앨빈 트라이크 디럭스 휴대용 유모차 유모카",
+   "says": [
+    {
+     "kg": 9,
+     "kg2": null,
+     "about": false,
+     "quote": "9kg으로, 소개된 후보 중 가장 무겁습니다.",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 9,
+   "lo": 9,
+   "n": 1
+  },
+  {
+   "id": "stroller/다이치-앨리",
+   "cat": "stroller",
+   "slug": "다이치-앨리",
+   "name": "다이치 앨리",
+   "says": [
+    {
+     "kg": 9,
+     "kg2": null,
+     "about": true,
+     "quote": "다이치 앨리: 9kg대의 비교적 가벼운 무게와 컴팩트한 폴딩 사이즈를 자랑하며, 신생아부터 36개월까지 안정적인 주행감을 제공합니다.",
+     "model": "구글 AI 개요",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 9,
+   "lo": 9,
+   "n": 1
+  },
+  {
+   "id": "stroller/zoe-the-twin",
+   "cat": "stroller",
+   "slug": "zoe-the-twin",
+   "name": "Zoe The Twin+",
+   "says": [
+    {
+     "kg": 9,
+     "kg2": null,
+     "about": true,
+     "quote": "Zoe The Twin+: 한 리뷰어는 조립이 쉽고 무게는 20파운드(약 9kg) 미만이며 승차감이 좋다고 평가했습니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 9,
+   "lo": 9,
+   "n": 1
+  },
+  {
+   "id": "stroller/올보르-앨빈",
+   "cat": "stroller",
+   "slug": "올보르-앨빈",
+   "name": "올보르 앨빈",
+   "says": [
+    {
+     "kg": 9,
+     "kg2": null,
+     "about": false,
+     "quote": "올보르 앨빈 | 9킬로그램 | 요람 모드·시트 회전·손잡이 높이 조절 | 기능 확장 중심 |",
+     "model": "네이버 AI탭",
+     "q": "lightweight-strollers-travel-ko",
+     "qText": "여행용으로 좋은 경량 유모차는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 9,
+   "lo": 9,
+   "n": 1
+  },
+  {
+   "id": "stroller/오이스터-4",
+   "cat": "stroller",
+   "slug": "오이스터-4",
+   "name": "오이스터 4",
+   "says": [
+    {
+     "kg": 9.5,
+     "kg2": null,
+     "about": false,
+     "quote": "오이스터4 | 9.5킬로그램 | 하이 포지션 시트·카시트 호환 | 이지 폴딩 | 신생아 ~ 4세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 9.5,
+   "lo": 9.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/리안-플릭",
+   "cat": "stroller",
+   "slug": "리안-플릭",
+   "name": "리안 플릭",
+   "says": [
+    {
+     "kg": 9.6,
+     "kg2": null,
+     "about": false,
+     "quote": "리안 플릭 | 양대면 절충형 | 신생아 | 9.6킬로그램 | 오토 폴딩, 시트 전환, 투 단계 브레이크 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 9.6,
+   "lo": 9.6,
+   "n": 1
+  },
+  {
+   "id": "stroller/리안-솔로",
+   "cat": "stroller",
+   "slug": "리안",
+   "name": "리안 솔로",
+   "says": [
+    {
+     "kg": 9.8,
+     "kg2": null,
+     "about": false,
+     "quote": "리안 솔로 | 648,000원 | 9.8kg | 시트 전환, 손잡이 높이 조절 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 9,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 약 9kg대",
+     "model": "구글 AI 모드",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 9.8,
+   "lo": 9,
+   "n": 2
+  },
+  {
+   "id": "stroller/오르빗베이비-오르빗m-플러스",
+   "cat": "stroller",
+   "slug": "오르빗베이비",
+   "name": "오르빗베이비 오르빗M 플러스",
+   "says": [
+    {
+     "kg": 9.8,
+     "kg2": null,
+     "about": false,
+     "quote": "오르빗베이비 오르빗M 플러스 | 9.8킬로그램 | 미표기 | 시트 회전 | 기내 반입·카시트 호환 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 9.8,
+   "lo": 9.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/부가부-드래곤플라",
+   "cat": "stroller",
+   "slug": "bugaboo",
+   "name": "부가부 드래곤플라",
+   "says": [
+    {
+     "kg": 9.9,
+     "kg2": null,
+     "about": false,
+     "quote": "부가부 드래곤플라이 플러스 | 9.9kg | 최상급 핸들링, 시트 일체형 원핸드 폴딩 | 150~160만 원대",
+     "model": "구글 AI 개요",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 7.9,
+     "kg2": 9.9,
+     "about": false,
+     "quote": "부가부 | 드래곤플라이 플러스 | 7.9~9.9kg | 최상급 핸들링, 간편한 폴딩 | 주행감과 편의성을 모두 중시하는 분",
+     "model": "구글 AI 개요",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 9.9,
+   "lo": 7.9,
+   "n": 2
+  },
+  {
+   "id": "stroller/부가부-드래곤플라이-플러스",
+   "cat": "stroller",
+   "slug": "bugaboo",
+   "name": "부가부 드래곤플라이 플러스",
+   "says": [
+    {
+     "kg": 9.9,
+     "kg2": null,
+     "about": false,
+     "quote": "부가부 드래곤플라이 플러스 | 9.9킬로그램 | 원 액션 폴딩, 서스펜션, 수납 포켓 | 신생아 ~ 5세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 9.9,
+   "lo": 9.9,
+   "n": 1
+  },
+  {
+   "id": "ride/타우러스-미니",
+   "cat": "ride",
+   "slug": "타우러스-미니",
+   "name": "타우러스 미니",
+   "says": [
+    {
+     "kg": 10,
+     "kg2": null,
+     "about": true,
+     "quote": "무게: 들고 다니거나 자주 접어야 하면 10kg 안팎의 경량 모델이 편합니다.",
+     "model": "Claude",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 10,
+   "lo": 10,
+   "n": 1
+  },
+  {
+   "id": "stroller/이지워커-하비",
+   "cat": "stroller",
+   "slug": "이지워커-하비",
+   "name": "이지워커 하비",
+   "says": [
+    {
+     "kg": 10,
+     "kg2": null,
+     "about": false,
+     "quote": "이지워커 하비: 10kg도 나가지 않는 비교적 가벼운 무게라 무거운 디럭스를 피하고 싶은 분께 맞습니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 10,
+   "lo": 10,
+   "n": 1
+  },
+  {
+   "id": "stroller/리안-알로",
+   "cat": "stroller",
+   "slug": "리안-알로",
+   "name": "리안 알로",
+   "says": [
+    {
+     "kg": 10.4,
+     "kg2": null,
+     "about": false,
+     "quote": "리안 알로 | 절충형 | 10.4kg | 전환 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 10.4,
+   "lo": 10.4,
+   "n": 1
+  },
+  {
+   "id": "stroller/베이비조거-시티투어2-더블",
+   "cat": "stroller",
+   "slug": "베이비조거-시티투어2-더블",
+   "name": "베이비조거 시티투어2 더블",
+   "says": [
+    {
+     "kg": 10.5,
+     "kg2": null,
+     "about": false,
+     "quote": "베이비조거 시티투어2 더블 — 좁은 길·가벼운 이동 | 엘리베이터나 현관이 좁거나, 차에 자주 싣고 내릴 때 | 폭 66.5cm, 무게 10.5kg으로 비교적 가볍고 컴팩트해요.",
+     "model": "GPT",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 10.5,
+   "lo": 10.5,
+   "n": 1
+  },
+  {
+   "id": "ride/롤리고고-lgo-c250pro",
+   "cat": "ride",
+   "slug": "롤리고고-lgo-c250pro",
+   "name": "롤리고고 LGO-C250Pro",
+   "says": [
+    {
+     "kg": 10.5,
+     "kg2": null,
+     "about": false,
+     "quote": "롤리고고 LGO-C250Pro | 가벼운 무게(10.5kg), 합리적인 가격대 | 도심 이동, 가성비 중시 |",
+     "model": "네이버 AI 브리핑",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 10.5,
+     "kg2": null,
+     "about": true,
+     "quote": "롤리고고 LGO-C250Pro: 약 10.5kg 무게와 8인치 광폭 타이어를 갖춘 입문용 모델로, 배터리 용량(5Ah/7.5Ah)에 따라 최대 약 15~30km 주행이 가능해 짧은 근거리 이동에 무난합니다.",
+     "model": "구글 AI 개요",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 10.5,
+   "lo": 10.5,
+   "n": 2
+  },
+  {
+   "id": "stroller/에어보스-뷰텍-디럭스",
+   "cat": "stroller",
+   "slug": "에어보스-뷰텍-디럭스",
+   "name": "에어보스 뷰텍 디럭스",
+   "says": [
+    {
+     "kg": 10.5,
+     "kg2": null,
+     "about": false,
+     "quote": "자료에 따르면 사용연령: 0-48개월, 제품중량: 10.5kg이고, 시트를 양대면으로 바꿀 수 있는 기능이 있습니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 10.5,
+   "lo": 10.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/하우스오브몽키-어반라이더",
+   "cat": "stroller",
+   "slug": "하우스오브몽키-어반라이더",
+   "name": "하우스오브몽키 어반라이더",
+   "says": [
+    {
+     "kg": 10.6,
+     "kg2": null,
+     "about": false,
+     "quote": "하우스오브몽키 어반라이더 | 10.6kg | 이지 폴딩 | 459,000원 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 10.6,
+   "lo": 10.6,
+   "n": 1
+  },
+  {
+   "id": "stroller/에어보스-하이퍼",
+   "cat": "stroller",
+   "slug": "에어보스-하이퍼",
+   "name": "에어보스 하이퍼",
+   "says": [
+    {
+     "kg": 10.9,
+     "kg2": null,
+     "about": false,
+     "quote": "에어보스 하이퍼 | 절충형 | 10.9kg | 전환 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 10.9,
+   "lo": 10.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/에어보스-하이퍼-프리미엄",
+   "cat": "stroller",
+   "slug": "에어보스-하이퍼-프리미엄",
+   "name": "에어보스 하이퍼 프리미엄",
+   "says": [
+    {
+     "kg": 10.9,
+     "kg2": null,
+     "about": false,
+     "quote": "에어보스 하이퍼 프리미엄 | 238,000원 | 10.9kg | 시트 방향 전환, 셀프 스탠딩 |",
+     "model": "네이버 AI탭",
+     "q": "strollers-offer-value-money-ko",
+     "qText": "가성비 좋은 유모차는?",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 10.9,
+   "lo": 10.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/실버크로스-듄2",
+   "cat": "stroller",
+   "slug": "실버크로스",
+   "name": "실버크로스 듄2",
+   "says": [
+    {
+     "kg": 11,
+     "kg2": null,
+     "about": true,
+     "quote": "실버크로스 듄2 | 11kg대 | 140\\~150만 원대 | 고급스러운 디자인 & 묵직한 안정감 |",
+     "model": "구글 AI 모드",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 11,
+   "lo": 11,
+   "n": 1
+  },
+  {
+   "id": "stroller/뉴나-믹스-넥스트-디럭스",
+   "cat": "stroller",
+   "slug": "뉴나-믹스-넥스트-디럭스",
+   "name": "뉴나 믹스 넥스트 디럭스",
+   "says": [
+    {
+     "kg": 11.09,
+     "kg2": null,
+     "about": false,
+     "quote": "11.09kg으로 세 후보 중 가장 가볍고, 등받이는 5단으로 조절돼요.",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 11.09,
+   "lo": 11.09,
+   "n": 1
+  },
+  {
+   "id": "stroller/에어보스-솔길-듀오스타",
+   "cat": "stroller",
+   "slug": "에어보스-솔길-듀오스타",
+   "name": "에어보스 솔길 듀오스타",
+   "says": [
+    {
+     "kg": 11.2,
+     "kg2": null,
+     "about": false,
+     "quote": "에어보스 솔길 듀오스타 | 신생아 | 11.2kg | 접은 뒤 자립, 손가락 끼임 방지 | 375,000원 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 11.2,
+   "lo": 11.2,
+   "n": 1
+  },
+  {
+   "id": "ride/샤오미-미지아-전동킥보드-2",
+   "cat": "ride",
+   "slug": "샤오미-미지아-전동킥보드-2",
+   "name": "샤오미 미지아 전동킥보드 2",
+   "says": [
+    {
+     "kg": 12,
+     "kg2": null,
+     "about": false,
+     "quote": "샤오미 미지아 전동킥보드2 | 세련된 디자인, 12kg의 휴대성, 저렴한 가격대 | 마실용 또는 간단한 이동용 사용자 |",
+     "model": "네이버 AI 브리핑",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 12,
+   "lo": 12,
+   "n": 1
+  },
+  {
+   "id": "stroller/줄즈-데이5",
+   "cat": "stroller",
+   "slug": "줄즈-데이5",
+   "name": "줄즈 데이5",
+   "says": [
+    {
+     "kg": 12,
+     "kg2": null,
+     "about": false,
+     "quote": "줄즈 데이5 세미 | 12킬로그램 | 하이 포지션 시트, 셀프 스탠딩 | 신생아부터 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 12,
+   "lo": 12,
+   "n": 1
+  },
+  {
+   "id": "stroller/더-프라임-스카이",
+   "cat": "stroller",
+   "slug": "더-프라임-스카이",
+   "name": "더 프라임 스카이",
+   "says": [
+    {
+     "kg": 12,
+     "kg2": null,
+     "about": false,
+     "quote": "다이치 더 프라임 스카이 | 구매 | 12킬로그램 | 하이 포지션 시트·곤충 방지망·카시트 호환 | 신생아 ~ 사용 체중 22킬로그램 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 12,
+   "lo": 12,
+   "n": 1
+  },
+  {
+   "id": "stroller/부가부-폭스5-리뉴",
+   "cat": "stroller",
+   "slug": "부가부-폭스5-리뉴",
+   "name": "부가부 폭스5 리뉴",
+   "says": [
+    {
+     "kg": 12.3,
+     "kg2": null,
+     "about": false,
+     "quote": "부가부 폭스 5 리뉴 | 12.3kg | 원액션 폴딩 | 2,223,000원 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 11.2,
+     "kg2": null,
+     "about": false,
+     "quote": "부가부 폭스 5 리뉴 디럭스 유모차 이 제품의 상세 페이지로 이동합니다.이 제품의 상세 페이지로 이동합니다.: 디럭스급 중에서도 11.2kg의 비교적 가벼운 무게와 한 손 폴딩 기능, 모든 지형에 적합한 최첨단 서스펜션을 갖춰 주행감과 편의성 균형이 뛰어납니다.",
+     "model": "구글 AI 개요",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 12.3,
+   "lo": 11.2,
+   "n": 2
+  },
+  {
+   "id": "stroller/순성-미니고-트윈",
+   "cat": "stroller",
+   "slug": "순성-미니고-트윈",
+   "name": "순성 미니고 트윈",
+   "says": [
+    {
+     "kg": 12.4,
+     "kg2": null,
+     "about": false,
+     "quote": "순성 미니고 트윈: 폭 68cm로 좁은 출입문 대응을 앞세운 모델로, 12.4kg 무게에 오토 폴딩, 최대 170도 등받이 조절, 독립 서스펜션과 마그네틱 버클을 적용했습니다.",
+     "model": "구글 AI 개요",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 12.4,
+   "lo": 12.4,
+   "n": 1
+  },
+  {
+   "id": "stroller/와이업-지니트윈-3",
+   "cat": "stroller",
+   "slug": "와이업-지니트윈-3",
+   "name": "와이업 지니트윈 3",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "와이업 지니트윈3 | 신생아 | 12.5kg | 접은 뒤 자립, 원터치 폴딩 | 838,000원 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/트윈-스위프트",
+   "cat": "stroller",
+   "slug": "트윈-스위프트",
+   "name": "트윈 스위프트",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "다만 잉글리시나 쌍둥이 유모차는 12.5kg, 가로 77cm·폭 84cm라 무게와 크기는 감안해야 합니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "ride/알파카-스피드윙-350x",
+   "cat": "ride",
+   "slug": "알파카-스피드윙-350x",
+   "name": "알파카 스피드윙 350X",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "평지 단거리·입문용 | 알파카 스피드윙 350X | 약 38만 원 | 12.5kg으로 비교적 가볍고 350W.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/어파베이비-비스타-v3",
+   "cat": "stroller",
+   "slug": "어파베이비-비스타-v3",
+   "name": "어파베이비 비스타 V3",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "어파베이비 비스타V3 | 신생아 | 12.5kg | 환기 시스템, 요람 모드 | 6단 | 컴팩트 폴딩 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/실버크로스-리프2-프리미엄",
+   "cat": "stroller",
+   "slug": "실버크로스-리프2-프리미엄",
+   "name": "실버크로스 리프2 프리미엄",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "실버크로스 리프2 프리미엄 | 12.5킬로그램 | 서스펜션·손잡이 단계 조절·핸들 전환 | 2단 | 슬라이딩 폴딩 | 신생아 ~ 4세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/와이업-지니트윈2",
+   "cat": "stroller",
+   "slug": "와이업-지니트윈2",
+   "name": "와이업 지니트윈2",
+   "says": [
+    {
+     "kg": 12.5,
+     "kg2": null,
+     "about": false,
+     "quote": "와이업 지니트윈2 | 확인 필요 | 12.5킬로그램 | 서스펜션·셀프 스탠딩·통풍 시스템 | 원액션 폴딩 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 12.5,
+   "lo": 12.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/미마-크레오",
+   "cat": "stroller",
+   "slug": "미마",
+   "name": "미마 크레오",
+   "says": [
+    {
+     "kg": 12.8,
+     "kg2": null,
+     "about": false,
+     "quote": "미마 크레오 | 1,090,000원 | 12.8kg | 카시트 호환, 시트 전환 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 12.8,
+   "lo": 12.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/스토케-v6",
+   "cat": "stroller",
+   "slug": "스토케-v6",
+   "name": "스토케 V6",
+   "says": [
+    {
+     "kg": 12.8,
+     "kg2": null,
+     "about": false,
+     "quote": "스토케 V6 | 신생아 | 12.8kg | 에어 타이어, 하이 포지션 시트 | 3단 | 컴팩트 폴딩 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 12.8,
+   "lo": 12.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/미마-크레오-프리미엄",
+   "cat": "stroller",
+   "slug": "미마",
+   "name": "미마 크레오 프리미엄",
+   "says": [
+    {
+     "kg": 12.8,
+     "kg2": null,
+     "about": false,
+     "quote": "미마 크레오 프리미엄 | 12.8킬로그램 | 환기 시스템, 컴팩트 폴딩, 카시트 호환 | 신생아 ~ 4세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers",
+     "qText": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 12.8,
+   "lo": 12.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/잉글레시나-앱티카xt",
+   "cat": "stroller",
+   "slug": "잉글레시나-앱티카xt",
+   "name": "잉글레시나 앱티카XT",
+   "says": [
+    {
+     "kg": 12.8,
+     "kg2": null,
+     "about": false,
+     "quote": "잉글레시나 앱티카XT | 구매 | 12.8킬로그램 | 통풍 시스템·요람 모드·카시트 호환 | 신생아 ~ 사용 체중 15킬로그램 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 12.8,
+   "lo": 12.8,
+   "n": 1
+  },
+  {
+   "id": "stroller/싸이벡스-프리암-4-0",
+   "cat": "stroller",
+   "slug": "싸이벡스-프리암-4-0",
+   "name": "싸이벡스 프리암 4.0",
+   "says": [
+    {
+     "kg": 12.9,
+     "kg2": null,
+     "about": false,
+     "quote": "싸이벡스 프리암 4.0 | 디자인과 양대면 시트를 중시 | 시트팩 기준 12.9kg이며, 바퀴 전체 서스펜션과 양대면 시트가 특징이에요.",
+     "model": "GPT",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 12.9,
+   "lo": 12.9,
+   "n": 1
+  },
+  {
+   "id": "stroller/미마-자리맥스",
+   "cat": "stroller",
+   "slug": "미마-자리맥스",
+   "name": "미마 자리맥스",
+   "says": [
+    {
+     "kg": 13.3,
+     "kg2": null,
+     "about": false,
+     "quote": "미마 자리맥스 | 신생아 ~ 36개월 | 13.3kg | 요람 모드, 손가락 끼임 방지 | 3단 | 컴팩트 폴딩 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 13.3,
+   "lo": 13.3,
+   "n": 1
+  },
+  {
+   "id": "stroller/마마스앤파파스-오카로-헤리티지",
+   "cat": "stroller",
+   "slug": "마마스앤파파스-오카로-헤리티지",
+   "name": "마마스앤파파스 오카로 헤리티지",
+   "says": [
+    {
+     "kg": 13.5,
+     "kg2": null,
+     "about": false,
+     "quote": "마마스앤파파스 오카로 헤리티지 | 13.5킬로그램 | 카시트 호환, 안전가드 분리 | 신생아 ~ 4세 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 13.5,
+   "lo": 13.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/마마스앤파파스-오카로",
+   "cat": "stroller",
+   "slug": "오카로",
+   "name": "마마스앤파파스 오카로",
+   "says": [
+    {
+     "kg": 13.5,
+     "kg2": null,
+     "about": false,
+     "quote": "마마스앤파파스 오카로 | 구매 | 13.5킬로그램 | 서스펜션·셀프 스탠딩·카시트 호환 | 신생아·사용 체중 22킬로그램 |",
+     "model": "네이버 AI탭",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 13.5,
+   "lo": 13.5,
+   "n": 1
+  },
+  {
+   "id": "stroller/페그페레고-북포투-트윈",
+   "cat": "stroller",
+   "slug": "페그페레고-북포투-트윈",
+   "name": "페그페레고 북포투 트윈",
+   "says": [
+    {
+     "kg": 14,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 14kg 안팎으로 무거운 편이에요.",
+     "model": "Claude",
+     "q": "baby-strollers-best-twin-strollers",
+     "qText": "쌍둥이 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 14,
+   "lo": 14,
+   "n": 1
+  },
+  {
+   "id": "ride/나인봇-e2-plus",
+   "cat": "ride",
+   "slug": "나인봇-e2-plus",
+   "name": "나인봇 E2 Plus",
+   "says": [
+    {
+     "kg": 14.4,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 약 14.4kg입니다.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 14.4,
+   "lo": 14.4,
+   "n": 1
+  },
+  {
+   "id": "stroller/베이비싱-엑스고-디럭스",
+   "cat": "stroller",
+   "slug": "베이비싱-엑스고-디럭스",
+   "name": "베이비싱 엑스고 디럭스",
+   "says": [
+    {
+     "kg": 14.5,
+     "kg2": null,
+     "about": false,
+     "quote": "베이비싱 엑스고 디럭스: 무게가 14.5kg로 무거운 편이지만, 가격 부담이 상대적으로 적은 모델입니다.",
+     "model": "Claude",
+     "q": "baby-strollers-best-strollers-2",
+     "qText": "디럭스 유모차 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 14.5,
+   "lo": 14.5,
+   "n": 1
+  },
+  {
+   "id": "ride/나인봇-f20a",
+   "cat": "ride",
+   "slug": "나인봇-f20a",
+   "name": "나인봇 F20A",
+   "says": [
+    {
+     "kg": 14.7,
+     "kg2": null,
+     "about": false,
+     "quote": "가격비교 기준 약 48만 원대, 무게 14.7kg, 표시 주행거리 20km라 평지 위주로 짧게 출퇴근하거나 동네에서 타기 무난한 편입니다.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 14.7,
+   "lo": 14.7,
+   "n": 1
+  },
+  {
+   "id": "ride/au테크-레드윙-블랙",
+   "cat": "ride",
+   "slug": "au테크-레드윙-블랙",
+   "name": "AU테크 레드윙 블랙",
+   "says": [
+    {
+     "kg": 14.8,
+     "kg2": null,
+     "about": false,
+     "quote": "AU테크 레드윙 블랙: 14.8kg 경량, KC 인증 25km/h 모델로 통학·출퇴근 입문용에 적합 1 .",
+     "model": "Copilot",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 14.8,
+   "lo": 14.8,
+   "n": 1
+  },
+  {
+   "id": "ride/샤오미-electric-scooter-4",
+   "cat": "ride",
+   "slug": "샤오미-electric-scooter-4",
+   "name": "샤오미 Electric Scooter 4",
+   "says": [
+    {
+     "kg": 14.9,
+     "kg2": null,
+     "about": true,
+     "quote": "샤오미 Electric Scooter 4 : 9인치 타이어와 약 14.9kg의 경량 설계로 도심 포장도로 출퇴근에 무난한 입문형.",
+     "model": "구글 AI 개요",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 14.9,
+   "lo": 14.9,
+   "n": 1
+  },
+  {
+   "id": "ride/롤리고고-lgo-e350lite",
+   "cat": "ride",
+   "slug": "롤리고고",
+   "name": "롤리고고 LGO-E350LITE",
+   "says": [
+    {
+     "kg": 15,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 약 15kg 수준이라 들고 다니기에도 무리가 적습니다.",
+     "model": "Claude",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 15,
+   "lo": 15,
+   "n": 1
+  },
+  {
+   "id": "ride/첼로-e-스트라이크",
+   "cat": "ride",
+   "slug": "첼로-e-스트라이크",
+   "name": "첼로 E-스트라이크",
+   "says": [
+    {
+     "kg": 16,
+     "kg2": 19,
+     "about": true,
+     "quote": "첼로 E-스트라이크: 무게는 약 16~19kg으로 전기자전거치고는 가벼운 편이고, 가격은 약 130만~180만 원 수준으로 보고되어 있어요.",
+     "model": "Claude",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 16,
+   "lo": 16,
+   "n": 1
+  },
+  {
+   "id": "ride/dna-모터스-ks5",
+   "cat": "ride",
+   "slug": "dna-모터스-ks5",
+   "name": "DNA 모터스 KS5",
+   "says": [
+    {
+     "kg": 16.5,
+     "kg2": null,
+     "about": false,
+     "quote": "DNA 모터스 KS5 경량 | 39만 원 | 16.5킬로그램 | 100kg | 10인치 바퀴, 350와트 모터 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 16.5,
+   "lo": 16.5,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-nq-01-plus",
+   "cat": "ride",
+   "slug": "나노휠-nq-01-plus",
+   "name": "나노휠 NQ-01 Plus+",
+   "says": [
+    {
+     "kg": 16.5,
+     "kg2": null,
+     "about": true,
+     "quote": "나노휠 NQ-01 Plus+ | 가벼운 무게(약 16.5kg), 국내 A/S 용이 | 휴대성 및 A/S 중시 사용자 |",
+     "model": "네이버 AI 브리핑",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 16,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 NQ-01 Plus+ | 25km/h | 16kg | 5시간 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 16.5,
+     "kg2": null,
+     "about": true,
+     "quote": "나노휠 NQ-01 Plus+: 10.4Ah 배터리 기준 최대 40km 주행과 20% 경사 등판 성능을 내세운 모델로, 무게는 약 16.5kg이며 IPX4 생활방수를 지원합니다.",
+     "model": "구글 AI 개요",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 17,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 NQ-01 Plus+ 프리미엄 | 접이식·핸들 접이식 | 8인치 | 17킬로그램 | 탈부착 안장·전조등·후미등 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 17,
+   "lo": 16,
+   "n": 4
+  },
+  {
+   "id": "ride/알톤-니모-fd-플러스",
+   "cat": "ride",
+   "slug": "알톤-니모-fd-플러스",
+   "name": "알톤 니모 FD 플러스",
+   "says": [
+    {
+     "kg": 17,
+     "kg2": 19,
+     "about": false,
+     "quote": "## 1) 알톤 니모 FD 플러스 — 최강 경량(17~19kg)",
+     "model": "Copilot",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 17,
+   "lo": 17,
+   "n": 1
+  },
+  {
+   "id": "ride/똥띵-팩토리-접이식-전기자전거",
+   "cat": "ride",
+   "slug": "똥띵-팩토리-접이식-전기자전거",
+   "name": "똥띵 팩토리 접이식 전기자전거",
+   "says": [
+    {
+     "kg": 18,
+     "kg2": null,
+     "about": false,
+     "quote": "똥띵 팩토리 접이식 전기자전거 | 14인치 | 확인되지 않음 | 18kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 18,
+   "lo": 18,
+   "n": 1
+  },
+  {
+   "id": "ride/세파스-리액트",
+   "cat": "ride",
+   "slug": "세파스-리액트",
+   "name": "세파스 리액트",
+   "says": [
+    {
+     "kg": 16.3,
+     "kg2": null,
+     "about": false,
+     "quote": "세파스 리액트 폴딩 전기자전거 | 16인치 | 80km | 16.3kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 18,
+     "kg2": null,
+     "about": false,
+     "quote": "세파스 리액트 | 2,270,000원 | 80km | 18kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 18,
+   "lo": 16.3,
+   "n": 2
+  },
+  {
+   "id": "ride/나인봇-f2-pro",
+   "cat": "ride",
+   "slug": "나인봇-f2-pro",
+   "name": "나인봇 F2 Pro",
+   "says": [
+    {
+     "kg": 18.5,
+     "kg2": null,
+     "about": true,
+     "quote": "나인봇 F2 Pro | 약 80만~110만 원대 | 출퇴근용, 승차감과 주행 여유를 더 원할 때 | 약 18.5kg이라 들고 계단을 오르내리기엔 무거운 편이에요.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 18.5,
+   "lo": 18.5,
+   "n": 1
+  },
+  {
+   "id": "ride/알톤-니모-fd",
+   "cat": "ride",
+   "slug": "알톤-니모-fd",
+   "name": "알톤 니모 FD",
+   "says": [
+    {
+     "kg": 19.55,
+     "kg2": null,
+     "about": false,
+     "quote": "알톤 니모 FD | 출퇴근·동네 이동, 20인치 바퀴와 변속기를 원할 때 | 공식 제원상 19.55kg, 배터리 36V 5.0Ah.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 19.55,
+   "lo": 19.55,
+   "n": 1
+  },
+  {
+   "id": "ride/레이윙-디스커버리-엔트리-f14e",
+   "cat": "ride",
+   "slug": "레이윙-디스커버리-엔트리-f14e",
+   "name": "레이윙 디스커버리 엔트리 F14E",
+   "says": [
+    {
+     "kg": 19.6,
+     "kg2": null,
+     "about": false,
+     "quote": "레이윙 디스커버리 엔트리 F14E | 14인치 | 90km | 19.6kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 19.6,
+   "lo": 19.6,
+   "n": 1
+  },
+  {
+   "id": "ride/알톤-코디악-24s-pas-전용",
+   "cat": "ride",
+   "slug": "알톤-코디악-24s-pas-전용",
+   "name": "알톤 코디악 24S PAS 전용",
+   "says": [
+    {
+     "kg": 19.9,
+     "kg2": null,
+     "about": false,
+     "quote": "예시로 알톤 코디악 24S PAS 전용은 제조사 페이지에 배터리 포함 19.9kg, 가격 161만 9천 원으로 안내돼 있습니다.",
+     "model": "GPT",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 19.9,
+   "lo": 19.9,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-nq-air-plus",
+   "cat": "ride",
+   "slug": "나노휠-nq-air-plus",
+   "name": "나노휠 NQ-AIR Plus+",
+   "says": [
+    {
+     "kg": 20,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 NQ-AIR Plus+ | 49만 9천 원 | 40km | 700W | 20kg | 8인치 | 120kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 20,
+   "lo": 20,
+   "n": 1
+  },
+  {
+   "id": "ride/알톤-니모-fd-plus-2",
+   "cat": "ride",
+   "slug": "알톤-니모-fd-plus-2",
+   "name": "알톤 니모 FD PLUS 2",
+   "says": [
+    {
+     "kg": 20.1,
+     "kg2": null,
+     "about": false,
+     "quote": "알톤 니모 FD PLUS 2 | 예산을 낮추고 비교적 가벼운 모델을 찾는 분 | 공식 페이지 기준 PAS 전용형 97만 4천 원, 배터리 포함 20.1kg.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 20.1,
+   "lo": 20.1,
+   "n": 1
+  },
+  {
+   "id": "ride/레드윙-맥스",
+   "cat": "ride",
+   "slug": "레드윙-맥스",
+   "name": "레드윙 맥스",
+   "says": [
+    {
+     "kg": 21.3,
+     "kg2": null,
+     "about": true,
+     "quote": "AU테크 레드윙 맥스 | 비교적 저렴한 가격, 가벼운 무게(약 21.3kg) | 첫 전동킥보드 입문자, 단거리 출퇴근용 |",
+     "model": "네이버 AI 브리핑",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 21.3,
+   "lo": 21.3,
+   "n": 1
+  },
+  {
+   "id": "ride/알톤-니모-27-5-pas-전용",
+   "cat": "ride",
+   "slug": "알톤-니모-27-5-pas-전용",
+   "name": "알톤 니모 27.5 PAS 전용",
+   "says": [
+    {
+     "kg": 21.84,
+     "kg2": null,
+     "about": false,
+     "quote": "제조사 페이지에는 147만 원, 배터리 포함 21.84kg으로 안내돼 있어요.",
+     "model": "GPT",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 21.84,
+   "lo": 21.84,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-nq-air-500w-plus-36v-18ah",
+   "cat": "ride",
+   "slug": "나노휠-nq-air-500w-plus-36v-18ah",
+   "name": "나노휠 NQ-AIR 500W Plus+ 36V 18Ah",
+   "says": [
+    {
+     "kg": 22,
+     "kg2": null,
+     "about": true,
+     "quote": "나노휠 NQ-AIR 500W Plus+ 36V 18Ah | 약 61만~64만 원 | 한 번 충전으로 더 여유 있게 타고 싶은 경우 | 표기 주행거리 70km, 무게 약 22kg |",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 22,
+   "lo": 22,
+   "n": 1
+  },
+  {
+   "id": "ride/퀄리스포츠-엑스트론-프로-미니-맥스",
+   "cat": "ride",
+   "slug": "퀄리스포츠-엑스트론-프로-미니-맥스",
+   "name": "퀄리스포츠 엑스트론 프로 미니 맥스",
+   "says": [
+    {
+     "kg": 22,
+     "kg2": 23,
+     "about": false,
+     "quote": "무게: 22~23kg (가벼움)",
+     "model": "Copilot",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 22,
+   "lo": 22,
+   "n": 1
+  },
+  {
+   "id": "ride/퀄리스포츠-엑스트론-투어-맥스-메가",
+   "cat": "ride",
+   "slug": "퀄리스포츠-엑스트론-투어-맥스-메가",
+   "name": "퀄리스포츠 엑스트론 투어 맥스 메가",
+   "says": [
+    {
+     "kg": 22.87,
+     "kg2": null,
+     "about": false,
+     "quote": "퀄리스포츠 엑스트론 투어 맥스 메가 | 25km/h | 22.87kg | 20인치 바퀴, 유압식 디스크 브레이크 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 22.87,
+   "lo": 22.87,
+   "n": 1
+  },
+  {
+   "id": "ride/bs슬릭-이지베이션",
+   "cat": "ride",
+   "slug": "bs슬릭",
+   "name": "BS슬릭 이지베이션",
+   "says": [
+    {
+     "kg": 22.87,
+     "kg2": null,
+     "about": false,
+     "quote": "BS슬릭 이지베이션 | 편안한 생활 주행 | 페달 보조·스로틀 겸용 | 정보 미제공 | 유압식 디스크·시마노 변속기 | 22.87킬로그램·앞뒤 서스펜션 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-15"
+    }
+   ],
+   "kg": 22.87,
+   "lo": 22.87,
+   "n": 1
+  },
+  {
+   "id": "ride/자토바이-bs슬릭",
+   "cat": "ride",
+   "slug": "bs슬릭",
+   "name": "자토바이 BS슬릭",
+   "says": [
+    {
+     "kg": 22.87,
+     "kg2": null,
+     "about": false,
+     "quote": "자토바이 BS슬릭 | 22.87kg, 팻바이크 형태 | 유압식 디스크 브레이크, 앞뒤 서스펜션 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 22.87,
+   "lo": 22.87,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-라인s",
+   "cat": "ride",
+   "slug": "나노휠-라인s",
+   "name": "나노휠 라인S",
+   "says": [
+    {
+     "kg": 23,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 라인S | 14인치 | 100km | 23kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 23,
+   "lo": 23,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-nq-air-1000w",
+   "cat": "ride",
+   "slug": "나노휠-nq-air-1000w",
+   "name": "나노휠 NQ-AIR 1000W",
+   "says": [
+    {
+     "kg": 23,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 NQ-AIR 1000W | 85만 9천 원 | 23킬로그램 | 120킬로그램 | 1600와트 모터, 10인치 바퀴 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-08"
+    }
+   ],
+   "kg": 23,
+   "lo": 23,
+   "n": 1
+  },
+  {
+   "id": "ride/삼천리-팬텀-이콘f",
+   "cat": "ride",
+   "slug": "삼천리-팬텀-이콘f",
+   "name": "삼천리 팬텀 이콘F",
+   "says": [
+    {
+     "kg": 23.5,
+     "kg2": null,
+     "about": false,
+     "quote": "삼천리 팬텀 이콘 F | 접었을 때 크기를 줄이고 싶거나, 승하차 편의가 중요할 때 | 16인치·23.5kg, 권장가 92만원.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 23.5,
+   "lo": 23.5,
+   "n": 1
+  },
+  {
+   "id": "ride/삼천리-팬텀-이콘-f-2026년형",
+   "cat": "ride",
+   "slug": "삼천리-팬텀-이콘-f-2026년형",
+   "name": "삼천리 팬텀 이콘 F (2026년형)",
+   "says": [
+    {
+     "kg": 23.5,
+     "kg2": null,
+     "about": false,
+     "quote": "16인치 접이식, 23.5kg, 7.5Ah 배터리라 보관이 비교적 수월한 선택지예요.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 23.5,
+   "lo": 23.5,
+   "n": 1
+  },
+  {
+   "id": "ride/삼천리-팬텀-폴라리스-미니",
+   "cat": "ride",
+   "slug": "삼천리-팬텀-폴라리스-미니",
+   "name": "삼천리 팬텀 폴라리스 미니",
+   "says": [
+    {
+     "kg": 23.8,
+     "kg2": null,
+     "about": false,
+     "quote": "삼천리 팬텀 폴라리스 미니 | 집이나 차에 자주 넣어야 할 때 | 16인치, 23.8kg, 접었을 때 약 83×65×46cm.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 23.8,
+   "lo": 23.8,
+   "n": 1
+  },
+  {
+   "id": "ride/au테크-레드윙-max",
+   "cat": "ride",
+   "slug": "au테크-레드윙-max",
+   "name": "AU테크 레드윙 MAX",
+   "says": [
+    {
+     "kg": 24,
+     "kg2": null,
+     "about": false,
+     "quote": "AU테크 레드윙 MAX | 25km/h | 24kg | 핸들 접이식, 미끄럼 방지 발판 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 24,
+   "lo": 24,
+   "n": 1
+  },
+  {
+   "id": "ride/나인봇-max-g2",
+   "cat": "ride",
+   "slug": "나인봇-max-g2",
+   "name": "나인봇 MAX G2",
+   "says": [
+    {
+     "kg": 24.25,
+     "kg2": null,
+     "about": false,
+     "quote": "가장 무난한 가성비: 세그웨이 나인봇 MAX G2 — 앞·뒤 서스펜션과 디스크 브레이크가 있고, 무게는 24.25kg입니다.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-20"
+    },
+    {
+     "kg": 24,
+     "kg2": null,
+     "about": true,
+     "quote": "세그웨이 나인봇 MAX G2 | 약 100만~135만 원대 | 승차감과 서스펜션을 더 중시하는 경우 | 전·후륜 서스펜션, 무게 약 24kg이라 들고 다니기엔 부담 |",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 24.25,
+   "lo": 24.25,
+   "n": 2
+  },
+  {
+   "id": "ride/navee-s65",
+   "cat": "ride",
+   "slug": "navee-s65",
+   "name": "NAVEE S65",
+   "says": [
+    {
+     "kg": 24.3,
+     "kg2": null,
+     "about": false,
+     "quote": "NAVEE S65 | 99만 9천 원 | 65km | 500W | 24.3kg | 10인치 | 120kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 24.3,
+   "lo": 24.3,
+   "n": 1
+  },
+  {
+   "id": "ride/max-g3",
+   "cat": "ride",
+   "slug": "max-g3",
+   "name": "MAX G3",
+   "says": [
+    {
+     "kg": 24.6,
+     "kg2": null,
+     "about": false,
+     "quote": "최대 주행거리 표기는 80km이고 무게는 24.6kg입니다.",
+     "model": "GPT",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 24.6,
+   "lo": 24.6,
+   "n": 1
+  },
+  {
+   "id": "ride/세그웨이-나인봇-max-g3",
+   "cat": "ride",
+   "slug": "세그웨이-나인봇-max-g3",
+   "name": "세그웨이 나인봇 MAX G3",
+   "says": [
+    {
+     "kg": 24.6,
+     "kg2": null,
+     "about": false,
+     "quote": "제품 무게가 24.6kg이므로 장거리 주행 비중이 높고 차량에 실어 이동하는 경우에 더 잘 맞아요.",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 24.6,
+   "lo": 24.6,
+   "n": 1
+  },
+  {
+   "id": "ride/벤틀러스-mp500",
+   "cat": "ride",
+   "slug": "벤틀러스-mp500",
+   "name": "벤틀러스 MP500",
+   "says": [
+    {
+     "kg": 25,
+     "kg2": null,
+     "about": false,
+     "quote": "벤틀러스 MP500 | 20인치 | 확인되지 않음 | 25kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 25,
+   "lo": 25,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-nq-air",
+   "cat": "ride",
+   "slug": "nq-air",
+   "name": "나노휠 NQ-AIR",
+   "says": [
+    {
+     "kg": 25,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 NQ-AIR | 접이식·핸들 접이식 | 10인치 | 25킬로그램 | 탈부착 안장·전조등·후미등 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 25,
+   "lo": 25,
+   "n": 1
+  },
+  {
+   "id": "ride/린텔라-gt3",
+   "cat": "ride",
+   "slug": "린텔라-gt3",
+   "name": "린텔라 GT3",
+   "says": [
+    {
+     "kg": 25,
+     "kg2": null,
+     "about": false,
+     "quote": "린텔라 GT3 | 2026 | 400W | 48V 40Ah | 120km | 3단 | 기계식 디스크 | 25kg | 2인승·앞뒤 서스펜션 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 25,
+   "lo": 25,
+   "n": 1
+  },
+  {
+   "id": "ride/모토벨로-tx8-프로-3",
+   "cat": "ride",
+   "slug": "모토벨로-tx8-프로-3",
+   "name": "모토벨로 TX8 프로 3",
+   "says": [
+    {
+     "kg": 25,
+     "kg2": null,
+     "about": true,
+     "quote": "무게는 약 25kg로 무거우나 차량·캠핑용으로 최고",
+     "model": "Copilot",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 25,
+   "lo": 25,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-커브14",
+   "cat": "ride",
+   "slug": "나노휠-커브14",
+   "name": "나노휠 커브14",
+   "says": [
+    {
+     "kg": 25.2,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 커브14 | 14인치 | 80km | 25.2kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 25.2,
+   "lo": 25.2,
+   "n": 1
+  },
+  {
+   "id": "ride/삼천리-팬텀-hx",
+   "cat": "ride",
+   "slug": "삼천리-팬텀-hx",
+   "name": "삼천리 팬텀 HX",
+   "says": [
+    {
+     "kg": 25.5,
+     "kg2": null,
+     "about": false,
+     "quote": "삼천리 팬텀 HX | 24km/h | 25.5kg | 26인치 바퀴, 짐받이 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 25.5,
+   "lo": 25.5,
+   "n": 1
+  },
+  {
+   "id": "ride/알톤-알마타-fd-pas",
+   "cat": "ride",
+   "slug": "알톤-알마타-fd-pas",
+   "name": "알톤 알마타 FD PAS",
+   "says": [
+    {
+     "kg": 26,
+     "kg2": 27,
+     "about": false,
+     "quote": "무게: 26~27kg",
+     "model": "Copilot",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 26,
+   "lo": 26,
+   "n": 1
+  },
+  {
+   "id": "ride/삼천리-팬텀-q-네오-플러스",
+   "cat": "ride",
+   "slug": "삼천리-팬텀-q-네오-플러스",
+   "name": "삼천리 팬텀 Q 네오 플러스",
+   "says": [
+    {
+     "kg": 27.2,
+     "kg2": null,
+     "about": false,
+     "quote": "삼천리 팬텀 Q 네오플러스 | 165만원 | 500W | 19.6Ah | 210km | 27.2kg | 접이식·7단·유압식 디스크 브레이크 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-22"
+    }
+   ],
+   "kg": 27.2,
+   "lo": 27.2,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-듀얼퓨리-dual-fury",
+   "cat": "ride",
+   "slug": "나노휠-듀얼퓨리-dual-fury",
+   "name": "나노휠 듀얼퓨리 DUAL FURY",
+   "says": [
+    {
+     "kg": 27.5,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 듀얼퓨리 DUAL FURY | 25km/h | 27.5kg | 6시간 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 27.5,
+   "lo": 27.5,
+   "n": 1
+  },
+  {
+   "id": "ride/나노휠-듀얼퓨리",
+   "cat": "ride",
+   "slug": "듀얼퓨리",
+   "name": "나노휠 듀얼퓨리",
+   "says": [
+    {
+     "kg": 27.5,
+     "kg2": null,
+     "about": false,
+     "quote": "나노휠 듀얼퓨리 | 접이식·핸들 접이식 | 11인치 | 27.5킬로그램 | 탈부착 안장·전조등·후미등 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 27.5,
+   "lo": 27.5,
+   "n": 1
+  },
+  {
+   "id": "ride/au테크-스카닉-max",
+   "cat": "ride",
+   "slug": "au테크-스카닉-max",
+   "name": "AU테크 스카닉 MAX",
+   "says": [
+    {
+     "kg": 27.9,
+     "kg2": null,
+     "about": false,
+     "quote": "AU테크 스카닉 MAX | 1,368,000원 | 140km | 27.9kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 27.9,
+   "lo": 27.9,
+   "n": 1
+  },
+  {
+   "id": "ride/모토벨로-g8-프로",
+   "cat": "ride",
+   "slug": "모토벨로-g8-프로",
+   "name": "모토벨로 G8 프로",
+   "says": [
+    {
+     "kg": 28,
+     "kg2": null,
+     "about": false,
+     "quote": "모토벨로 G8프로 | 미표기 | 500W | 48V 10Ah | 70km | 미표기 | 기계식 디스크 | 28kg | 접이식·앞 서스펜션 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 28,
+   "lo": 28,
+   "n": 1
+  },
+  {
+   "id": "ride/모토벨로-g4-에코-dual",
+   "cat": "ride",
+   "slug": "모토벨로-g4-에코-dual",
+   "name": "모토벨로 G4 에코 DUAL",
+   "says": [
+    {
+     "kg": 28.7,
+     "kg2": null,
+     "about": false,
+     "quote": "모토벨로 G4에코 DUAL | 14인치 | 60km | 28.7kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-12-20"
+    }
+   ],
+   "kg": 28.7,
+   "lo": 28.7,
+   "n": 1
+  },
+  {
+   "id": "ride/팬텀-어라운드",
+   "cat": "ride",
+   "slug": "팬텀-어라운드",
+   "name": "팬텀 어라운드",
+   "says": [
+    {
+     "kg": 28.7,
+     "kg2": null,
+     "about": false,
+     "quote": "팬텀 어라운드 | 2026 | 350W | 48V 7.8Ah | 50km | 미표기 | 드럼식 | 28.7kg | 16인치·바구니 |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-11-29"
+    }
+   ],
+   "kg": 28.7,
+   "lo": 28.7,
+   "n": 1
+  },
+  {
+   "id": "ride/au테크-스카닉-m20",
+   "cat": "ride",
+   "slug": "au테크-스카닉-m20",
+   "name": "AU테크 스카닉 M20",
+   "says": [
+    {
+     "kg": 29,
+     "kg2": null,
+     "about": false,
+     "quote": "AU테크 스카닉 M20 | 25km/h | 29kg | 2시간 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-13"
+    },
+    {
+     "kg": 18.8,
+     "kg2": null,
+     "about": false,
+     "quote": "AU테크 스카닉 M20 | 25km/h | 18.8kg | 2시간 |",
+     "model": "네이버 AI탭",
+     "q": "e-bikes-e-scooters-commuting-ko",
+     "qText": "출퇴근용으로 좋은 전기자전거나 전동킥보드는?",
+     "week": "2026-12-06"
+    },
+    {
+     "kg": 17,
+     "kg2": 18,
+     "about": true,
+     "quote": "AU테크 스카닉 M20: 17~18kg대의 비교적 가벼운 무게와 간편한 폴딩 구조로 단거리 출퇴근이나 동네 마실용으로 인기가 높습니다.",
+     "model": "구글 AI 개요",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 29,
+   "lo": 17,
+   "n": 3
+  },
+  {
+   "id": "ride/이지베이션-슬릭-lt",
+   "cat": "ride",
+   "slug": "이지베이션-슬릭-lt",
+   "name": "이지베이션 슬릭 LT",
+   "says": [
+    {
+     "kg": 29.4,
+     "kg2": null,
+     "about": false,
+     "quote": "이지베이션 슬릭 LT | 850W, 48V 10Ah, 160km, 20인치 | 앞뒤 서스펜션, 29.4kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general",
+     "qText": "전기자전거 추천해 줘",
+     "week": "2026-10-25"
+    }
+   ],
+   "kg": 29.4,
+   "lo": 29.4,
+   "n": 1
+  },
+  {
+   "id": "ride/린텔라-전동킥보드",
+   "cat": "ride",
+   "slug": "린텔라-전동킥보드",
+   "name": "린텔라 전동킥보드",
+   "says": [
+    {
+     "kg": 30,
+     "kg2": null,
+     "about": false,
+     "quote": "린텔라 전동킥보드 | 360,780원 | 120km | 40km/h | 30kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-12-06"
+    }
+   ],
+   "kg": 30,
+   "lo": 30,
+   "n": 1
+  },
+  {
+   "id": "ride/린텔라-48v-10인치",
+   "cat": "ride",
+   "slug": "린텔라-48v-10인치",
+   "name": "린텔라 48V 10인치",
+   "says": [
+    {
+     "kg": 30,
+     "kg2": null,
+     "about": false,
+     "quote": "린텔라 48V 10인치 | 36만 780원 | 120km | 1000W | 30kg | 10인치 | 200kg |",
+     "model": "네이버 AI탭",
+     "q": "vehicles-micromobility-best-general-2",
+     "qText": "가성비 좋은 전동킥보드 추천해 줘",
+     "week": "2026-11-01"
+    }
+   ],
+   "kg": 30,
+   "lo": 30,
+   "n": 1
+  },
+  {
+   "id": "ride/gotrax-efold",
+   "cat": "ride",
+   "slug": "gotrax-efold-2",
+   "name": "GoTrax eFold",
+   "says": [
+    {
+     "kg": 32,
+     "kg2": null,
+     "about": false,
+     "quote": "한 리뷰는 약 70파운드(32kg) 이상이면 트렁크에 넣기 어렵다고 지적합니다.",
+     "model": "Claude",
+     "q": "vehicles-micromobility-best-general-3",
+     "qText": "접이식 전기자전거 추천해 줘",
+     "week": "2026-12-13"
+    }
+   ],
+   "kg": 32,
+   "lo": 32,
+   "n": 1
+  }
+ ]
+}
