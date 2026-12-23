@@ -31,6 +31,6 @@ A.ok(home.includes('class="law"') && home.includes('제665조')); for (const c o
 // 제조사 공식 무게 대조: 합계가 맞고, 다르다고 센 답은 실제로 5% 넘게 다르며, 출처 주소가 있다
 const O = s.official; A.strictEqual(O.products.reduce((n, p) => n + p.light + p.heavy, 0), O.light + O.heavy); A.ok(O.said >= O.light + O.heavy && O.products.length >= 10);
 for (const p of O.products) { A.ok(/^https:\/\//.test(p.url) && p.kg > 0); for (const c of p.cases) A.ok(Math.abs(c.kg - p.kg) > p.kg * .05 && c.quote && c.q, p.name); }
-A.ok(home.includes('가볍게 틀립니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
+A.ok(home.includes('대개 가벼운 쪽입니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
 A.ok(route('/', { ...s, status: { ok: false, at: '2026-12-27T00:00:00Z', why: 'API 서버 오류' } }, 'https://x').html.includes('새 자료를 받지 못했습니다')); // 갱신 실패를 화면에 알린다
 console.log('ok', s.items.length);
