@@ -109,4 +109,4 @@ AI가 적은 무게라 제조사 값과 다를 수 있습니다. 목록은 무�
 ![찾기·한계선·다시 왔을 때](docs/phone2.png)
 
 ## 만든 도구
-기획·코드·테스트·화면 측정에 Claude(Anthropic)를 썼습니다. 시연 영상의 내레이션은 Runway의 AI 음성(Gemini TTS)입니다. 제조사 공식 무게는 제조사 사이트에 적힌 값을 옮겨 적었습니다. 화면 속 무게와 문장은 AI로 새로 만든 것이 아니라 GenRank.com API의 답변 원문에서 규칙으로 뽑은 값입니다.
+기획·코드·테스트·화면 측정에 Claude(Anthropic)를 썼습니다. 시연 영상의 내레이션은 Runway의 AI 음성(Gemini TTS)입니다. 세로 영상(docs/short.mp4)의 첫 2.5초는 Pexels의 무료 영상(MART PRODUCTION, https://www.pexels.com/video/a-person-holding-bottled-water-8166014/)입니다. 제조사 공식 무게는 제조사 사이트에 적힌 값을 옮겨 적었습니다. 화면 속 무게와 문장은 AI로 새로 만든 것이 아니라 GenRank.com API의 답변 원문에서 규칙으로 뽑은 값입니다.
