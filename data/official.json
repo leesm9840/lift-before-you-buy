@@ -52,7 +52,7 @@
    "name": "부가부 폭스5 리뉴",
    "cat": "stroller",
    "kg": 12.3,
-   "what": "시트 포함",
+   "what": "시트 포함. 배시넷을 달면 13.3kg",
    "match": "폭스\\s*5\\s*리뉴|fox\\s*5\\s*renew",
    "by": "Bugaboo",
    "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-black-baseheritage-black-fabrics-misty-white-sun-canopy-PV007636.html"
@@ -97,7 +97,7 @@
    "name": "LG 코드제로 A5",
    "cat": "vacuum",
    "kg": 1.97,
-   "what": "A520HC",
+   "what": "연장관·흡입구 포함. 본체와 배터리만은 약 1.1kg",
    "match": "A5\\b|A520",
    "by": "LG전자",
    "url": "https://www.lge.co.kr/product/vacuum-cleaners/a520hc"
