@@ -67,7 +67,7 @@
     reset(); draw(); keepLabel(); box.scrollIntoView({ block: 'start' });
   }
   // AI가 적은 무게와 제조사 무게를 번갈아 들어 본다
-  $$('.pick button').forEach(b => b.onclick = () => { $$('.pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); now.kg = +b.dataset.w; reset(); draw(); keepLabel(); });
+  $$('.pick button').forEach(b => b.onclick = () => { $$('.pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); now.kg = +b.dataset.w; $('h1 strong').textContent = fmt(now.kg); reset(); draw(); keepLabel(); });
   $$('[data-lift]').forEach(b => b.onclick = () => custom(b.dataset.name, +b.dataset.lift));
 
   // 후보: 사려는 것 몇 개를 담아 두고, 들어 본 것과 안 들어 본 것을 나눠 본다
@@ -127,17 +127,17 @@
   };
 
   // 저울 눈금 (lib/render.js의 ruler와 같은 그림)
-  const ruler = kg => { const max = kg <= 2 ? Math.ceil(kg * 5 + .5) / 5 + .2 : Math.ceil(kg * 1.2), step = kg <= 2 ? .1 : kg <= 12 ? .5 : 1, big = kg <= 2 ? .5 : kg <= 12 ? 1 : 5, W = 340, x = v => (v / max * W).toFixed(1); let t = '';
+  const ruler = (kg, top = kg) => { const m = Math.max(kg, top), max = m <= 2 ? Math.ceil(m * 5 + .5) / 5 + .2 : Math.ceil(m * 1.2), step = m <= 2 ? .1 : m <= 12 ? .5 : 1, big = m <= 2 ? .5 : m <= 12 ? 1 : 5, W = 340, x = v => (v / max * W).toFixed(1); let t = '';
     for (let v = 0; v <= max + 1e-9; v += step) { const b = Math.abs(v / big - Math.round(v / big)) < 1e-6; t += `<path d="M${x(v)} 0v${b ? 12 : 6}"/>` + (b ? `<text x="${x(v)}" y="27">${+v.toFixed(1)}</text>` : ''); }
     return `<svg class="ruler" viewBox="-10 -13 ${W + 20} 44" role="img" aria-label="${fmt(kg)}">${t}<path class="hand" d="M${x(kg)} 0l-7 -12h14z"/></svg>`; };
   const LABEL = { 2000: '2L 생수', 1000: '1L 우유', 500: '500mL 생수', 200: '200mL 우유' };
   function draw() {
-    const rack = $('#rack'), same = $('#same'); if (!rack) return; const ru = $('#ruler'); if (ru) ru.innerHTML = ruler(now.kg);
+    const rack = $('#rack'), same = $('#same'); if (!rack) return; const ru = $('#ruler'); if (ru) ru.innerHTML = ruler(now.kg, Math.max(0, ...$$('.pick button').map(b => +b.dataset.w)));
     const have = $$('.have input:checked').map(x => +x.value).sort((a, b) => b - a); if (!have.length) { same.textContent = '집에 있는 병을 하나 이상 골라 주세요.'; rack.replaceChildren(); return; }
     const last = have[have.length - 1]; let left = Math.max(last, Math.round(now.kg * 1000 / last) * last), ml = left, h = ''; const t = [];
     for (const v of have) { const n = Math.floor(left / v); left -= n * v; if (!n) continue; const H = Math.round(92 * Math.cbrt(v / 2000)); h += `<svg width="${Math.round(H * .36)}" height="${H}" viewBox="0 0 36 100" aria-hidden="true"><path d="M13 2h10v9c0 6 9 9 9 20v61c0 4-2 6-6 6H10c-4 0-6-2-6-6V31c0-11 9-14 9-20z" class="b"/><path d="M4 40h28v52c0 4-2 6-6 6H10c-4 0-6-2-6-6z" class="w"/></svg>`.repeat(Math.min(n, 30)); t.push(`${LABEL[v]} <b>${n}</b>병`); }
     const d = now.kg - (ml - left) / 1000; rack.innerHTML = `<div class="rack">${h}</div>`;
-    same.innerHTML = t.join(' + ') + (Math.abs(d) >= .1 ? ` <small>(실제는 ${fmt(Math.abs(d))} 더 ${d > 0 ? '무겁습니다' : '가볍습니다'})</small>` : '');
+    same.innerHTML = t.join(' + ') + (Math.abs(d) >= .095 ? ` <small>(실제는 ${fmt(Math.abs(d))} 더 ${d > 0 ? '무겁습니다' : '가볍습니다'})</small>` : '');
   }
   $$('.have input').forEach(x => x.onchange = draw);
   back(); keepLabel(); showCands(); mark();
