@@ -13,6 +13,8 @@
   document.addEventListener('click', async e => {
     const b = e.target.closest('[data-copy]'); if (!b) return;
     const text = b.dataset.text || $('#' + b.dataset.copy).textContent;
+    // 휴대폰에서는 결과 문장을 메신저로 바로 보낼 수 있게 기기의 공유 창을 연다. 없으면 복사한다.
+    if (b.dataset.text && navigator.share) { try { await navigator.share({ text }); return; } catch (err) { if (err && err.name === 'AbortError') return; } }
     try { await navigator.clipboard.writeText(text); b.textContent = '복사했습니다'; } catch { b.textContent = '복사가 막혔습니다. 길게 눌러 복사하세요'; }
   });
 
@@ -110,7 +112,7 @@
     if (next && next.id !== now.id) { const p = el('p'); p.append(el('a', `다음은 ${next.n} ${fmt(next.kg)}`, { href: next.u + '#try' })); m.append(p); }
     const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' });
     del.onclick = () => { set(cat, []); location.reload(); };
-    row.append(el('button', '결과 문장 복사', { type: 'button', 'data-copy': 'x', 'data-text': `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} ${location.href.split('#')[0]}` }), del); m.append(row);
+    row.append(el('button', navigator.share ? '결과 보내기' : '결과 문장 복사', { type: 'button', 'data-copy': 'x', 'data-text': `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} ${location.href.split('#')[0]}` }), del); m.append(row);
   }
 
   let t0 = 0, iv = 0, lock = null;
