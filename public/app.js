@@ -99,7 +99,7 @@
     const r = lifts(), L = limitOf(r); $$('.scale .cut').forEach(x => x.remove()); if (!r.length) return;
     const cap = L.ok || (L.no === Infinity ? Infinity : L.no - .001); let cut = null;
     $$('.scale li').forEach(li => { const over = +li.dataset.kg > cap; li.classList.toggle('over', over); if (over && !cut) cut = li; });
-    if (cut && L.ok) cut.before(el('li', `여기까지 들어 봤습니다 (${fmt(L.ok)})`, { class: 'cut' }));
+    if (cut && L.ok) { cut.before(el('li', `여기까지 들어 봤습니다 (${fmt(L.ok)})`, { class: 'cut' })); const d = cut.closest('details'); if (d) d.open = true; } // 한계선이 접힌 목록 안에 숨지 않게 연다
   }
   function show() {
     const r = lifts(), m = $('#mine'); mark(); showCands(); if (!r.length) return;
