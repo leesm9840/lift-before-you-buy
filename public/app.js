@@ -173,7 +173,7 @@
     if (S) { reset(); return; }
     try { speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch { /* 소리 없는 브라우저 */ } // 아이폰은 누른 그 순간에 시작한 소리만 허락한다
     try { if (DeviceMotionEvent.requestPermission && await DeviceMotionEvent.requestPermission() !== 'granted') throw new Error('거절'); } catch { live.textContent = '움직임 센서가 막혀 있습니다. 창을 닫았다가 다시 열어 ‘허용’을 누르거나, ‘직접 누르기’로 재 주세요.'; return; }
-    begin(false); auto.textContent = '듣는 중'; lockScreen(); fit(); awake(true); tell('폰을 병과 함께 장바구니에 넣고 바닥에 두세요.'); lastMove = 0;
+    begin(false); auto.textContent = '듣는 중'; lockScreen(); fit(); awake(true); tell('소리를 켜고, 폰을 병과 함께 장바구니에 넣어 바닥에 두세요.', '폰을 병과 함께 장바구니에 넣고 바닥에 두세요.'); lastMove = 0;
     onMove = e => { const a = e.accelerationIncludingGravity, t = performance.now(); if (!S || !a || a.x === null) return; if (lastMove && t - lastMove > 2500 && t0) { S.stop(lastMove); return; } lastMove = t; S.feed(t, a.x, a.y, a.z); };
     addEventListener('devicemotion', onMove);
     watch = setTimeout(() => { if (!lastMove) { reset(); live.textContent = '이 브라우저는 폰의 움직임을 알려 주지 않습니다. ‘직접 누르기’로 재 주세요.'; } }, 2500);
