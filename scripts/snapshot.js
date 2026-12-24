@@ -10,7 +10,8 @@ const LIGHT = /가벼|가볍|경량/, NUM = /\d\s*(kg|㎏|킬로|g(?![a-z])|그�
 function build(A) {
 const S = A.filter(a => catOf(a.slug));
 const light = S.filter(a => LIGHT.test(a.t)), blank = light.filter(a => !NUM.test(a.t));
-const P = new Map();
+const loose = x => x.kg2 || /(kg|㎏|킬로그램|킬로|g)\s*(대|안팎|내외|수준|급|전후|초반|중반|후반|가량)/.test(x.quote); // "9kg대", "7.9~9.9kg"처럼 폭을 둔 답은 다르다고 세지 않는다
+const P = new Map(), all = {}; // all: 제품마다 어느 답에서 몇 kg이라고 적혔는지 전부
 // 문장에 다른 제품의 모델명만 있고 제 모델명은 없으면 남의 무게다 (A16 자리에 붙은 "A14는 1.46kg")
 const codes = n => n.toLowerCase().split(/[\s()/]+/).slice(1).filter(t => t.length >= 2);
 const allCodes = {};
@@ -20,13 +21,17 @@ for (const a of S) { const c = catOf(a.slug);
   for (const x of extract(a)) { if (x.kg < c.min || x.kg > c.max || stolen(x, c.key)) continue;
     const norm = x.product.replace(/\(.*?\)/g, '').trim().toLowerCase().replace(/[^가-힣a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const disp = (x.model1 ? x.brand : x.product.replace(/\s*\(.*?\)/g, '')).replace(/\\/g, '').replace(/\s+/g, ' ').trim(); if (disp.length > 34 || /[*–]|^OLED|회의용|UV 살균/.test(disp) || (!/\d/.test(disp) && !disp.includes(' '))) continue;
-    const id = c.key + '/' + (norm && disp.toLowerCase().replace(/[^가-힣a-z0-9]+/g, '-').replace(/^-|-$/g, '')); const p = P.get(id) || { id, cat: c.key, slug: x.brandSlug, name: disp, says: [], first: a.week };
+    const id = c.key + '/' + (norm && disp.toLowerCase().replace(/[^가-힣a-z0-9]+/g, '-').replace(/^-|-$/g, '')); const p = P.get(id) || { id, cat: c.key, slug: x.brandSlug, name: disp, says: [], first: a.week }; (all[id] ??= new Map()).set([a.slug, a.m, a.week].join('|'), loose(x) ? null : x.kg);
     if (a.week < p.first) p.first = a.week;
     if (CALLS(x.quote) && NUM.test(x.quote) && codes(disp).every(t => x.quote.toLowerCase().includes(t)) && !(p.called && p.called.week >= a.week)) p.called = { kg: x.kg, quote: x.quote, model: MODEL[x.model.split('/').pop()] || x.model, q: x.q, qText: x.qText, week: x.week };
     if (!p.says.some(s => s.model === MODEL[x.model.split('/').pop()] && s.kg === x.kg)) p.says.push({ kg: x.kg, kg2: x.kg2, about: x.about, quote: x.quote, model: MODEL[x.model.split('/').pop()] || x.model, q: x.q, qText: x.qText, week: x.week });
     P.set(id, p); } }
 const items = [...P.values()].map(p => { const tok = p.name.toLowerCase().split(' ')[0], sure = p.says.filter(s => /^무게\s*[:：]/.test(s.quote) || s.quote.toLowerCase().includes(tok)); if (sure.length) p.says = sure; const k = p.says.map(s => s.kg); const kg = Math.max(...k), lo = Math.min(...k); return { ...p, kg, lo: kg / lo <= 1.05 ? kg : lo, n: p.says.length, says: p.says.sort((a, b) => b.week.localeCompare(a.week)).filter((s, i, A) => i < 4 || (s.kg === lo && !A.slice(0, i).some(z => z.kg === lo)) || (s.kg === kg && !A.slice(0, i).some(z => z.kg === kg))) }; }).filter(p => p.kg / p.lo <= 1.8) // 두 배 가까이 벌어지면 다른 물건을 잘못 이은 것으로 보고 버린다
    .sort((a, b) => a.kg - b.kg);
+// 다시 물으면 무게가 바뀌나: 한 가지 무게를 딱 적은 답이 세 편 이상인 제품만 세고, 가장 가벼운 값과 무거운 값이 10% 넘게 벌어지면 다르다고 본다
+for (const i of items) { const k = [...all[i.id].values()].filter(v => v !== null).sort((a, b) => a - b); if (k.length >= 3) i.told = { n: k.length, kg: [...new Set(k)] }; }
+const often = items.filter(i => i.told), moved = often.filter(i => i.told.kg.at(-1) / i.told.kg[0] > 1.1);
+const wobble = { often: often.length, moved: moved.length, cats: Object.fromEntries(CATS.map(c => [c.key, [often.filter(i => i.cat === c.key).length, moved.filter(i => i.cat === c.key).length]])) };
 const tally = l => [l.length, l.filter(a => !NUM.test(a.t)).length];
 const cats = CATS.map(c => { const s = S.filter(a => catOf(a.slug) === c), l = s.filter(a => LIGHT.test(a.t)); return { key: c.key, answers: s.length, light: l.length, blank: l.filter(a => !NUM.test(a.t)).length, asked: tally(l.filter(a => LIGHT.test(a.q))), unasked: tally(l.filter(a => !LIGHT.test(a.q))), questions: [...new Map(s.map(a => [a.slug, a.q]))].map(([slug, text]) => ({ slug, text })) }; });
 // 같은 AI가 같은 질문에서 같은 제품·같은 무게를 어느 주엔 "가볍다", 다른 주엔 "가볍지 않다"고 적었나
@@ -53,7 +58,7 @@ const official = OFF.products.map(o => { const re = new RegExp(o.match, 'i'), sa
 for (const i of items) { const o = OFF.products.find(o => o.cat === i.cat && new RegExp(o.match, 'i').test(i.name)); if (o) i.off = { kg: o.kg, by: o.by, url: o.url, what: o.what, note: o.note }; }
 // 5kg: 산업안전보건기준에 관한 규칙 제665조가 일터에서 무게를 알리도록 한 기준. AI가 "가볍다"고 적은 제품 중 몇 개가 이 이상인지 센다.
 for (const c of cats) { const l = items.filter(i => i.cat === c.key && i.called); c.called = l.length; c.over5 = l.filter(i => i.called.kg >= 5).length; }
-const snap = { flips, official: { checked: OFF.checked, rule: OFF.rule, products: official, said: official.reduce((n, o) => n + o.said, 0), light: official.reduce((n, o) => n + o.light, 0), heavy: official.reduce((n, o) => n + o.heavy, 0) }, week: A.map(a => a.week).sort().pop(), weeks: new Set(A.map(a => a.week)).size, answers: S.length, light: light.length, blank: blank.length, cats, items };
+const snap = { wobble, flips, official: { checked: OFF.checked, rule: OFF.rule, products: official, said: official.reduce((n, o) => n + o.said, 0), light: official.reduce((n, o) => n + o.light, 0), heavy: official.reduce((n, o) => n + o.heavy, 0) }, week: A.map(a => a.week).sort().pop(), weeks: new Set(A.map(a => a.week)).size, answers: S.length, light: light.length, blank: blank.length, cats, items };
 fs.writeFileSync(path.join(__dirname, '../data/snapshot.json'), JSON.stringify(snap, null, 1));
 return snap;
 }

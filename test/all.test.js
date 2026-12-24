@@ -34,4 +34,18 @@ const O = s.official; A.strictEqual(O.products.reduce((n, p) => n + p.light + p.
 for (const p of O.products) { A.ok(/^https:\/\//.test(p.url) && p.kg > 0); for (const c of p.cases) A.ok(Math.abs(c.kg - p.kg) > p.kg * .05 && c.quote && c.q, p.name); }
 A.ok(home.includes('대개 가벼운 쪽입니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
 A.ok(route('/', { ...s, status: { ok: false, at: '2026-12-27T00:00:00Z', why: 'API 서버 오류' } }, 'https://x').html.includes('새 자료를 받지 못했습니다')); // 갱신 실패를 화면에 알린다
+// 폰이 스스로 재는 규칙: 재생용 기록(가운데 14초는 실제 사람의 손목)을 넣으면 들린 순간과 내려놓은 순간을 맞힌다
+const { createSense, drift } = require('../public/sense.js'), J = require('../public/motion.json');
+const feel = (x, ms = J.ms) => { const ev = []; const S = createSense((s, e) => { if (s !== 'sway') ev.push([s, e]); }); x.forEach((v, i) => S.feed(i * ms, ...v)); return { ev: ev.map(e => e[0]), last: ev.at(-1)?.[1], S }; };
+const still = J.x.slice(0, 150), real = J.x.slice(185, 885), a = feel(J.x);
+A.deepStrictEqual(a.ev, ['ready', 'check', 'up', 'done']); A.strictEqual(a.last.how, 'landed'); A.ok(a.last.ms > 13500 && a.last.ms < 15800, a.last.ms); A.ok(a.last.trace.length > 50 && a.last.trace.every(v => v >= 0));
+A.ok(!feel([...J.x.slice(0, 185), ...real, ...real, ...real]).ev.includes('done')); // 들고 있는 동안에는 끝내지 않는다
+const nudge = still.map((v, i) => i >= 100 && i < 110 ? v.map(k => k * 1.3) : v); A.ok(!feel([...nudge, ...still, ...still]).ev.includes('up')); // 건드리기만 한 것은 든 것이 아니다
+const soft = feel([...J.x.slice(0, 885), ...Array(6).fill(still).flat()]); A.ok(soft.ev.includes('ask') && soft.last.how === 'quiet' && soft.last.ms < 16500, '충격 없이 조용하면 묻고 나서, 조용해진 때까지만 센다');
+A.ok(drift(Array(60).fill(.2)) === 1 && drift([1, 2]) === null); A.ok(/HHAR/.test(J.source));
+// 폰 없이도 되고, 센서가 막힌 기기에는 그렇게 알린다
+for (const t of ['움직임 센서가 막혀 있습니다', '폰의 움직임을 알려 주지 않습니다', '화면이 꺼지거나 가려져', '화면을 잠갔습니다']) A.ok(app.includes(t)); A.ok(/id="sense"[^]*id="go"/.test(home) && home.includes('src="/sense.js"'));
+// 다시 물으면 바뀌는 무게: 한 가지 무게를 적은 답이 셋 이상이고 10% 넘게 벌어진 것만 센다
+const told = s.items.filter(i => i.told); A.strictEqual(told.length, s.wobble.often); A.ok(told.every(i => i.told.n >= 3)); A.strictEqual(told.filter(i => i.told.kg.at(-1) / i.told.kg[0] > 1.1).length, s.wobble.moved); A.strictEqual(Object.values(s.wobble.cats).reduce((n, c) => n + c[1], 0), s.wobble.moved);
+A.ok(home.includes('id="wobble"') && home.includes(`${s.wobble.cats.stroller[0]}개 중 ${s.wobble.cats.stroller[1]}개`));
 console.log('ok', s.items.length);

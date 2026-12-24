@@ -2,7 +2,7 @@
 const http = require('http'), fs = require('fs'), path = require('path'); const { route } = require('./lib/render');
 const read = f => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8')); } catch { return null; } };
 const snap = () => ({ ...read('snapshot.json'), status: read('status.json') }); // status.json: 지난 갱신이 성공했는지
-const T = { '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png' };
+const T = { '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.json': 'application/json' };
 module.exports = (req, res) => {
   let p; try { p = new URL(req.url, 'http://x').pathname; decodeURIComponent(p); } catch { res.writeHead(400); return res.end(); }
   const f = path.join(__dirname, 'public', path.normalize(decodeURIComponent(p)));

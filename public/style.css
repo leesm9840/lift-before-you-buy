@@ -83,6 +83,9 @@ h1 strong { display: block; font-size: clamp(38px, 12vw, 60px); letter-spacing: 
 /* 병: 바닥 줄 위에 세운다. 병 높이는 부피의 세제곱근에 비례한다 (2L : 500mL = 1 : 0.63) */
 .rack { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 7px; padding-top: 16px; margin-top: 10px; min-height: 100px; border-bottom: 3px solid var(--ink); }
 .rack svg { display: block; }
+/* 들려 있는 동안 병이 바닥에서 떠올라 손 움직임만큼 기운다 (app.js가 --tilt를 바꾼다) */
+.rack svg { transition: transform .25s ease-out; transform-origin: 50% 0; }
+.air .rack svg { transform: translateY(-13px) rotate(var(--tilt, 0deg)); }
 .b { fill: #fff; stroke: var(--ink); stroke-width: 3; }
 .w { fill: var(--water); opacity: .75; }
 
@@ -101,12 +104,20 @@ h1 strong { display: block; font-size: clamp(38px, 12vw, 60px); letter-spacing: 
 .timer { display: flex; align-items: center; gap: 16px; }
 output { font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 96px; }
 button { font: inherit; font-weight: 700; border: 0; cursor: pointer; min-height: 48px; color: var(--ink); }
-#go { flex: 1; height: 64px; background: var(--ink); color: #fff; font-size: 20px; border-radius: 8px; }
-#go.on { background: var(--stop); }
+/* 먹색 큰 버튼은 하나뿐이다. 폰에서는 '폰 넣고 시작', 센서가 없는 기기에서는 '들었어요'가 그 자리에 온다 */
+.main { flex: 1; height: 64px; background: var(--ink); color: #fff; font-size: 20px; border: 0; border-radius: 8px; padding: 0 12px; }
+.main.on { background: var(--stop); }
+.second { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+
+/* 바늘이 그린 줄: 들고 있는 동안 0.25초마다 잰 흔들림. 저울 바늘과 같은 빨강 */
+#trace { margin: 0 0 10px; }
+.trace { display: block; width: 100%; height: 56px; }
+.trace path { fill: none; stroke: var(--stop); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.trace line { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
 
 /* 버튼 두 번째 줄: 흰 바탕에 먹색 테두리. 화면에 먹색 버튼은 하나만 둔다 */
 .copy, .row button { background: #fff; border: 1.5px solid var(--ink); border-radius: 8px; padding: 0 16px; }
-#keep { width: 100%; margin-top: 12px; font-weight: 600; border-color: var(--line); }
+.second .copy { font-weight: 600; border-color: var(--line); padding: 0 8px; }
 #keep[aria-pressed=true] { background: var(--pale); border-color: var(--water); }
 .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
 
@@ -115,6 +126,10 @@ button { font: inherit; font-weight: 700; border: 0; cursor: pointer; min-height
 .have legend { float: left; margin-right: 14px; color: var(--sub); line-height: var(--tap); }
 .have label { display: flex; gap: 6px; align-items: center; min-height: var(--tap); }
 .have input { width: 20px; height: 20px; accent-color: var(--ink); }
+
+/* 폰이 장바구니에 있는 동안 화면 전체를 덮어 잘못 눌리지 않게 한다. 그림은 그대로 비친다 */
+.guard { position: fixed; inset: 0; z-index: 9; touch-action: none; display: flex; align-items: flex-end; }
+.guard button { width: 100%; min-height: 68px; background: var(--warn); font-size: 16px; font-weight: 600; border-top: 1px solid var(--line); padding: 0 var(--pad) env(safe-area-inset-bottom); touch-action: manipulation; }
 
 /* ── 내 기록: 화면에서 유일하게 바탕색이 있는 자리 ───────────── */
 #mine { background: var(--pale); margin: 28px calc(var(--pad) * -1) 0; padding: 22px var(--pad); }
@@ -161,6 +176,9 @@ details[open] > summary::before { content: '−'; }
 .says .q { color: var(--sub); font-size: 15px; }
 .says .copy { display: block; margin-top: 10px; }
 .says + .copy { margin-top: 16px; }
+.wob .ruler { margin: 14px 0 0; border-top: 3px solid var(--ink); }
+.wob li { padding-bottom: 4px; }
+.wob li a { display: inline-block; padding: 9px 0; }
 .gap b { font-weight: 800; }
 blockquote { margin: 12px 0; padding: 0; font-size: 18px; font-weight: 600; line-height: 1.5; }
 .qs { padding-left: 18px; font-size: 15px; }
@@ -196,7 +214,7 @@ footer { margin-top: 56px; padding-top: 18px; padding-bottom: 40px; border-top: 
   body { font-size: 16px; }
   .lead { font-size: 19px; }
   output { font-size: 28px; min-width: 78px; }
-  #go { font-size: 18px; }
+  .main { font-size: 18px; }
   .timer { gap: 10px; }
 }
 
@@ -238,7 +256,7 @@ footer { margin-top: 56px; padding-top: 18px; padding-bottom: 40px; border-top: 
 }
 
 /* 움직임을 줄여 달라는 설정을 따른다 */
-@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } .air .rack svg { transform: translateY(-13px); } }
 
 /* 인쇄하면 무게 목록만 남긴다 */
-@media print { .timer, #keep, .have, .find, #mine, #cands, .tabs, .copy { display: none !important; } }
+@media print { .timer, .second, .have, .find, #mine, #cands, .tabs, .copy { display: none !important; } }

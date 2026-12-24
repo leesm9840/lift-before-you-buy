@@ -103,30 +103,95 @@
     $$('.scale li').forEach(li => { const over = +li.dataset.kg > cap; li.classList.toggle('over', over); if (over && !cut) cut = li; });
     if (cut && L.ok) { cut.before(el('li', `여기까지 들어 봤습니다 (${fmt(L.ok)})`, { class: 'cut' })); const d = cut.closest('details'); if (d) d.open = true; } // 한계선이 접힌 목록 안에 숨지 않게 연다
   }
+  // 바늘이 그린 줄: 0.25초마다 잰 흔들림을 가운데 줄 위아래로 그린다. 세로 끝은 그 기록의 가장 큰 흔들림이다.
+  const line = tr => { const n = Math.max(tr.length, 40), top = Math.max(.4, ...tr), W = 340; return `<svg class="trace" viewBox="0 0 ${W} 56" preserveAspectRatio="none" role="img" aria-label="들고 있는 동안의 흔들림"><line x1="0" x2="${W}" y1="28" y2="28"/><path d="${tr.map((v, i) => `${i ? 'L' : 'M'}${(i / (n - 1) * W).toFixed(1)} ${(28 + (i % 2 ? 1 : -1) * Math.min(1, v / top) * 26).toFixed(1)}`).join('')}"/></svg>`; };
   function show() {
     const r = lifts(), m = $('#mine'); mark(); showCands(); if (!r.length) return;
     const l = r[r.length - 1], L = limitOf(r), can = D.items.filter(i => i.kg <= L.ok).length;
     const next = L.ok ? D.items.find(i => i.kg >= L.ok + .3 && i.kg < L.no && i.kg <= Math.max(L.ok * 1.4, L.ok + .6) && i.kg <= 12) : D.items.filter(i => i.kg < L.no * .85).pop();
     m.hidden = false; m.replaceChildren(el('h2', `${fmt(l.kg)}, ${time(l.s)} 들었습니다.`));
+    if (l.tr) { const d = el('div'); d.innerHTML = line(l.tr); m.append(d); const g = Sense.drift(l.tr); m.append(el('p', g ? `폰이 그린 흔들림입니다. 마지막 5초는 처음 5초${g > 1.25 || g < .8 ? `의 ${g.toFixed(1)}배였습니다.` : '와 비슷했습니다.'}` : '폰이 그린 흔들림입니다. 12초 넘게 들면 처음과 끝을 견줘 드립니다.', { class: 'sub' })); }
     m.append(el('p', l.ok ? `이 무게는 괜찮다고 하셨습니다. 여기 나온 ${D.cat} ${D.items.length}개 중 ${can}개가 이만큼이거나 더 가볍습니다.` : `이 무게는 버겁다고 하셨습니다.${can ? '' : ' 더 가벼운 것으로 한 번 더 들어 보세요.'}`));
     if (next && next.id !== now.id) { const p = el('p'); p.append(el('a', `다음은 ${next.n} ${fmt(next.kg)}`, { href: next.u + '#try' })); m.append(p); }
-    const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' });
-    del.onclick = () => { set(cat, []); location.reload(); };
-    row.append(el('button', navigator.share ? '결과 보내기' : '결과 문장 복사', { type: 'button', 'data-copy': 'x', 'data-text': `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} ${location.href.split('#')[0]}` }), del); m.append(row);
+    const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' }), out = el('button', navigator.share ? '결과 보내기' : '결과 그림 저장', { type: 'button' });
+    del.onclick = () => { set(cat, []); location.reload(); }; out.onclick = () => send(l, out); row.append(out, del); m.append(row);
+  }
+  // 결과를 그림 한 장으로: 병, 무게, 시간, 바늘이 그린 줄. 같이 고르는 사람에게 보낸다.
+  async function send(l, btn) {
+    const text = `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} ${location.href.split('#')[0]}`;
+    const c = el('canvas', null, { width: 1080, height: 1080 }), g = c.getContext('2d'), F = getComputedStyle(document.body).fontFamily, w = (s, size, y, weight = 700, color = '#16202a') => { g.fillStyle = color; g.font = `${weight} ${size}px ${F}`; while (g.measureText(s).width > 920 && size > 24) g.font = `${weight} ${size -= 2}px ${F}`; g.fillText(s, 80, y); };
+    g.fillStyle = '#fff'; g.fillRect(0, 0, 1080, 1080); w('들어 보고 사세요', 34, 110, 800); w(l.n, 50, 220, 600); w(fmt(l.kg), 190, 400, 800);
+    const b = new Path2D('M13 2h10v9c0 6 9 9 9 20v61c0 4-2 6-6 6H10c-4 0-6-2-6-6V31c0-11 9-14 9-20z'), q = new Path2D('M4 40h28v52c0 4-2 6-6 6H10c-4 0-6-2-6-6z'), n = Math.max(1, Math.round(l.kg / 2)), k = Math.min(1.5, 24 / n);
+    for (let i = 0; i < Math.min(n, 24); i++) { g.save(); g.translate(76 + i * 42 * k, 610 - 98 * k); g.scale(k, k); g.fillStyle = '#6fb6df'; g.fill(q); g.strokeStyle = '#16202a'; g.lineWidth = 3; g.stroke(b); g.restore(); }
+    g.fillStyle = '#16202a'; g.fillRect(80, 610, 920, 5);
+    if (l.tr) { const top = Math.max(.4, ...l.tr); g.strokeStyle = '#c8321f'; g.lineWidth = 4; g.lineJoin = 'round'; g.beginPath(); l.tr.forEach((v, i) => g[i ? 'lineTo' : 'moveTo'](80 + i / Math.max(1, l.tr.length - 1) * 920, 715 + (i % 2 ? 1 : -1) * v / top * 70)); g.stroke(); }
+    w(`${time(l.s)} 들었습니다`, 72, 880, 800); w(l.ok ? '매일 이 정도는 들 수 있겠어요.' : '매일 들기에는 버거워요.', 38, 945, 500); w('2L 생수병 개수로 그렸습니다. 출처: GenRank.com', 26, 1020, 400, '#5a6570');
+    const file = await new Promise(r => c.toBlob(x => r(x && new File([x], 'lift.png', { type: 'image/png' })), 'image/png'));
+    try { if (file && navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; } if (navigator.share) { await navigator.share({ text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    if (file) { const a = el('a', null, { href: URL.createObjectURL(file), download: 'lift.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); btn.textContent = '그림을 저장했습니다'; }
   }
 
-  let t0 = 0, iv = 0, lock = null;
-  const reset = () => { clearInterval(iv); t0 = 0; if (go) { go.classList.remove('on'); go.textContent = '들었어요'; clock.textContent = '0초'; } };
-  if (go) go.onclick = async () => {
-    if (!t0) {
-      t0 = Date.now(); go.textContent = '내려놨어요'; go.classList.add('on'); iv = setInterval(() => { clock.textContent = time(Math.floor((Date.now() - t0) / 1000)); }, 200);
-      try { lock = await navigator.wakeLock.request('screen'); } catch { /* 화면 꺼짐 방지가 없는 기기에서도 시간은 잰다 */ } return;
-    }
-    const s = Math.max(1, Math.round((Date.now() - t0) / 1000)); reset(); go.textContent = '다시 들기'; clock.textContent = time(s); try { lock && lock.release(); } catch { /* 이미 풀림 */ }
+  /* ---------- 시간 재기: 폰이 스스로 재거나(sense.js), 손으로 누르거나 ---------- */
+  const auto = $('#sense'), live = $('#live'), strip = $('#trace'), hint = live ? live.textContent : '';
+  const phone = 'DeviceMotionEvent' in window && matchMedia('(pointer: coarse)').matches; // 컴퓨터에는 움직임 센서가 없다
+  let t0 = 0, iv = 0, lock = null, S = null, onMove = null, lastMove = 0, watch = 0, play = 0, shown = 0;
+  const labels = () => { if (!go) return; const big = phone ? auto : go, small = phone ? go : auto; big.className = 'main'; small.className = 'copy'; auto.textContent = phone ? '폰 넣고 시작' : '폰이 세는 모습 보기'; go.textContent = phone ? '직접 누르기' : '들었어요'; if (!phone && go.parentNode.classList.contains('second')) { const a = $('.timer', box), b = $('.second', box); a.append(go); b.prepend(auto); } };
+  const awake = async on => { try { if (on) lock = await navigator.wakeLock.request('screen'); else if (lock) { lock.release(); lock = null; } } catch { /* 화면 꺼짐 방지가 없는 기기에서도 시간은 잰다 */ } };
+  const tell = (text, speak = text) => { live.textContent = text; say(speak); };
+  // 화면을 볼 수 없으니 소리로 알린다. 말하는 동안에는 폰이 제 소리에 떨리므로 판정을 쉰다.
+  function say(text) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'ko-KR'; speechSynthesis.speak(u); if (S && !play) S.hush(performance.now() + 500 + text.length * 170); } catch { /* 소리를 못 내는 브라우저에서는 글로만 알린다 */ } }
+  // 물이 든 병이 화면에 닿으면 손가락으로 알아듣는다. 재는 동안에는 덮개를 씌워 누르기와 밀기를 막고, 아래 띠를 두 번 두드려야만 멈춘다.
+  let guard = null;
+  function lockScreen() {
+    guard = el('div', null, { class: 'guard' }); const bar = el('button', '화면을 잠갔습니다. 멈추려면 여기를 두 번 톡톡', { type: 'button' }); let last = -1e9;
+    bar.onclick = () => { const t = performance.now(); if (t - last < 500) { if (S && t0) S.stop(t); else reset(); } last = t; };
+    guard.append(bar); document.body.append(guard);
+  }
+  const fit = () => { if (guard) scrollBy(0, Math.max(0, clock.parentElement.getBoundingClientRect().bottom + 84 - innerHeight)); }; // 초가 띠에 가리지 않게 한다
+  function off() { if (guard) { guard.remove(); guard = null; } clearInterval(iv); clearInterval(play); clearTimeout(watch); if (onMove) removeEventListener('devicemotion', onMove); onMove = null; S = null; play = 0; t0 = 0; awake(false); const h = $('#ruler .hand'), r = $('#rack'); if (h) h.style.transform = ''; if (r) r.classList.remove('air'); }
+  const reset = () => { off(); if (!go) return; labels(); go.classList.remove('on'); clock.textContent = '0초'; live.textContent = hint; strip.hidden = true; };
+  const ticking = from => { t0 = from; iv = setInterval(() => { clock.textContent = time(Math.floor((performance.now() - t0) / 1000)); }, 200); };
+  function ask(s, tr, note) { // 몇 초였는지 보여 주고, 매일 들 수 있는지 묻는다
+    reset(); clock.textContent = time(s); if (phone) auto.textContent = '다시 들기'; else go.textContent = '다시 들기';
     const m = $('#mine'), row = el('div', null, { class: 'row' }); m.hidden = false;
-    for (const [ok, t] of [[true, '괜찮아요'], [false, '버거워요']]) { const b = el('button', t, { type: 'button' }); b.onclick = () => { set(cat, [...lifts(), { n: now.n, kg: now.kg, s, ok }].slice(-20)); show(); }; row.append(b); }
-    m.replaceChildren(el('h2', `${time(s)}. 매일 이만큼 들 수 있겠어요?`), row); m.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    for (const [ok, t] of [[true, '괜찮아요'], [false, '버거워요']]) { const b = el('button', t, { type: 'button' }); b.onclick = () => { set(cat, [...lifts(), { n: now.n, kg: now.kg, s, ok, ...(tr && tr.length > 3 ? { tr: tr.slice(0, 480) } : {}) }].slice(-20)); show(); }; row.append(b); }
+    m.replaceChildren(el('h2', `${time(s)}. 매일 이만큼 들 수 있겠어요?`)); if (tr && tr.length > 3) { const d = el('div'); d.innerHTML = line(tr); m.append(d); } if (note) m.append(el('p', note, { class: 'sub' })); m.append(row);
+    m.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  }
+  function begin(demo) {
+    reset(); shown = 0; const tr = []; const big = phone ? auto : go;
+    S = Sense.createSense((what, x) => {
+      if (what === 'sway') { const h = $('#ruler .hand'); if (h) h.style.transform = `translateX(${Math.max(-16, Math.min(16, x.d * 7)).toFixed(1)}px)`; $('#rack').style.setProperty('--tilt', Math.max(-9, Math.min(9, x.d * 4)).toFixed(1) + 'deg'); if (x.t > 0 && x.t / 250 > tr.length) { tr.push(x.v); strip.hidden = false; strip.innerHTML = line(tr); if (tr.length === 1) fit(); } const s = Math.floor(x.t / 10000); if (t0 && s > shown) { shown = s; say(`${s * 10}초`); } }
+      if (what === 'ready') tell(x.nudge ? '아직 바닥에 있습니다. 준비되면 드세요.' : '준비됐습니다. 이제 드세요.');
+      if (what === 'restless') tell('폰이 아직 움직입니다. 바닥에 가만히 두세요.');
+      if (what === 'up' && !x.again) { ticking(performance.now() - 2200); big.textContent = demo ? '들고 있는 중' : '내려놓으면 멈춤'; $('#rack').classList.add('air'); tell('들었습니다. 내려놓으면 멈춥니다.', '들었습니다.'); }
+      if (what === 'ask') tell('내려놓으셨나요? 들고 있으면 살짝 흔들어 주세요.');
+      if (what === 'done') { const s = Math.max(1, Math.round(x.ms / 1000)), was = demo; say(`내려놓으셨습니다. ${s}초.`); if (was) { off(); labels(); big.classList.remove('on'); clock.textContent = time(s); live.textContent = `재생이 끝났습니다. 폰이 센 시간은 ${time(s)}입니다. 휴대폰으로 열면 내 팔로 해 볼 수 있습니다.`; strip.innerHTML = line(x.trace); strip.hidden = false; } else ask(s, x.trace, x.gap ? '화면이 꺼지거나 가려져 여기까지만 쟀습니다.' : ''); }
+    });
+  }
+  async function withPhone() {
+    if (S) { reset(); return; }
+    try { speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch { /* 소리 없는 브라우저 */ } // 아이폰은 누른 그 순간에 시작한 소리만 허락한다
+    try { if (DeviceMotionEvent.requestPermission && await DeviceMotionEvent.requestPermission() !== 'granted') throw new Error('거절'); } catch { live.textContent = '움직임 센서가 막혀 있습니다. 창을 닫았다가 다시 열어 ‘허용’을 누르거나, ‘직접 누르기’로 재 주세요.'; return; }
+    begin(false); auto.textContent = '듣는 중'; lockScreen(); fit(); awake(true); tell('폰을 병과 함께 장바구니에 넣고 바닥에 두세요.'); lastMove = 0;
+    onMove = e => { const a = e.accelerationIncludingGravity, t = performance.now(); if (!S || !a || a.x === null) return; if (lastMove && t - lastMove > 2500 && t0) { S.stop(lastMove); return; } lastMove = t; S.feed(t, a.x, a.y, a.z); };
+    addEventListener('devicemotion', onMove);
+    watch = setTimeout(() => { if (!lastMove) { reset(); live.textContent = '이 브라우저는 폰의 움직임을 알려 주지 않습니다. ‘직접 누르기’로 재 주세요.'; } }, 2500);
+  }
+  // 센서가 없는 컴퓨터에서는 실제 사람의 손목 기록(HHAR)을 같은 규칙에 넣어 어떻게 세는지 보여 준다
+  async function replay() {
+    if (S) { reset(); return; }
+    let j; try { const r = await fetch('/motion.json'); if (!r.ok) throw new Error(r.status); j = await r.json(); } catch { live.textContent = '기록을 받지 못했습니다. 잠시 뒤 다시 눌러 주세요.'; return; }
+    begin(true); auto.textContent = '그만 보기'; live.textContent = '공개된 손목 움직임 기록을 재생합니다. 무게를 든 기록은 아닙니다.';
+    const from = performance.now(); let i = 0; play = setInterval(() => { const t = performance.now(); while (S && i < j.x.length && from + i * j.ms <= t) { S.feed(from + i * j.ms, ...j.x[i]); i++; } if (i >= j.x.length && S) reset(); }, 40);
+  }
+  if (auto) auto.onclick = () => phone ? withPhone() : replay();
+  if (go) go.onclick = () => {
+    if (S) { if (t0) S.stop(performance.now()); return; }
+    if (!t0) { reset(); ticking(performance.now()); $('#rack').classList.add('air'); go.className = 'main on'; go.textContent = '내려놨어요'; if (phone) auto.className = 'copy'; awake(true); return; }
+    ask(Math.max(1, Math.round((performance.now() - t0) / 1000)));
   };
+  labels();
 
   // 저울 눈금 (lib/render.js의 ruler와 같은 그림)
   const ruler = (kg, top = kg) => { const m = Math.max(kg, top), max = m <= 2 ? Math.ceil(m * 5 + .5) / 5 + .2 : Math.ceil(m * 1.2), step = m <= 2 ? .1 : m <= 12 ? .5 : 1, big = m <= 2 ? .5 : m <= 12 ? 1 : 5, W = 340, x = v => (v / max * W).toFixed(1); let t = '';
