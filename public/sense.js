@@ -4,6 +4,7 @@
  * 1초 창에서 세 축이 얼마나 흔들렸는지(분산의 합의 제곱근, m/s²)를 "흔들림"이라고 부른다.
  *
  *   settle 바닥에 1.5초 가만히 있으면 그때의 흔들림을 이 폰의 바탕값으로 잡는다. 폰마다 센서 잡음이 다르기 때문이다.
+ *          크롬은 지문 추적을 막으려고 값을 0.1씩 끊어 준다. 그러면 놓인 폰도 두 칸 사이를 오가며 떨리는 것처럼 보여, 바탕값을 0.05 밑으로 잡지 않는다.
  *   ready  흔들림이 바탕의 5배를 0.4초 넘기면 들린 후보. 건드리기만 한 것이면 다시 기다린다.
  *   up     들려 있는 동안 0.25초마다 흔들림을 적는다. 이것이 결과에 그려지는 줄이다.
  *          조용해도 폰이 천천히 기울고 있으면 아직 매달려 있는 것이다. 바닥에 놓인 폰은 기울기가 변하지 않는다.
@@ -15,7 +16,7 @@
 (function (root) {
   const WIN = 1000;
   function createSense(on) {
-    let state = 'settle', buf = [], base = 0, mean = null, first = null, quiet = null, over = null, t0 = 0, end = 0, jolt = -1e9, asked = 0, busy = 0, seen = [], trace = [], nextTrace = 0, told = false, lean = null;
+    let state = 'settle', buf = [], base = 0, mean = null, first = null, quiet = null, over = null, t0 = 0, end = 0, jolt = -1e9, asked = 0, busy = 0, seen = [], trace = [], nextTrace = 0, told = false, lean = null, step = true;
     const go = (s, x) => { state = s; over = null; if (s !== 'ask') quiet = null; on(s, x || {}); };
     let avg = [0, 0, 0];
     const sway = () => { // 세 축 분산의 합의 제곱근. 1초 평균(폰이 기운 방향)도 함께 남긴다
@@ -27,6 +28,7 @@
     function feed(t, x, y, z) {
       if (state === 'done' || ![t, x, y, z].every(Number.isFinite)) return;
       if (first === null) first = t;
+      if (step && [x, y, z].some(a => Math.abs(a * 10 - Math.round(a * 10)) > .002)) step = false;
       buf.push([t, x, y, z]); while (buf[0][0] < t - WIN) buf.shift();
       if (!mean) mean = [x, y, z];
       const j = Math.hypot(x - mean[0], y - mean[1], z - mean[2]); mean = [x, y, z].map((a, i) => mean[i] + (a - mean[i]) * .06);
@@ -40,7 +42,7 @@
       if (t < busy) { quiet = over = null; seen = []; return; } // 폰이 말하는 동안에는 제 소리에 떨리므로 판정하지 않는다
       if (state === 'settle') {
         if (v < .35) { seen.push(v); quiet ??= t; } else { quiet = null; seen = []; }
-        if (quiet !== null && t - quiet >= 1500) { base = Math.min(.2, Math.max(.01, seen.sort((a, b) => a - b)[seen.length >> 1])); go('ready', { base }); }
+        if (quiet !== null && t - quiet >= 1500) { base = Math.min(.2, Math.max(step ? .05 : .01, seen.sort((a, b) => a - b)[seen.length >> 1])); go('ready', { base }); }
         else if (!told && t - first > 20000) { told = true; on('restless', {}); }
       } else if (state === 'ready') {
         if (v > Math.max(base * 5, .3)) { over ??= t; if (t - over >= 400) { t0 = over - 200; trace = []; nextTrace = t; go('check'); } } else over = null;

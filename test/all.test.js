@@ -42,6 +42,10 @@ A.deepStrictEqual(a.ev, ['ready', 'check', 'up', 'done']); A.strictEqual(a.last.
 A.ok(!feel([...J.x.slice(0, 185), ...real, ...real, ...real]).ev.includes('done')); // 들고 있는 동안에는 끝내지 않는다
 const nudge = still.map((v, i) => i >= 100 && i < 110 ? v.map(k => k * 1.3) : v); A.ok(!feel([...nudge, ...still, ...still]).ev.includes('up')); // 건드리기만 한 것은 든 것이 아니다
 const soft = feel([...J.x.slice(0, 885), ...Array(6).fill(still).flat()]); A.ok(soft.ev.includes('ask') && soft.last.how === 'quiet' && soft.last.ms < 16500, '충격 없이 조용하면 묻고 나서, 조용해진 때까지만 센다');
+// 크롬은 값을 0.1씩 끊어 준다. 놓인 폰의 값이 두 칸 사이를 오가며 떨려도 내려놓은 것을 안다
+const cut = v => v.map(k => Math.round(k * 10) / 10), flick = Array.from({ length: 900 }, (_, i) => cut(still[0]).map((k, a) => +(k + ((i * 7 + a * 3) % 5 < 2 ? .1 : 0)).toFixed(1)));
+const c = feel([...J.x.map(cut), ...flick]); A.ok(c.ev.includes('up') && c.ev.at(-1) === 'done' && c.last.ms > 13000 && c.last.ms < 16500, JSON.stringify([c.ev, c.last?.ms]));
+const f = feel([...Array(300).fill(cut(still[0])), ...real.map(cut), ...flick]); A.ok(f.ev.at(-1) === 'done', JSON.stringify(f.ev));
 A.ok(drift(Array(60).fill(.2)) === 1 && drift([1, 2]) === null); A.ok(/HHAR/.test(J.source));
 // 폰 없이도 되고, 센서가 막힌 기기에는 그렇게 알린다
 for (const t of ['움직임 센서가 막혀 있습니다', '폰의 움직임을 알려 주지 않습니다', '화면이 꺼지거나 가려져', '화면을 잠갔습니다']) A.ok(app.includes(t)); A.ok(/id="sense"[^]*id="go"/.test(home) && home.includes('src="/sense.js"'));
