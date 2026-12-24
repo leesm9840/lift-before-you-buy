@@ -101,7 +101,9 @@
     const r = lifts(), L = limitOf(r); $$('.scale .cut').forEach(x => x.remove()); if (!r.length) return;
     const cap = L.ok || (L.no === Infinity ? Infinity : L.no - .001); let cut = null;
     $$('.scale li').forEach(li => { const over = +li.dataset.kg > cap; li.classList.toggle('over', over); if (over && !cut) cut = li; });
-    if (cut && L.ok) { cut.before(el('li', `여기까지 들어 봤습니다 (${fmt(L.ok)})`, { class: 'cut' })); const d = cut.closest('details'); if (d) d.open = true; } // 한계선이 접힌 목록 안에 숨지 않게 연다
+    const rule = (at, text) => { if (!at) return; at.before(el('li', text, { class: 'cut' })); const d = at.closest('details'); if (d) d.open = true; }; // 한계선이 접힌 목록 안에 숨지 않게 연다
+    if (L.ok) rule(cut, `여기까지 들어 봤습니다 (${fmt(L.ok)})`);
+    if (L.no < Infinity && L.no > L.ok) rule([...$$('.scale li:not(.cut)')].find(li => +li.dataset.kg >= L.no), `여기부터 버거웠습니다 (${fmt(L.no)})`);
   }
   // 바늘이 그린 줄: 0.25초마다 잰 흔들림을 가운데 줄 위아래로 그린다. 세로 끝은 그 기록의 가장 큰 흔들림이다.
   const line = tr => { const n = Math.max(tr.length, 40), top = Math.max(.4, ...tr), W = 340; return `<svg class="trace" viewBox="0 0 ${W} 56" preserveAspectRatio="none" role="img" aria-label="들고 있는 동안의 흔들림"><line x1="0" x2="${W}" y1="28" y2="28"/><path d="${tr.map((v, i) => `${i ? 'L' : 'M'}${(i / (n - 1) * W).toFixed(1)} ${(28 + (i % 2 ? 1 : -1) * Math.min(1, v / top) * 26).toFixed(1)}`).join('')}"/></svg>`; };

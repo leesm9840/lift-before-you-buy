@@ -48,7 +48,7 @@ const c = feel([...J.x.map(cut), ...flick]); A.ok(c.ev.includes('up') && c.ev.at
 const f = feel([...Array(300).fill(cut(still[0])), ...real.map(cut), ...flick]); A.ok(f.ev.at(-1) === 'done', JSON.stringify(f.ev));
 A.ok(drift(Array(60).fill(.2)) === 1 && drift([1, 2]) === null); A.ok(/HHAR/.test(J.source));
 // 폰 없이도 되고, 센서가 막힌 기기에는 그렇게 알린다
-for (const t of ['움직임 센서가 막혀 있습니다', '폰의 움직임을 알려 주지 않습니다', '화면이 꺼지거나 가려져', '화면을 잠갔습니다']) A.ok(app.includes(t)); A.ok(/id="sense"[^]*id="go"/.test(home) && home.includes('src="/sense.js"'));
+for (const t of ['움직임 센서가 막혀 있습니다', '폰의 움직임을 알려 주지 않습니다', '화면이 꺼지거나 가려져', '화면을 잠갔습니다', '여기까지 들어 봤습니다', '여기부터 버거웠습니다']) A.ok(app.includes(t)); A.ok(/id="sense"[^]*id="go"/.test(home) && home.includes('src="/sense.js"'));
 // 다시 물으면 바뀌는 무게: 한 가지 무게를 적은 답이 셋 이상이고 10% 넘게 벌어진 것만 센다
 const told = s.items.filter(i => i.told); A.strictEqual(told.length, s.wobble.often); A.ok(told.every(i => i.told.n >= 3)); A.strictEqual(told.filter(i => i.told.kg.at(-1) / i.told.kg[0] > 1.1).length, s.wobble.moved); A.strictEqual(Object.values(s.wobble.cats).reduce((n, c) => n + c[1], 0), s.wobble.moved);
 A.ok(home.includes('id="wobble"') && home.includes(`${s.wobble.cats.stroller[0]}개 중 ${s.wobble.cats.stroller[1]}개`));
