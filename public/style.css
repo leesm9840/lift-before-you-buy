@@ -260,3 +260,8 @@ footer { margin-top: 56px; padding-top: 18px; padding-bottom: 40px; border-top: 
 
 /* 인쇄하면 무게 목록만 남긴다 */
 @media print { .timer, .second, .have, .find, #mine, #cands, .tabs, .copy { display: none !important; } }
+/* 자료 바로 옆에 붙는 출처와 측정 주 */
+.cite { margin: 8px 0 0; font-size: 13px; line-height: 1.5; color: var(--sub); }
+.cite a { color: inherit; }
+/* 들어 본 뒤 바로 할 일 하나 */
+.do { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 64px; margin: 16px 0 4px; padding: 12px 16px; text-align: center; text-decoration: none; }

@@ -114,7 +114,12 @@
     m.hidden = false; m.replaceChildren(el('h2', `${fmt(l.kg)}, ${time(l.s)} 들었습니다.`));
     if (l.tr) { const d = el('div'); d.innerHTML = line(l.tr); m.append(d); const g = Sense.drift(l.tr); m.append(el('p', g ? `폰이 그린 흔들림입니다. 마지막 5초는 처음 5초${g > 1.25 || g < .8 ? `의 ${g.toFixed(1)}배였습니다.` : '와 비슷했습니다.'}` : '폰이 그린 흔들림입니다. 12초 넘게 들면 처음과 끝을 견줘 드립니다.', { class: 'sub' })); }
     m.append(el('p', l.ok ? `이 무게는 괜찮다고 하셨습니다. 여기 나온 ${D.cat} ${D.items.length}개 중 ${can}개가 이만큼이거나 더 가볍습니다.` : `이 무게는 버겁다고 하셨습니다.${can ? '' : ' 더 가벼운 것으로 한 번 더 들어 보세요.'}`));
-    if (next && next.id !== now.id) { const p = el('p'); p.append(el('a', `다음은 ${next.n} ${fmt(next.kg)}`, { href: next.u + '#try' })); m.append(p); }
+    // 바로 할 일 하나: 괜찮았으면 살 후보에 담고(이미 담았으면 후보를 견주고), 버거웠으면 더 가벼운 것을 든다
+    const to = next && next.id !== now.id ? next : null, mineNow = l.n === now.n && l.kg === now.kg;
+    if (l.ok && mineNow && !isKept()) { const b = el('button', `${fmt(l.kg)}, 살 후보에 담기`, { type: 'button', class: 'main do' }); b.onclick = () => { keep.click(); show(); $('#cands').scrollIntoView({ block: 'center' }); }; m.append(b); }
+    else if (l.ok && cands().length > 1) m.append(el('a', `살 후보 ${cands().length}개 견주기`, { href: '#cands', class: 'main do' }));
+    else if (to) m.append(el('a', `${to.n} ${fmt(to.kg)} 들어 보기`, { href: to.u + '#try', class: 'main do' }));
+    if (to && !(m.lastChild.href || '').includes(to.u)) { const p = el('p'); p.append(el('a', `${l.ok ? '더 무거운' : '더 가벼운'} ${to.n} ${fmt(to.kg)}도 들어 보기`, { href: to.u + '#try' })); m.append(p); }
     const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' }), out = el('button', navigator.share ? '결과 보내기' : '결과 그림 저장', { type: 'button' });
     del.onclick = () => { set(cat, []); location.reload(); }; out.onclick = () => send(l, out); row.append(out, del); m.append(row);
   }
