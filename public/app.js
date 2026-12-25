@@ -107,25 +107,33 @@
   }
   // 바늘이 그린 줄: 0.25초마다 잰 흔들림을 가운데 줄 위아래로 그린다. 세로 끝은 그 기록의 가장 큰 흔들림이다.
   const line = tr => { const n = Math.max(tr.length, 40), top = Math.max(.4, ...tr), W = 340; return `<svg class="trace" viewBox="0 0 ${W} 56" preserveAspectRatio="none" role="img" aria-label="들고 있는 동안의 흔들림"><line x1="0" x2="${W}" y1="28" y2="28"/><path d="${tr.map((v, i) => `${i ? 'L' : 'M'}${(i / (n - 1) * W).toFixed(1)} ${(28 + (i % 2 ? 1 : -1) * Math.min(1, v / top) * 26).toFixed(1)}`).join('')}"/></svg>`; };
+  // 두 사람이 같은 무게를 들었으면 나란히 놓고 한 줄로 결론을 낸다
+  function pairOut(l) {
+    const w = get('with:' + cat, null); if (!w || Math.abs(w.kg - l.kg) > .001) return null;
+    const d = el('div', null, { class: 'pairs' }), top = Math.max(w.s, l.s);
+    for (const [who, x] of [['나', l], ['같이 고르는 사람', w]]) { const p = el('p', null, { class: x.ok ? '' : 'no' }), i = el('i'); i.style.width = Math.max(2, x.s / top * 100) + '%'; p.append(el('span', who), el('b', `${time(x.s)}, ${x.ok ? '괜찮음' : '버거움'}`), i); d.append(p); }
+    d.append(el('p', l.ok && w.ok ? `${fmt(l.kg)}은 둘 다 괜찮다고 했습니다.` : !l.ok && !w.ok ? `${fmt(l.kg)}은 둘 다 버겁다고 했습니다. 더 가벼운 것을 보세요.` : `${fmt(l.kg)}은 한 사람에게 버겁습니다. 자주 드는 사람 쪽에 맞추세요.`, { class: 'verdict' })); return d;
+  }
   function show() {
     const r = lifts(), m = $('#mine'); mark(); showCands(); if (!r.length) return;
-    const l = r[r.length - 1], L = limitOf(r), can = D.items.filter(i => i.kg <= L.ok).length;
+    const l = r[r.length - 1], L = limitOf(r), can = D.items.filter(i => i.kg <= L.ok).length; needle(L.ok || l.kg, L.ok ? '내가 괜찮다고 한 무게입니다.' : '버겁다고 한 무게입니다.');
     const next = L.ok ? D.items.find(i => i.kg >= L.ok + .3 && i.kg < L.no && i.kg <= Math.max(L.ok * 1.4, L.ok + .6) && i.kg <= 12) : D.items.filter(i => i.kg < L.no * .85).pop();
     m.hidden = false; m.replaceChildren(el('h2', `${fmt(l.kg)}, ${time(l.s)} 들었습니다.`));
     if (l.tr) { const d = el('div'); d.innerHTML = line(l.tr); m.append(d); const g = Sense.drift(l.tr); m.append(el('p', g ? `폰이 그린 흔들림입니다. 마지막 5초는 처음 5초${g > 1.25 || g < .8 ? `의 ${g.toFixed(1)}배였습니다.` : '와 비슷했습니다.'}` : '폰이 그린 흔들림입니다. 12초 넘게 들면 처음과 끝을 견줘 드립니다.', { class: 'sub' })); }
     m.append(el('p', l.ok ? `이 무게는 괜찮다고 하셨습니다. 여기 나온 ${D.cat} ${D.items.length}개 중 ${can}개가 이만큼이거나 더 가볍습니다.` : `이 무게는 버겁다고 하셨습니다.${can ? '' : ' 더 가벼운 것으로 한 번 더 들어 보세요.'}`));
+    const both = pairOut(l); if (both) m.append(both);
     // 바로 할 일 하나: 괜찮았으면 살 후보에 담고(이미 담았으면 후보를 견주고), 버거웠으면 더 가벼운 것을 든다
     const to = next && next.id !== now.id ? next : null, mineNow = l.n === now.n && l.kg === now.kg;
     if (l.ok && mineNow && !isKept()) { const b = el('button', `${fmt(l.kg)}, 살 후보에 담기`, { type: 'button', class: 'main do' }); b.onclick = () => { keep.click(); show(); $('#cands').scrollIntoView({ block: 'center' }); }; m.append(b); }
     else if (l.ok && cands().length > 1) m.append(el('a', `살 후보 ${cands().length}개 견주기`, { href: '#cands', class: 'main do' }));
     else if (to) m.append(el('a', `${to.n} ${fmt(to.kg)} 들어 보기`, { href: to.u + '#try', class: 'main do' }));
     if (to && !(m.lastChild.href || '').includes(to.u)) { const p = el('p'); p.append(el('a', `${l.ok ? '더 무거운' : '더 가벼운'} ${to.n} ${fmt(to.kg)}도 들어 보기`, { href: to.u + '#try' })); m.append(p); }
-    const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' }), out = el('button', navigator.share ? '결과 보내기' : '결과 그림 저장', { type: 'button' });
+    const row = el('div', null, { class: 'row' }), del = el('button', '기록 지우기', { type: 'button' }), out = el('button', navigator.share ? '같이 고르는 사람에게 보내기' : '결과 링크 복사', { type: 'button' });
     del.onclick = () => { set(cat, []); location.reload(); }; out.onclick = () => send(l, out); row.append(out, del); m.append(row);
   }
   // 결과를 그림 한 장으로: 병, 무게, 시간, 바늘이 그린 줄. 같이 고르는 사람에게 보낸다.
   async function send(l, btn) {
-    const text = `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} ${location.href.split('#')[0]}`;
+    const text = `${l.n} ${fmt(l.kg)}, 생수병으로 ${time(l.s)} 들어 봤어요. ${l.ok ? '이 정도는 괜찮아요.' : '이건 버거워요.'} 같은 무게로 들어 보세요. ${location.href.split('#')[0]}#with=${l.kg},${l.s},${l.ok ? 1 : 0}`;
     const c = el('canvas', null, { width: 1080, height: 1080 }), g = c.getContext('2d'), F = getComputedStyle(document.body).fontFamily, w = (s, size, y, weight = 700, color = '#16202a') => { g.fillStyle = color; g.font = `${weight} ${size}px ${F}`; while (g.measureText(s).width > 920 && size > 24) g.font = `${weight} ${size -= 2}px ${F}`; g.fillText(s, 80, y); };
     g.fillStyle = '#fff'; g.fillRect(0, 0, 1080, 1080); w('들어 보고 사세요', 34, 110, 800); w(l.n, 50, 220, 600); w(fmt(l.kg), 190, 400, 800);
     const b = new Path2D('M13 2h10v9c0 6 9 9 9 20v61c0 4-2 6-6 6H10c-4 0-6-2-6-6V31c0-11 9-14 9-20z'), q = new Path2D('M4 40h28v52c0 4-2 6-6 6H10c-4 0-6-2-6-6z'), n = Math.max(1, Math.round(l.kg / 2)), k = Math.min(1.5, 24 / n);
@@ -135,6 +143,7 @@
     w(`${time(l.s)} 들었습니다`, 72, 880, 800); w(l.ok ? '매일 이 정도는 들 수 있겠어요.' : '매일 들기에는 버거워요.', 38, 945, 500); w('2L 생수병 개수로 그렸습니다. 출처: GenRank.com', 26, 1020, 400, '#5a6570');
     const file = await new Promise(r => c.toBlob(x => r(x && new File([x], 'lift.png', { type: 'image/png' })), 'image/png'));
     try { if (file && navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; } if (navigator.share) { await navigator.share({ text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text); btn.textContent = '링크를 복사했습니다'; return; } catch { /* 복사가 막히면 그림으로 저장한다 */ }
     if (file) { const a = el('a', null, { href: URL.createObjectURL(file), download: 'lift.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); btn.textContent = '그림을 저장했습니다'; }
   }
 
@@ -214,5 +223,23 @@
     same.innerHTML = t.join(' + ') + (Math.abs(d) >= .095 ? ` <small>(실제는 ${fmt(Math.abs(d))} 더 ${d > 0 ? '무겁습니다' : '가볍습니다'})</small>` : '');
   }
   $$('.have input').forEach(x => x.onchange = draw);
-  back(); keepLabel(); showCands(); mark();
+  /* ---------- 저울 하나에 올린 점들: 바늘을 옮기면 그 안에 드는 개수가 바뀐다 ---------- */
+  const upto = $('#upto'), dots = $$('#map circle').map(d => [d, +d.dataset.kg]);
+  function needle(kg, why) {
+    if (!upto) return; if (kg != null) upto.value = Math.min(+upto.max, kg); const v = +upto.value, lit = dots.filter(d => d[0].classList.contains('lit')), n = l => l.filter(d => d[1] <= v + 1e-9).length;
+    dots.forEach(([d, k]) => d.classList.toggle('off', k > v + 1e-9)); $('#cursor').setAttribute('transform', `translate(${(v / upto.max * 340).toFixed(1)} 0)`);
+    $('#uptokg').textContent = fmt(v || 0); upto.setAttribute('aria-valuetext', fmt(v || 0)); $('#uptosay').innerHTML = `${why ? why + ' ' : ''}${D.cat} ${dots.length}개 중 <b>${n(dots)}개</b>가 이 안에 듭니다. “가볍다”던 ${lit.length}개 중에서는 <b>${n(lit)}개</b>입니다.`;
+    const g = $('#uptogo'); if (g) { g.disabled = v < .1 || v > 20; g.textContent = `${fmt(v || 0)} 들어 보기`; }
+  }
+  if (upto) { upto.oninput = () => needle(); const g = $('#uptogo'); if (g) g.onclick = () => custom(`${D.cat}, 내가 고른 무게`, +upto.value); }
+
+  /* ---------- 같이 고르는 사람: 받은 링크의 무게와 시간을 보여 주고, 내가 든 뒤에 둘을 견준다 ---------- */
+  function pairIn() {
+    const m = /^#with=(\d{1,2}(?:\.\d{1,3})?),(\d{1,4}),([01])$/.exec(location.hash); if (!m || !go) return;
+    const w = { kg: +m[1], s: +m[2], ok: m[3] === '1' }; if (!(w.kg >= .1 && w.kg <= 20) || !w.s) return;
+    history.replaceState(null, '', location.pathname); set('with:' + cat, w);
+    const sw = $$('.pick button').find(b => +b.dataset.w === w.kg); if (sw) sw.click(); else if (Math.abs(w.kg - now.kg) > .001) custom(`${D.cat}, 같이 고르는 무게`, w.kg);
+    const s = $('#pair'); s.hidden = false; s.replaceChildren(el('h2', `같이 고르는 사람은 ${fmt(w.kg)}을 ${time(w.s)} 들었습니다`), el('p', `${w.ok ? '매일 들 수 있겠다고' : '매일 들기에는 버겁다고'} 했습니다. 이제 같은 무게로 들어 보세요. 끝나면 두 사람 것을 견줘 드립니다.`)); scrollTo(0, 0);
+  }
+  pairIn(); back(); keepLabel(); showCands(); mark(); { const L = limitOf(lifts()); needle(L.ok || null, L.ok ? '내가 괜찮다고 한 무게입니다.' : ''); }
 })();

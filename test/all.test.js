@@ -32,7 +32,7 @@ A.ok(home.includes('class="law"') && home.includes('제665조')); for (const c o
 // 제조사 공식 무게 대조: 합계가 맞고, 다르다고 센 답은 실제로 5% 넘게 다르며, 출처 주소가 있다
 const O = s.official; A.strictEqual(O.products.reduce((n, p) => n + p.light + p.heavy, 0), O.light + O.heavy); A.ok(O.said >= O.light + O.heavy && O.products.length >= 10);
 for (const p of O.products) { A.ok(/^https:\/\//.test(p.url) && p.kg > 0); for (const c of p.cases) A.ok(Math.abs(c.kg - p.kg) > p.kg * .05 && c.quote && c.q, p.name); }
-A.ok(home.includes('대개 가벼운 쪽입니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
+A.ok(home.includes('AI 쪽이 대개 더 가볍습니다') && home.includes('class="ruler"') && home.includes('class="src"') && route('/how', s, 'https://x').html.includes('id="official"'));
 A.ok(route('/', { ...s, status: { ok: false, at: '2026-12-27T00:00:00Z', why: 'API 서버 오류' } }, 'https://x').html.includes('새 자료를 받지 못했습니다')); // 갱신 실패를 화면에 알린다
 // 폰이 스스로 재는 규칙: 재생용 기록(가운데 14초는 실제 사람의 손목)을 넣으면 들린 순간과 내려놓은 순간을 맞힌다
 const { createSense, drift } = require('../public/sense.js'), J = require('../public/motion.json');
@@ -52,4 +52,11 @@ for (const t of ['움직임 센서가 막혀 있습니다', '폰의 움직임을
 // 다시 물으면 바뀌는 무게: 한 가지 무게를 적은 답이 셋 이상이고 10% 넘게 벌어진 것만 센다
 const told = s.items.filter(i => i.told); A.strictEqual(told.length, s.wobble.often); A.ok(told.every(i => i.told.n >= 3)); A.strictEqual(told.filter(i => i.told.kg.at(-1) / i.told.kg[0] > 1.1).length, s.wobble.moved); A.strictEqual(Object.values(s.wobble.cats).reduce((n, c) => n + c[1], 0), s.wobble.moved);
 A.ok(home.includes('id="wobble"') && home.includes(`${s.wobble.cats.stroller[0]}개 중 ${s.wobble.cats.stroller[1]}개`));
+// 저울 하나에 올린 점: 종류마다 모든 제품이 한 번씩 있고, 제목의 두 숫자는 자료에서 가장 가벼운·무거운 "가볍다"와 같다
+for (const c of s.cats) { const h = route('/c/' + c.key, s, 'https://x').html, m = h.match(/<section class="map"[^]*?<\/section>/)[0], k = s.items.filter(i => i.cat === c.key && i.called).map(i => i.called.kg);
+  A.strictEqual((m.match(/<circle/g) || []).length, s.items.filter(i => i.cat === c.key).length); A.strictEqual((m.match(/class="lit/g) || []).length, k.length + 1);
+  const f = v => v < 1 ? Math.round(v * 1000) + 'g' : +v.toFixed(2) + 'kg'; A.ok(m.includes(`<b>${f(Math.min(...k))}</b>부터 <b>${f(Math.max(...k))}</b>까지`), c.key); A.ok(/측정<\/p>/.test(m) && m.includes('GenRank.com')); }
+// 자료가 나오는 구역마다 출처와 측정 기간이 붙는다. 같이 고르는 사람에게 보내는 링크에는 무게·시간·대답만 들어간다
+for (const id of ['map', 'off', 'wobble']) A.ok(home.match(new RegExp(`id="${id}"[^]*?</section>`))[0].includes('class="cite"'), id);
+A.ok(app.includes('#with=${l.kg},${l.s},${l.ok ? 1 : 0}') && app.includes('같은 무게로 들어 보세요'));
 console.log('ok', s.items.length);
