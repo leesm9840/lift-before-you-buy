@@ -291,7 +291,7 @@ footer { margin-top: 56px; padding-top: 18px; padding-bottom: 40px; border-top: 
 .key i { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--water); }
 .key i.lit { background: var(--water); }
 .read-out { display: flex; align-items: baseline; gap: 14px; margin: 14px 0; min-height: 82px; }
-.read-out output { min-width: 98px; }
+.read-out output { flex: none; min-width: 126px; white-space: nowrap; }
 .read-out p { margin: 0; font-size: 16px; }
 
 /* ── AI 무게와 제조사 무게 사이의 거리. 파란 점에서 먹색 금까지가 숨은 무게 ── */

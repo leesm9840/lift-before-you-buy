@@ -65,7 +65,7 @@
   function custom(name, kg) {
     Object.assign(now, { kg, n: name, id: null, u: location.pathname });
     $('h1 span', box).textContent = name; $('h1 strong', box).textContent = fmt(kg); $('#mine').hidden = true;
-    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.'; const mk = $('.maker', box); if (mk) mk.remove(); const pk = $('.pick', box); if (pk) pk.remove(); const fa = $('.fact', box); if (fa) fa.remove();
+    const s = $('.scene', box); if (s) s.textContent = '직접 넣은 무게입니다.'; const mk = $('.maker', box); if (mk) mk.remove(); const pk = $('.pick', box); if (pk) pk.remove(); const fa = $('.fact', box); if (fa) fa.remove(); const ci = $('.cite', box); if (ci) ci.remove(); // 다른 제품의 출처가 남지 않게
     reset(); draw(); keepLabel(); box.scrollIntoView({ block: 'start' });
   }
   // AI가 적은 무게와 제조사 무게를 번갈아 들어 본다
